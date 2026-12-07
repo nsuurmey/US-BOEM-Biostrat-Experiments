@@ -1,0 +1,72 @@
+age_string,row_count,why,candidate_readings
+Lower Pliocene (Zanclean) Pseudosphenolithus abies B acme,383,taxon looks like a typo (stage age is filled in age_map; only taxon uncertain),Sphenolithus abies (genus not known; Sphenolithus abies strings present)
+Lower Eocene (Ypresian) Morozovella velascoenesis,76,taxon looks like a typo (stage age is filled in age_map; only taxon uncertain),Morozovella velascoensis
+Upper Paleocene (Thanetian) Planulorotalites pseudomenardii,67,taxon looks like a typo (stage age is filled in age_map; only taxon uncertain),Planorotalites pseudomenardii (genus spelled Planorotalites elsewhere in dump)
+Lower Cretaceous Ferry Lake Anhydrite,62,"lithostratigraphic formation/member name, not an ICS stage",Lower Cretaceous span at most; formation age from regional correlation chart
+Jurassic Norphlet Formation,62,"lithostratigraphic formation/member name, not an ICS stage",Jurassic span at most; formation age from regional correlation chart
+Jurassic Smackover Formation,56,"lithostratigraphic formation/member name, not an ICS stage",Jurassic span at most; formation age from regional correlation chart
+Lower Cretaceous-Upper Jurassic Cotton Valley Group/Provincial Stage,56,mixed range across series/epochs; provincial lithostratigraphic unit,span of both series named; or regional unit age from Gulf Coast correlation charts
+Lower Cretaceous Paluxy Formation,53,"lithostratigraphic formation/member name, not an ICS stage",Lower Cretaceous span at most; formation age from regional correlation chart
+Lower Pleistocene (Calabrian) Scyphosphaera pulcherima,53,taxon looks like a typo (stage age is filled in age_map; only taxon uncertain),Scyphosphaera pulcherrima
+Lower Cretaceous Mooringsport Formation,52,"lithostratigraphic formation/member name, not an ICS stage",Lower Cretaceous span at most; formation age from regional correlation chart
+Upper Cretaceous (Cenomanian) Coriollithon kennedyi,49,taxon looks like a typo (stage age is filled in age_map; only taxon uncertain),Corollithion kennedyi
+Lower Cretaceous Rodessa Formation,41,"lithostratigraphic formation/member name, not an ICS stage",Lower Cretaceous span at most; formation age from regional correlation chart
+Lower Cretaceous Fredericksburg Group/Provincial Stage,41,provincial Group/Provincial Stage name,Lower Cretaceous span at most; formation age from regional correlation chart
+Jurassic Haynesville Formation,40,"lithostratigraphic formation/member name, not an ICS stage",Jurassic span at most; formation age from regional correlation chart
+Lower Cretaceous Hosston (Travis Peak) Formation,35,"lithostratigraphic formation/member name, not an ICS stage",Lower Cretaceous span at most; formation age from regional correlation chart
+Middle Eocene (Bartonian) Sphenolithus furcatolithioides increase,32,taxon looks like a typo (stage age is filled in age_map; only taxon uncertain),Sphenolithus furcatolithoides (also present as its own string)
+Upper-Lower Cretaceous Washita Group/Provincial Stage,32,mixed range across series/epochs; provincial lithostratigraphic unit,span of both series named; or regional unit age from Gulf Coast correlation charts
+Lower Cretaceous Sligo (Pettet) Formation,30,"lithostratigraphic formation/member name, not an ICS stage",Lower Cretaceous span at most; formation age from regional correlation chart
+Upper Cretaceous Selma Chalk (or Group),30,"lithostratigraphic formation/member name, not an ICS stage",Upper Cretaceous span at most; formation age from regional correlation chart
+Lower Eocene-Upper Paleocene Wilcox Group/Provincial Stage,28,mixed range across series/epochs; provincial lithostratigraphic unit,span of both series named; or regional unit age from Gulf Coast correlation charts
+Lower Cretaceous James Formation,27,"lithostratigraphic formation/member name, not an ICS stage",Lower Cretaceous span at most; formation age from regional correlation chart
+Lower Miocene (Burdigalian) Discoaster druggii increase,18,taxon looks like a typo (stage age is filled in age_map; only taxon uncertain),Discoaster druggii (cf. 'Discoaster druggii increase' in dump)
+Paleocene Midway Group/Provincial Stage,18,provincial Group/Provincial Stage name,Paleocene span at most; formation age from regional correlation chart
+Oligocene Frio Formation/Provincial Stage,15,provincial Group/Provincial Stage name,Oligocene span at most; formation age from regional correlation chart
+Lower Cretaceous Punta Gorda Formation,15,"lithostratigraphic formation/member name, not an ICS stage",Lower Cretaceous span at most; formation age from regional correlation chart
+Lower Cretaceous (Aptian) Favusella hoteriva,15,taxon looks like a typo (stage age is filled in age_map; only taxon uncertain),Favusella hoterivica
+Lower Cretaceous Sunniland Formation,14,"lithostratigraphic formation/member name, not an ICS stage",Lower Cretaceous span at most; formation age from regional correlation chart
+Upper Paleocene (Thanetian) Mompites actinus,13,taxon looks like a typo (stage age is filled in age_map; only taxon uncertain),Momipites actinus (cf. Momipites wyomingensis in dump)
+Upper Cretaceous Tuscaloosa Formation (or Group),13,"lithostratigraphic formation/member name, not an ICS stage",Upper Cretaceous span at most; formation age from regional correlation chart
+Oligocene Vicksburg Group/Provincial Stage,12,provincial Group/Provincial Stage name,Oligocene span at most; formation age from regional correlation chart
+Upper Paleocene (Danian) Inaperturopollenites hiatus increase,12,series/stage conflict (Upper Paleocene vs Danian),Danian 66.0-61.66 Ma; or Upper Paleocene series span
+Middle Miocene (Langhian) Discoaster druggi,10,taxon looks like a typo (stage age is filled in age_map; only taxon uncertain),Discoaster druggii (cf. 'Discoaster druggii increase' in dump)
+Jurassic Buckner Formation,9,"lithostratigraphic formation/member name, not an ICS stage",Jurassic span at most; formation age from regional correlation chart
+Lower Cretaceous (Hauterivian) Everticyclammina virginulina,9,taxon looks like a typo (stage age is filled in age_map; only taxon uncertain),Everticyclammina virguliana
+Upper Cretaceous Eagle Ford Group/Provincial Stage,9,provincial Group/Provincial Stage name,Upper Cretaceous span at most; formation age from regional correlation chart
+Middle Eocene Claiborne Group/Provincial Stage,9,provincial Group/Provincial Stage name,Middle Eocene span at most; formation age from regional correlation chart
+Oligocene Anahuac Formation/Provincial Stage,8,provincial Group/Provincial Stage name,Oligocene span at most; formation age from regional correlation chart
+Upper Cretaceous (Turonian) Lithraphidites pseudoquatratus,8,taxon looks like a typo (stage age is filled in age_map; only taxon uncertain),Lithraphidites pseudoquadratus
+Lower Cretaceous Upper Glen Rose Formation,8,"lithostratigraphic formation/member name, not an ICS stage",Lower Cretaceous span at most; formation age from regional correlation chart
+Upper Cretaceous (Maastrichtian) Pyramidina szajnoche,7,taxon looks like a typo (stage age is filled in age_map; only taxon uncertain),Pyramidina szajnochae
+Upper Eocene (Priabonian) Pemma stratdneri,7,taxon looks like a typo (stage age is filled in age_map; only taxon uncertain),Pemma stradneri
+Lower Cretaceous Trinity Group/Provincial Stage,7,provincial Group/Provincial Stage name,Lower Cretaceous span at most; formation age from regional correlation chart
+Lower Cretaceous Pine Island Formation,6,"lithostratigraphic formation/member name, not an ICS stage",Lower Cretaceous span at most; formation age from regional correlation chart
+Jurassic Pine Hill Anhydrite Member,6,"lithostratigraphic formation/member name, not an ICS stage",Jurassic span at most; formation age from regional correlation chart
+Jurassic Bossier Formation,6,"lithostratigraphic formation/member name, not an ICS stage",Jurassic span at most; formation age from regional correlation chart
+Upper Cretaceous Navarro Group/Provincial Stage,6,provincial Group/Provincial Stage name,Upper Cretaceous span at most; formation age from regional correlation chart
+Upper Eocene Jackson Group/Provincial Stage,6,provincial Group/Provincial Stage name,Upper Eocene span at most; formation age from regional correlation chart
+Lower Cretaceous Lower Glen Rose Formation,5,"lithostratigraphic formation/member name, not an ICS stage",Lower Cretaceous span at most; formation age from regional correlation chart
+Jurassic Louann Salt,5,"lithostratigraphic formation/member name, not an ICS stage",Jurassic span at most; formation age from regional correlation chart
+Upper Paleocene (Thanetian) Mompites anellus,5,taxon looks like a typo (stage age is filled in age_map; only taxon uncertain),Momipites anellus (cf. Momipites wyomingensis in dump)
+Lower Cretaceous Pearsall Formation,4,"lithostratigraphic formation/member name, not an ICS stage",Lower Cretaceous span at most; formation age from regional correlation chart
+Upper Paleocene (Selandian) Mompites actinus FAD,4,taxon looks like a typo (stage age is filled in age_map; only taxon uncertain),Momipites actinus (cf. Momipites wyomingensis in dump)
+Upper Cretaceous Lower Tuscaloosa Formation,4,"lithostratigraphic formation/member name, not an ICS stage",Upper Cretaceous span at most; formation age from regional correlation chart
+Upper Cretaceous Austin Group/Provincial Stage,4,provincial Group/Provincial Stage name,Upper Cretaceous span at most; formation age from regional correlation chart
+Upper Eocene Ocala Formation,4,"lithostratigraphic formation/member name, not an ICS stage",Upper Eocene span at most; formation age from regional correlation chart
+"Upper Cretaceous ""Upper"" Eutaw Formation",4,"lithostratigraphic formation/member name, not an ICS stage",Upper Cretaceous span at most; formation age from regional correlation chart
+Middle Eocene Cook Mountain Formation,2,"lithostratigraphic formation/member name, not an ICS stage",Middle Eocene span at most; formation age from regional correlation chart
+Lower Paleocene Clayton Formation,2,"lithostratigraphic formation/member name, not an ICS stage",Lower Paleocene span at most; formation age from regional correlation chart
+"Lower Eocene ""Big Shale"" Unit (marine shale-Middle Wilcox)",2,"lithostratigraphic formation/member name, not an ICS stage",Lower Eocene span at most; formation age from regional correlation chart
+Upper Miocene (Messinian) Discoaster bergenii variety,2,taxon looks like a typo (stage age is filled in age_map; only taxon uncertain),Discoaster berggrenii (also present as its own string)
+Upper Cretaceous Taylor Group/Provincial Stage,2,provincial Group/Provincial Stage name,Upper Cretaceous span at most; formation age from regional correlation chart
+Upper Cretaceous Atkinson Formation,2,"lithostratigraphic formation/member name, not an ICS stage",Upper Cretaceous span at most; formation age from regional correlation chart
+Lower Eocene-Upper Paleocene Oldsmar Formation,2,mixed range across series/epochs; provincial lithostratigraphic unit,span of both series named; or regional unit age from Gulf Coast correlation charts
+Upper Cretaceous Woodbine Group/Provincial Stage,2,provincial Group/Provincial Stage name,Upper Cretaceous span at most; formation age from regional correlation chart
+Lower Cretaceous Walnut Formation,1,"lithostratigraphic formation/member name, not an ICS stage",Lower Cretaceous span at most; formation age from regional correlation chart
+Lower Eocene Carrizo Formation,1,"lithostratigraphic formation/member name, not an ICS stage",Lower Eocene span at most; formation age from regional correlation chart
+Lower Cretaceous Bexar Formation,1,"lithostratigraphic formation/member name, not an ICS stage",Lower Cretaceous span at most; formation age from regional correlation chart
+Paleocene Cedar Keys Formation,1,"lithostratigraphic formation/member name, not an ICS stage",Paleocene span at most; formation age from regional correlation chart
+Middle Eocene Lisbon Formation,1,"lithostratigraphic formation/member name, not an ICS stage",Middle Eocene span at most; formation age from regional correlation chart
+Upper Pliocene (Piacenzian) Valvulineria H,1,taxon looks like a typo (stage age is filled in age_map; only taxon uncertain),Valvulina H (cf. 'Valvulina H / Alvarezina sinuata' in same stage)
+"Upper Cretaceous ""Lower"" Eutaw Formation",1,"lithostratigraphic formation/member name, not an ICS stage",Upper Cretaceous span at most; formation age from regional correlation chart

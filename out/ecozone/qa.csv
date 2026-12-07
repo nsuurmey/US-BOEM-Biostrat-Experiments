@@ -1,0 +1,17 @@
+metric,count
+reports,14732
+no_eco_rows,6686
+only_in_rows,534
+nonmonotonic_md,0
+conflicting_in,1841
+conflicting_at_same_md,0
+lead_in_rows,2465
+reports_with_pos,2304
+same_code_extend_reports,7360
+intervals,28321
+reports_with_intervals,7512
+rows_total,197059
+rows_blank_ecozone,58172
+chk_rows_vs_G,True
+chk_blank_vs_G,True
+chk_reports_vs_G,True

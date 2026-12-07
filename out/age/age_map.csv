@@ -1,0 +1,907 @@
+age_string,row_count,report_count,kind,epoch,series,stage,taxon,event,ics_base_ma,ics_top_ma,confidence,notes
+- - - - -,21038,4952,placeholder,,,,,,,,high,ICS chart v2024/12. no age assigned (dash placeholder)
+last sample examined,10849,10843,sample_boundary,,,,,,,,high,
+first sample examined,10843,10841,sample_boundary,,,,,,,,high,
+local marker foram decrease,2756,960,local_marker,,,,foram,local marker decrease,,,high,
+local marker benthic foram increase,2631,1451,local_marker,,,,benthic foram,local marker increase,,,high,
+Lower Pleistocene (Gelasian) Menardella miocenica,2629,2572,stage_pick,Pleistocene,Lower,Gelasian,Menardella miocenica,,2.58,1.8,high,
+Upper Pliocene (Piacenzian) Dentoglobigerina altispira,2493,2451,stage_pick,Pliocene,Upper,Piacenzian,Dentoglobigerina altispira,,3.6,2.58,high,
+Middle Pleistocene (Ionian) Trimosina A,2382,2363,stage_pick,Pleistocene,Middle,Ionian,Trimosina A,,0.774,0.129,medium,Ionian is an informal name; ICS formal equivalent Chibanian (ratified 2020). Ages = Middle Pleistocene/Chibanian
+local marker planktic foram increase,2272,1063,local_marker,,,,planktic foram,local marker increase,,,high,
+Lower Pleistocene (Calabrian) Angulogerina B,2248,2211,stage_pick,Pleistocene,Lower,Calabrian,Angulogerina B,,1.8,0.774,high,
+local marker foram increase,2160,1014,local_marker,,,,foram,local marker increase,,,high,
+Arenaceous faunal increase,1977,1058,local_marker,,,,arenaceous fauna,increase,,,high,
+pyrite,1950,872,lithology_fauna,,,,,,,,high,
+reworked material,1764,1013,lithology_fauna,,,,,,,,high,reworked fossils
+local marker floral increase,1713,609,local_marker,,,,flora (nannofossils/palynomorphs),local marker increase,,,high,
+Lower Pleistocene (Gelasian) Lenticulina 1,1675,1650,stage_pick,Pleistocene,Lower,Gelasian,Lenticulina 1,,2.58,1.8,high,
+Upper Miocene (Messinian) Bigenerina floridana / A,1641,1612,stage_pick,Miocene,Upper,Messinian,Bigenerina floridana / A,,7.246,5.333,high,
+Lower Pliocene (Zanclean) Buliminella 1,1620,1606,stage_pick,Pliocene,Lower,Zanclean,Buliminella 1,,5.333,3.6,high,
+Lower Pleistocene (Calabrian) Sphaeroidinella dehiscens acme B,1564,1533,stage_pick,Pleistocene,Lower,Calabrian,Sphaeroidinella dehiscens,acme B,1.8,0.774,high,
+Cyclammina cancellata (local marker),1411,980,local_marker,,,,Cyclammina cancellata,local marker,,,high,
+Lower Pleistocene (Calabrian) Hyalinea baltica / Trimosina B,1391,1378,stage_pick,Pleistocene,Lower,Calabrian,Hyalinea baltica / Trimosina B,,1.8,0.774,high,
+Lower Pliocene (Zanclean) Globigerina nepenthes,1335,1291,stage_pick,Pliocene,Lower,Zanclean,Globigerina nepenthes,,5.333,3.6,high,
+Bathysiphon fauna,1320,730,lithology_fauna,,,,Bathysiphon,,,,high,fauna/facies descriptor
+sample gap bottom,1249,994,sample_gap,,,,,,,,high,
+sample gap top,1249,994,sample_gap,,,,,,,,high,
+local marker floral decrease,1199,308,local_marker,,,,flora (nannofossils/palynomorphs),local marker decrease,,,high,
+cement,1186,923,lithology_fauna,,,,,,,,high,
+Upper Miocene (Messinian) Menardella menardii coil-change right-to-left,1130,1078,stage_pick,Miocene,Upper,Messinian,Menardella menardii,coil-change right-to-left,7.246,5.333,high,
+Upper Miocene (Messinian) Robulus E,1089,1084,stage_pick,Miocene,Upper,Messinian,Robulus E,,7.246,5.333,high,
+Middle Miocene (Serravallian) Fohsella fohsi,1041,986,stage_pick,Miocene,Middle,Serravallian,Fohsella fohsi,,13.82,11.63,high,
+Upper Miocene (Tortonian) Discorbis 12,1030,1015,stage_pick,Miocene,Upper,Tortonian,Discorbis 12,,11.63,7.246,high,
+Lower Miocene (Burdigalian) Robulus L / 43,1017,1007,stage_pick,Miocene,Lower,Burdigalian,Robulus L / 43,,20.45,15.98,high,
+Middle Miocene (Serravallian) Bigenerina humblei,1010,990,stage_pick,Miocene,Middle,Serravallian,Bigenerina humblei,,13.82,11.63,high,
+Middle Miocene (Serravallian) Fohsella peripheroronda,998,938,stage_pick,Miocene,Middle,Serravallian,Fohsella peripheroronda,,13.82,11.63,high,
+Lower Miocene (Burdigalian) Robulus 54B,987,932,stage_pick,Miocene,Lower,Burdigalian,Robulus 54B,,20.45,15.98,high,
+Upper Miocene (Tortonian) Cibicides carstensi,972,966,stage_pick,Miocene,Upper,Tortonian,Cibicides carstensi,,11.63,7.246,high,
+Lower Pleistocene (Calabrian) Sphaeroidinella dehiscens acme A,962,944,stage_pick,Pleistocene,Lower,Calabrian,Sphaeroidinella dehiscens,acme A,1.8,0.774,high,
+Upper Miocene (Messinian) Textularia X,930,925,stage_pick,Miocene,Upper,Messinian,Textularia X,,7.246,5.333,high,
+Lower Pleistocene (Calabrian) Calcidiscus macintyrei,922,893,stage_pick,Pleistocene,Lower,Calabrian,Calcidiscus macintyrei,,1.8,0.774,high,
+Lower Pliocene (Zanclean) Uvigerina rustica,919,875,stage_pick,Pliocene,Lower,Zanclean,Uvigerina rustica,,5.333,3.6,high,
+Upper Pliocene (Piacenzian) Menardella multicamerata,903,893,stage_pick,Pliocene,Upper,Piacenzian,Menardella multicamerata,,3.6,2.58,high,
+Lower Pliocene (Zanclean) Reticulofenestra pseudoumbilica,900,856,stage_pick,Pliocene,Lower,Zanclean,Reticulofenestra pseudoumbilica,,5.333,3.6,high,
+Upper Pliocene (Piacenzian) Sphaeroidinellopsis seminulina,886,857,stage_pick,Pliocene,Upper,Piacenzian,Sphaeroidinellopsis seminulina,,3.6,2.58,high,
+Middle Miocene (Serravallian) Fohsella robusta,883,850,stage_pick,Miocene,Middle,Serravallian,Fohsella robusta,,13.82,11.63,high,
+maximum flooding surface,869,193,structure_surface,,,,,,,,high,sequence-stratigraphic surface
+Upper Miocene (Tortonian) Textularia L,868,858,stage_pick,Miocene,Upper,Tortonian,Textularia L,,11.63,7.246,high,
+Lower Pleistocene (Gelasian) Discoaster brouweri,853,828,stage_pick,Pleistocene,Lower,Gelasian,Discoaster brouweri,,2.58,1.8,high,
+Lower Pleistocene (Calabrian) Helicosphaera sellii,852,842,stage_pick,Pleistocene,Lower,Calabrian,Helicosphaera sellii,,1.8,0.774,high,
+Upper Pliocene (Piacenzian) Sphenolithus abies,838,811,stage_pick,Pliocene,Upper,Piacenzian,Sphenolithus abies,,3.6,2.58,high,
+Upper Miocene (Messinian) Discoaster berggrenii,832,774,stage_pick,Miocene,Upper,Messinian,Discoaster berggrenii,,7.246,5.333,high,
+Lower Pliocene (Zanclean) Siphotextularia jugosa / J,824,817,stage_pick,Pliocene,Lower,Zanclean,Siphotextularia jugosa / J,,5.333,3.6,high,
+Upper Miocene (Messinian) Discoaster quinqueramus,815,757,stage_pick,Miocene,Upper,Messinian,Discoaster quinqueramus,,7.246,5.333,high,
+Lower Pliocene (Zanclean) Globorotalia margaritae,814,795,stage_pick,Pliocene,Lower,Zanclean,Globorotalia margaritae,,5.333,3.6,high,
+Lower Pleistocene (Gelasian) Menardella exilis,809,802,stage_pick,Pleistocene,Lower,Gelasian,Menardella exilis,,2.58,1.8,high,
+Lower Miocene (Burdigalian) Robulus chambersi,796,767,stage_pick,Miocene,Lower,Burdigalian,Robulus chambersi,,20.45,15.98,high,
+foram flood,786,456,local_marker,,,,foraminifera,flood,,,high,
+jumbled (mixed) zone,775,596,other,,,,,,,,medium,mixed/reworked zone; explorer may class as lithology
+Lower Pleistocene (Gelasian) Cristellaria S,773,769,stage_pick,Pleistocene,Lower,Gelasian,Cristellaria S,,2.58,1.8,high,
+Upper Miocene (Tortonian) Uvigerina 3,760,728,stage_pick,Miocene,Upper,Tortonian,Uvigerina 3,,11.63,7.246,high,
+Lower Pleistocene (Gelasian) Discoaster pentaradiatus,759,738,stage_pick,Pleistocene,Lower,Gelasian,Discoaster pentaradiatus,,2.58,1.8,high,
+Middle Miocene (Serravallian) Sphenolithus heteromorphus,755,681,stage_pick,Miocene,Middle,Serravallian,Sphenolithus heteromorphus,,13.82,11.63,high,
+Upper Miocene (Tortonian) Coccolithus miopelagicus,747,703,stage_pick,Miocene,Upper,Tortonian,Coccolithus miopelagicus,,11.63,7.246,high,
+Lower Pleistocene (Calabrian) Uvigerina hispida,745,730,stage_pick,Pleistocene,Lower,Calabrian,Uvigerina hispida,,1.8,0.774,high,
+Upper Miocene (Tortonian) Discoaster bollii,736,702,stage_pick,Miocene,Upper,Tortonian,Discoaster bollii,,11.63,7.246,high,
+Lower Pleistocene (Gelasian) Discoaster surculus,718,702,stage_pick,Pleistocene,Lower,Gelasian,Discoaster surculus,,2.58,1.8,high,
+Lower Pleistocene (Calabrian) Trimosina A acme,716,710,stage_pick,Pleistocene,Lower,Calabrian,Trimosina A,acme,1.8,0.774,high,
+Upper Miocene (Tortonian) Globigerina nepenthes acme A,713,693,stage_pick,Miocene,Upper,Tortonian,Globigerina nepenthes,acme A,11.63,7.246,high,
+Upper Pliocene (Piacenzian) Discoaster tamalis,699,680,stage_pick,Pliocene,Upper,Piacenzian,Discoaster tamalis,,3.6,2.58,high,
+Middle Miocene (Langhian) Cibicides opima,699,685,stage_pick,Miocene,Middle,Langhian,Cibicides opima,,15.98,13.82,high,
+Lower Pliocene (Zanclean) Buccella (Eponides) hannai acme,692,687,stage_pick,Pliocene,Lower,Zanclean,Buccella (Eponides) hannai,acme,5.333,3.6,high,
+Upper Miocene (Tortonian) Cyclammina 3,692,672,stage_pick,Miocene,Upper,Tortonian,Cyclammina 3,,11.63,7.246,high,
+Middle Miocene (Serravallian) Fohsella peripheroacuta,688,641,stage_pick,Miocene,Middle,Serravallian,Fohsella peripheroacuta,,13.82,11.63,high,
+Upper Miocene (Tortonian) Globigerina nepenthes acme B,687,664,stage_pick,Miocene,Upper,Tortonian,Globigerina nepenthes,acme B,11.63,7.246,high,
+Turtle Grass fauna = Amphistegina Mound,687,519,local_marker,,,,Turtle Grass fauna / Amphistegina,local marker,,,high,Amphistegina mound fauna; informal GoM marker
+Eggerella sp. (local marker),676,508,local_marker,,,,Eggerella sp.,local marker,,,high,
+Upper Miocene (Tortonian) Catinaster coalitus,675,625,stage_pick,Miocene,Upper,Tortonian,Catinaster coalitus,,11.63,7.246,high,
+Lower Pleistocene (Gelasian) Globorotalia crassula acme,667,655,stage_pick,Pleistocene,Lower,Gelasian,Globorotalia crassula,acme,2.58,1.8,high,
+Upper Miocene (Tortonian) Cristellaria K,656,650,stage_pick,Miocene,Upper,Tortonian,Cristellaria K,,11.63,7.246,high,
+salt,652,577,lithology_fauna,,,,,,,,high,
+Middle Miocene (Serravallian) Textularia W,647,643,stage_pick,Miocene,Middle,Serravallian,Textularia W,,13.82,11.63,high,
+Lower Pliocene (Zanclean) Globorotalia druryi / bolli,635,599,stage_pick,Pliocene,Lower,Zanclean,Globorotalia druryi / bolli,,5.333,3.6,high,
+Middle Miocene (Serravallian) Discoaster sanmiguelensis,634,592,stage_pick,Miocene,Middle,Serravallian,Discoaster sanmiguelensis,,13.82,11.63,high,
+Middle Pleistocene (Ionian) Truncorotalia truncatulinoides coil-change right-to-left,631,622,stage_pick,Pleistocene,Middle,Ionian,Truncorotalia truncatulinoides,coil-change right-to-left,0.774,0.129,medium,Ionian is an informal name; ICS formal equivalent Chibanian (ratified 2020). Ages = Middle Pleistocene/Chibanian
+Middle Miocene (Langhian) Praeorbulina sicana,626,604,stage_pick,Miocene,Middle,Langhian,Praeorbulina sicana,,15.98,13.82,high,
+Upper Miocene (Messinian) Discoaster berggrenii A,619,569,stage_pick,Miocene,Upper,Messinian,Discoaster berggrenii A,,7.246,5.333,high,
+Middle Miocene (Langhian) Helicosphaera ampliaperta,617,555,stage_pick,Miocene,Middle,Langhian,Helicosphaera ampliaperta,,15.98,13.82,high,
+Lower Pleistocene (Gelasian) Bolivina imporcata / P,607,599,stage_pick,Pleistocene,Lower,Gelasian,Bolivina imporcata / P,,2.58,1.8,high,
+Lower Pleistocene (Calabrian) Stilostomella antillea,603,591,stage_pick,Pleistocene,Lower,Calabrian,Stilostomella antillea,,1.8,0.774,high,
+Upper Miocene (Tortonian) Bolivina thalmanni,598,577,stage_pick,Miocene,Upper,Tortonian,Bolivina thalmanni,,11.63,7.246,high,
+unconformity,598,357,structure_surface,,,,,,,,high,
+Upper Miocene (Tortonian) Catinaster mexicanus,596,555,stage_pick,Miocene,Upper,Tortonian,Catinaster mexicanus,,11.63,7.246,high,
+Upper Miocene (Tortonian) Discoaster prepentaradiatus,588,555,stage_pick,Miocene,Upper,Tortonian,Discoaster prepentaradiatus,,11.63,7.246,high,
+Middle Miocene (Langhian) Discoaster petaliformis,586,539,stage_pick,Miocene,Middle,Langhian,Discoaster petaliformis,,15.98,13.82,high,
+Upper Miocene (Tortonian) Discoaster hamatus,586,552,stage_pick,Miocene,Upper,Tortonian,Discoaster hamatus,,11.63,7.246,high,
+Middle Miocene (Langhian) Amphistegina B,567,559,stage_pick,Miocene,Middle,Langhian,Amphistegina B,,15.98,13.82,high,
+Lower Pliocene (Zanclean) Globigerinoides mitra,554,543,stage_pick,Pliocene,Lower,Zanclean,Globigerinoides mitra,,5.333,3.6,high,
+Middle Miocene (Serravallian) Fohsella lobata,543,523,stage_pick,Miocene,Middle,Serravallian,Fohsella lobata,,13.82,11.63,high,
+Middle Miocene (Langhian) Praeorbulina glomerosa,535,511,stage_pick,Miocene,Middle,Langhian,Praeorbulina glomerosa,,15.98,13.82,high,
+Eggerella 3 (local marker),522,424,local_marker,,,,Eggerella 3,local marker,,,high,
+Upper Miocene (Messinian) Textularia tatumi,521,511,stage_pick,Miocene,Upper,Messinian,Textularia tatumi,,7.246,5.333,high,
+Middle Miocene (Langhian) Globigerinatella insueta,508,487,stage_pick,Miocene,Middle,Langhian,Globigerinatella insueta,,15.98,13.82,high,
+Lower Pleistocene (Calabrian) Gephyrocapsa caribbeanica large,499,493,stage_pick,Pleistocene,Lower,Calabrian,Gephyrocapsa caribbeanica large,,1.8,0.774,high,
+turbid water facies,496,100,lithology_fauna,,,,,,,,high,
+Middle Pleistocene (Ionian) Globorotalia flexuosa acme,496,493,stage_pick,Pleistocene,Middle,Ionian,Globorotalia flexuosa,acme,0.774,0.129,medium,Ionian is an informal name; ICS formal equivalent Chibanian (ratified 2020). Ages = Middle Pleistocene/Chibanian
+Lower Miocene (Burdigalian) Marginulina ascensionensis / A,480,474,stage_pick,Miocene,Lower,Burdigalian,Marginulina ascensionensis / A,,20.45,15.98,high,
+Upper Miocene (Tortonian) Paragloborotalia mayeri,477,456,stage_pick,Miocene,Upper,Tortonian,Paragloborotalia mayeri,,11.63,7.246,high,
+Upper Miocene (Tortonian) Discoaster loeblichii,476,453,stage_pick,Miocene,Upper,Tortonian,Discoaster loeblichii,,11.63,7.246,high,
+Lower Pleistocene (Calabrian) Angulogerina magna,471,461,stage_pick,Pleistocene,Lower,Calabrian,Angulogerina magna,,1.8,0.774,high,
+Middle Miocene (Serravallian) Discoaster sanmiguelensis increase,470,442,stage_pick,Miocene,Middle,Serravallian,Discoaster sanmiguelensis,increase,13.82,11.63,high,
+Lower Miocene (Aquitanian) Siphonina davisi,462,444,stage_pick,Miocene,Lower,Aquitanian,Siphonina davisi,,23.04,20.45,high,
+Lower Pliocene (Zanclean) Ceratolithus acutus,457,427,stage_pick,Pliocene,Lower,Zanclean,Ceratolithus acutus,,5.333,3.6,high,
+Upper Pliocene (Piacenzian) Haplophragmoides emaciatum,453,448,stage_pick,Pliocene,Upper,Piacenzian,Haplophragmoides emaciatum,,3.6,2.58,high,
+Lower Pliocene (Zanclean) Sphenolithus abies B,453,435,stage_pick,Pliocene,Lower,Zanclean,Sphenolithus abies B,,5.333,3.6,high,
+Lower Pleistocene (Calabrian) Globorotalia incisa,452,444,stage_pick,Pleistocene,Lower,Calabrian,Globorotalia incisa,,1.8,0.774,high,
+local marker deep water fauna,452,379,local_marker,,,,deep water fauna,local marker,,,high,
+Middle Miocene (Langhian) Sphenolithus heteromorphus acme,446,431,stage_pick,Miocene,Middle,Langhian,Sphenolithus heteromorphus,acme,15.98,13.82,high,
+Upper Miocene (Messinian) Globorotalia primitiva,441,420,stage_pick,Miocene,Upper,Messinian,Globorotalia primitiva,,7.246,5.333,high,
+Upper Miocene (Tortonian) Globorotalia lenguaensis,440,419,stage_pick,Miocene,Upper,Tortonian,Globorotalia lenguaensis,,11.63,7.246,high,
+limestone,437,268,lithology_fauna,,,,,,,,high,
+Upper Miocene (Tortonian) Minylitha convallis,421,390,stage_pick,Miocene,Upper,Tortonian,Minylitha convallis,,11.63,7.246,high,
+Lower Pleistocene (Calabrian) Pseudoemiliania ovata,419,414,stage_pick,Pleistocene,Lower,Calabrian,Pseudoemiliania ovata,,1.8,0.774,high,
+Middle Miocene (Serravallian) Cristellaria I,415,410,stage_pick,Miocene,Middle,Serravallian,Cristellaria I,,13.82,11.63,high,
+Lower Pleistocene (Gelasian) Menardella menardii coil-change left-to-right,409,406,stage_pick,Pleistocene,Lower,Gelasian,Menardella menardii,coil-change left-to-right,2.58,1.8,high,
+Lower Pleistocene (Gelasian) Globorotalia praehirsuta,408,403,stage_pick,Pleistocene,Lower,Gelasian,Globorotalia praehirsuta,,2.58,1.8,high,
+base of salt,398,378,structure_surface,,,,,,,,high,variant: 'bottom of salt'
+Lower Pleistocene (Calabrian) Pseudoemiliania lacunosa C acme,388,381,stage_pick,Pleistocene,Lower,Calabrian,Pseudoemiliania lacunosa C,acme,1.8,0.774,high,
+Lower Pliocene (Zanclean) Amaurolithus tricorniculatus,387,368,stage_pick,Pliocene,Lower,Zanclean,Amaurolithus tricorniculatus,,5.333,3.6,high,
+Lower Pliocene (Zanclean) Pseudosphenolithus abies B acme,383,373,stage_pick,Pliocene,Lower,Zanclean,Pseudosphenolithus abies B,acme,5.333,3.6,medium,taxon spelling suspect: probably Sphenolithus abies (genus not known; Sphenolithus abies strings present); stage age unaffected
+Middle Miocene (Langhian) Globoquadrina dehiscens acme,379,370,stage_pick,Miocene,Middle,Langhian,Globoquadrina dehiscens,acme,15.98,13.82,high,
+Lower Miocene (Burdigalian) Sphenolithus belemnos,379,358,stage_pick,Miocene,Lower,Burdigalian,Sphenolithus belemnos,,20.45,15.98,high,
+floral flood,375,161,local_marker,,,,flora (nannofossils/palynomorphs),flood,,,high,
+Upper Miocene (Tortonian) Cibicides crebbsi,367,354,stage_pick,Miocene,Upper,Tortonian,Cibicides crebbsi,,11.63,7.246,high,
+Cyclammina sp. (local marker),365,330,local_marker,,,,Cyclammina sp.,local marker,,,high,
+Lower Pliocene (Zanclean) Cibicides marsi,362,361,stage_pick,Pliocene,Lower,Zanclean,Cibicides marsi,,5.333,3.6,high,
+Lower Miocene (Burdigalian) Catapsydrax dissimilis,362,334,stage_pick,Miocene,Lower,Burdigalian,Catapsydrax dissimilis,,20.45,15.98,high,
+Lower Pleistocene (Gelasian) Ceratobulimina pacifica,360,357,stage_pick,Pleistocene,Lower,Gelasian,Ceratobulimina pacifica,,2.58,1.8,high,
+Lower Pliocene (Zanclean) Sigmoilina P / cf schlumbergeri,358,354,stage_pick,Pliocene,Lower,Zanclean,Sigmoilina P / cf schlumbergeri,,5.333,3.6,high,
+Upper Miocene (Messinian) Sphaeroidinellopsis subdehiscens,356,344,stage_pick,Miocene,Upper,Messinian,Sphaeroidinellopsis subdehiscens,,7.246,5.333,high,
+poor sample interval top,355,298,sample_gap,,,,,,,,high,"poor-sample interval, treated as gap-type interval marker"
+transported shelf fauna,354,186,lithology_fauna,,,,,,,,high,
+poor sample interval bottom,353,298,sample_gap,,,,,,,,high,"poor-sample interval, treated as gap-type interval marker"
+Middle Pleistocene (Ionian) Pseudoemiliania lacunosa B,352,348,stage_pick,Pleistocene,Middle,Ionian,Pseudoemiliania lacunosa B,,0.774,0.129,medium,Ionian is an informal name; ICS formal equivalent Chibanian (ratified 2020). Ages = Middle Pleistocene/Chibanian
+Middle Miocene (Langhian) Globigerinoides bisphericus,350,330,stage_pick,Miocene,Middle,Langhian,Globigerinoides bisphericus,,15.98,13.82,high,
+Middle Pleistocene (Ionian) Pseudoemiliania lacunosa A,331,328,stage_pick,Pleistocene,Middle,Ionian,Pseudoemiliania lacunosa A,,0.774,0.129,medium,Ionian is an informal name; ICS formal equivalent Chibanian (ratified 2020). Ages = Middle Pleistocene/Chibanian
+Middle Miocene (Langhian) Discoaster deflandrei acme,322,304,stage_pick,Miocene,Middle,Langhian,Discoaster deflandrei,acme,15.98,13.82,high,
+Middle Miocene (Serravallian) Discoaster kugleri increase,319,312,stage_pick,Miocene,Middle,Serravallian,Discoaster kugleri,increase,13.82,11.63,high,
+Lower Miocene (Burdigalian) Triquetrorhabdulus carinatus,315,299,stage_pick,Miocene,Lower,Burdigalian,Triquetrorhabdulus carinatus,,20.45,15.98,high,
+Upper Miocene (Messinian) Globorotalia juanai,312,295,stage_pick,Miocene,Upper,Messinian,Globorotalia juanai,,7.246,5.333,high,
+Upper Pliocene (Piacenzian) Saracenaria H,308,305,stage_pick,Pliocene,Upper,Piacenzian,Saracenaria H,,3.6,2.58,high,
+drilling material,306,222,other,,,,,,,,medium,"drilling contamination, not geologic"
+Upper Miocene (Tortonian) Globoquadrina dehiscens,296,285,stage_pick,Miocene,Upper,Tortonian,Globoquadrina dehiscens,,11.63,7.246,high,
+Upper Miocene (Messinian) Reticulofenestra rotaria,294,278,stage_pick,Miocene,Upper,Messinian,Reticulofenestra rotaria,,7.246,5.333,high,
+Upper Pliocene (Piacenzian) Arenaceous fauna,289,287,stage_pick,Pliocene,Upper,Piacenzian,Arenaceous fauna,,3.6,2.58,high,
+Lower Pleistocene (Gelasian) Textularia crassisepta / P,286,284,stage_pick,Pleistocene,Lower,Gelasian,Textularia crassisepta / P,,2.58,1.8,high,
+Upper Oligocene (Chattian) Paragloborotalia opima opima,280,239,stage_pick,Oligocene,Upper,Chattian,Paragloborotalia opima opima,,27.3,23.04,high,
+Upper Miocene (Messinian) Sphaeroidinellopsis disjuncta,274,271,stage_pick,Miocene,Upper,Messinian,Sphaeroidinellopsis disjuncta,,7.246,5.333,high,
+Upper Pliocene (Piacenzian) Cyclammina sp.,268,266,stage_pick,Pliocene,Upper,Piacenzian,Cyclammina sp.,,3.6,2.58,high,
+condensed section,267,179,structure_surface,,,,,,,,high,sequence-stratigraphic interval
+radiolarians,264,119,lithology_fauna,,,,Radiolaria,,,,high,sample content descriptor
+sequence boundary,262,87,structure_surface,,,,,,,,high,sequence-stratigraphic surface
+Upper Miocene (Tortonian) Melonis pompilioides increase,256,253,stage_pick,Miocene,Upper,Tortonian,Melonis pompilioides,increase,11.63,7.246,high,
+Lower Pleistocene (Gelasian) Discoaster brouweri A,251,250,stage_pick,Pleistocene,Lower,Gelasian,Discoaster brouweri A,,2.58,1.8,high,
+normal section,249,231,structure_surface,,,,,,,,high,return to normal (in-place) section
+Upper Miocene (Tortonian) Discoaster kugleri,245,236,stage_pick,Miocene,Upper,Tortonian,Discoaster kugleri,,11.63,7.246,high,
+Upper Miocene (Messinian) Textularia 6,242,227,stage_pick,Miocene,Upper,Messinian,Textularia 6,,7.246,5.333,high,
+faunal change (no faunal increase),240,109,local_marker,,,,fauna,faunal change,,,high,
+Upper Pliocene (Piacenzian) Siphogenerina lamellata acme,239,238,stage_pick,Pliocene,Upper,Piacenzian,Siphogenerina lamellata,acme,3.6,2.58,high,
+Upper Miocene (Tortonian) Amphistegina E,237,236,stage_pick,Miocene,Upper,Tortonian,Amphistegina E,,11.63,7.246,high,
+Lower Miocene (Burdigalian) Gyroidina K / 9 / 4,233,231,stage_pick,Miocene,Lower,Burdigalian,Gyroidina K / 9 / 4,,20.45,15.98,high,
+anhydrite,231,196,lithology_fauna,,,,,,,,high,
+Upper Oligocene (Chattian) Globigerina ciperoensis ciperoensis,229,212,stage_pick,Oligocene,Upper,Chattian,Globigerina ciperoensis ciperoensis,,27.3,23.04,high,
+Lower Miocene (Burdigalian) Globigerinoides diminutus,226,218,stage_pick,Miocene,Lower,Burdigalian,Globigerinoides diminutus,,20.45,15.98,high,
+out-of-place section,222,169,structure_surface,,,,,,,,high,structural/displaced section
+Lower Pleistocene (Calabrian) Globorotalia tosaensis tosaensis,221,217,stage_pick,Pleistocene,Lower,Calabrian,Globorotalia tosaensis tosaensis,,1.8,0.774,high,
+Middle Miocene (Serravallian) Gyroidina miocenica,221,216,stage_pick,Miocene,Middle,Serravallian,Gyroidina miocenica,,13.82,11.63,high,
+gouge,220,202,structure_surface,,,,,,,,high,fault gouge
+Upper Oligocene (Chattian) Sphenolithus ciperoensis,219,199,stage_pick,Oligocene,Upper,Chattian,Sphenolithus ciperoensis,,27.3,23.04,high,
+Lower Miocene (Burdigalian) Discoaster calculosus increase,215,208,stage_pick,Miocene,Lower,Burdigalian,Discoaster calculosus,increase,20.45,15.98,high,
+Lower Miocene (Burdigalian) Discoaster calculosus,214,203,stage_pick,Miocene,Lower,Burdigalian,Discoaster calculosus,,20.45,15.98,high,
+Upper Miocene (Tortonian) Discoaster prepentaradiatus increase,212,208,stage_pick,Miocene,Upper,Tortonian,Discoaster prepentaradiatus,increase,11.63,7.246,high,
+Upper Eocene (Priabonian) Discoaster barbadiensis,211,190,stage_pick,Eocene,Upper,Priabonian,Discoaster barbadiensis,,37.71,33.9,high,
+Lower Miocene (Aquitanian) Paragloborotalia kugleri,210,190,stage_pick,Miocene,Lower,Aquitanian,Paragloborotalia kugleri,,23.04,20.45,high,
+Upper Miocene (Messinian) Siphogenerina lamellata increase,209,206,stage_pick,Miocene,Upper,Messinian,Siphogenerina lamellata,increase,7.246,5.333,high,
+Upper Miocene (Tortonian) Bigenerina B,208,203,stage_pick,Miocene,Upper,Tortonian,Bigenerina B,,11.63,7.246,high,
+Middle Miocene (Langhian) Discoaster deflandrei increase,205,192,stage_pick,Miocene,Middle,Langhian,Discoaster deflandrei,increase,15.98,13.82,high,
+Upper Pliocene (Piacenzian) Valvulina H / Alvarezina sinuata,203,200,stage_pick,Pliocene,Upper,Piacenzian,Valvulina H / Alvarezina sinuata,,3.6,2.58,high,
+Upper Oligocene (Chattian) Sphenolithus predistentus,201,177,stage_pick,Oligocene,Upper,Chattian,Sphenolithus predistentus,,27.3,23.04,high,
+Upper Miocene (Tortonian) Sphaeroidinellopsis kochi,201,194,stage_pick,Miocene,Upper,Tortonian,Sphaeroidinellopsis kochi,,11.63,7.246,high,
+Middle Eocene (Bartonian) Acarinina bullbrooki,196,185,stage_pick,Eocene,Middle,Bartonian,Acarinina bullbrooki,,41.03,37.71,high,
+Lower Miocene (Burdigalian) Bolivina tenuistriata acme,194,191,stage_pick,Miocene,Lower,Burdigalian,Bolivina tenuistriata,acme,20.45,15.98,high,
+Lower Oligocene (Rupelian) Turborotalia ampliapertura,194,170,stage_pick,Oligocene,Lower,Rupelian,Turborotalia ampliapertura,,33.9,27.3,high,
+glauconite,192,164,lithology_fauna,,,,,,,,high,
+Lower Pliocene (Zanclean) Sphaeroidinellopsis multiloba,192,189,stage_pick,Pliocene,Lower,Zanclean,Sphaeroidinellopsis multiloba,,5.333,3.6,high,
+Upper Miocene (Messinian) Globorotalia acostaensis coil-change right-to-left,191,185,stage_pick,Miocene,Upper,Messinian,Globorotalia acostaensis,coil-change right-to-left,7.246,5.333,high,
+Upper Pliocene (Piacenzian) Cibicides grossperforatus,191,190,stage_pick,Pliocene,Upper,Piacenzian,Cibicides grossperforatus,,3.6,2.58,high,
+Upper Miocene (Tortonian) Haplophragmoides wilsoni acme,189,184,stage_pick,Miocene,Upper,Tortonian,Haplophragmoides wilsoni,acme,11.63,7.246,high,
+Middle Miocene (Langhian) Praeorbulina transitoria,187,182,stage_pick,Miocene,Middle,Langhian,Praeorbulina transitoria,,15.98,13.82,high,
+Lower Miocene (Burdigalian) Sphenolithus disbelemnos,184,174,stage_pick,Miocene,Lower,Burdigalian,Sphenolithus disbelemnos,,20.45,15.98,high,
+Middle Miocene (Serravallian) Robulus 5 / 55,182,179,stage_pick,Miocene,Middle,Serravallian,Robulus 5 / 55,,13.82,11.63,high,
+Upper Miocene (Tortonian) Discoaster neohamatus,181,177,stage_pick,Miocene,Upper,Tortonian,Discoaster neohamatus,,11.63,7.246,high,
+Lower Pliocene (Zanclean) Dictyococcites antarcticus,180,171,stage_pick,Pliocene,Lower,Zanclean,Dictyococcites antarcticus,,5.333,3.6,high,
+Middle Miocene (Langhian) Cristellaria / Robulus 53,179,173,stage_pick,Miocene,Middle,Langhian,Cristellaria / Robulus 53,,15.98,13.82,high,
+Upper Eocene (Priabonian) Turborotalia cerroazulensis cocoaensis,179,168,stage_pick,Eocene,Upper,Priabonian,Turborotalia cerroazulensis cocoaensis,,37.71,33.9,high,
+sand,177,108,lithology_fauna,,,,,,,,high,
+Middle Eocene (Bartonian) Radiolarian acme A,176,147,stage_pick,Eocene,Middle,Bartonian,Radiolarian,acme A,41.03,37.71,high,
+Upper Miocene (Tortonian) Discoaster deflandrei,175,171,stage_pick,Miocene,Upper,Tortonian,Discoaster deflandrei,,11.63,7.246,high,
+Middle Pleistocene (Ionian) Sphaeroidinella dehiscens acme,170,170,stage_pick,Pleistocene,Middle,Ionian,Sphaeroidinella dehiscens,acme,0.774,0.129,medium,Ionian is an informal name; ICS formal equivalent Chibanian (ratified 2020). Ages = Middle Pleistocene/Chibanian
+Upper Miocene (Tortonian) Uvigerina carapitana,170,168,stage_pick,Miocene,Upper,Tortonian,Uvigerina carapitana,,11.63,7.246,high,
+Upper Eocene (Priabonian) Cribrocentrum reticulatum,170,156,stage_pick,Eocene,Upper,Priabonian,Cribrocentrum reticulatum,,37.71,33.9,high,
+Upper Oligocene (Chattian) Sphenolithus distentus,169,153,stage_pick,Oligocene,Upper,Chattian,Sphenolithus distentus,,27.3,23.04,high,
+Lower Pleistocene (Gelasian) Discoaster asymmetricus,165,165,stage_pick,Pleistocene,Lower,Gelasian,Discoaster asymmetricus,,2.58,1.8,high,
+Lower Miocene (Burdigalian) Cyclicargolithus abisectus,165,159,stage_pick,Miocene,Lower,Burdigalian,Cyclicargolithus abisectus,,20.45,15.98,high,
+Lower Oligocene (Rupelian) Ericsonia formosa,163,147,stage_pick,Oligocene,Lower,Rupelian,Ericsonia formosa,,33.9,27.3,high,
+Lower Eocene (Ypresian) Discoaster multiradiatus,163,144,stage_pick,Eocene,Lower,Ypresian,Discoaster multiradiatus,,56.0,48.07,high,
+local marker (general),162,129,local_marker,,,,,local marker,,,high,general
+Upper Oligocene (Chattian) Dictyococcites bisectus,160,154,stage_pick,Oligocene,Upper,Chattian,Dictyococcites bisectus,,27.3,23.04,high,
+Lower Miocene (Burdigalian) Discorbis bolivarensis / B,160,157,stage_pick,Miocene,Lower,Burdigalian,Discorbis bolivarensis / B,,20.45,15.98,high,
+Lower Miocene (Aquitanian) Lenticulina jeffersonensis,159,152,stage_pick,Miocene,Lower,Aquitanian,Lenticulina jeffersonensis,,23.04,20.45,high,
+local white arenaceous fauna,157,103,local_marker,,,,white arenaceous fauna,local marker,,,high,
+Upper Eocene (Priabonian) Globigerinatheka semiinvoluta,156,148,stage_pick,Eocene,Upper,Priabonian,Globigerinatheka semiinvoluta,,37.71,33.9,high,
+Upper Miocene (Tortonian) Helicosphaera walbersdorfensis,155,147,stage_pick,Miocene,Upper,Tortonian,Helicosphaera walbersdorfensis,,11.63,7.246,high,
+Upper Miocene (Tortonian) Robulus 15,154,149,stage_pick,Miocene,Upper,Tortonian,Robulus 15,,11.63,7.246,high,
+Lower Miocene (Burdigalian) Reticulofenestra gartneri,154,142,stage_pick,Miocene,Lower,Burdigalian,Reticulofenestra gartneri,,20.45,15.98,high,
+Middle Miocene (Serravallian) Discoaster sanmiguelensis acme,153,148,stage_pick,Miocene,Middle,Serravallian,Discoaster sanmiguelensis,acme,13.82,11.63,high,
+Lower Oligocene (Rupelian) Helicosphaera compacta,152,137,stage_pick,Oligocene,Lower,Rupelian,Helicosphaera compacta,,33.9,27.3,high,
+Lower Pleistocene (Calabrian) Gephyrocapsa aperta acme,148,144,stage_pick,Pleistocene,Lower,Calabrian,Gephyrocapsa aperta,acme,1.8,0.774,high,
+Lower Oligocene (Rupelian) Reticulofenestra umbilica,147,130,stage_pick,Oligocene,Lower,Rupelian,Reticulofenestra umbilica,,33.9,27.3,high,
+Upper Miocene (Tortonian) Planulina renzi,146,143,stage_pick,Miocene,Upper,Tortonian,Planulina renzi,,11.63,7.246,high,
+Upper Miocene (Tortonian) Reticulofenestra gelida acme,146,143,stage_pick,Miocene,Upper,Tortonian,Reticulofenestra gelida,acme,11.63,7.246,high,
+Lower Miocene (Burdigalian) Globigerina binaensis,146,143,stage_pick,Miocene,Lower,Burdigalian,Globigerina binaensis,,20.45,15.98,high,
+Upper Oligocene (Chattian) Globigerina angulisuturalis,146,136,stage_pick,Oligocene,Upper,Chattian,Globigerina angulisuturalis,,27.3,23.04,high,
+Lower Miocene (Burdigalian) Helicosphaera mediterranea,145,141,stage_pick,Miocene,Lower,Burdigalian,Helicosphaera mediterranea,,20.45,15.98,high,
+gray shale,142,102,lithology_fauna,,,,,,,,high,
+Upper Miocene (Tortonian) Discoaster exilis,141,140,stage_pick,Miocene,Upper,Tortonian,Discoaster exilis,,11.63,7.246,high,
+transported outer shelf facies,139,57,lithology_fauna,,,,,,,,high,
+Lower Eocene (Ypresian) Radiolarian acme B,138,115,stage_pick,Eocene,Lower,Ypresian,Radiolarian,acme B,56.0,48.07,high,
+Lower Miocene (Burdigalian) Orthorhabdus serratus,137,130,stage_pick,Miocene,Lower,Burdigalian,Orthorhabdus serratus,,20.45,15.98,high,
+Lower Oligocene (Rupelian) Turborotalia increbescens,136,123,stage_pick,Oligocene,Lower,Rupelian,Turborotalia increbescens,,33.9,27.3,high,
+Lower Miocene (Aquitanian) Lenticulina hanseni,136,129,stage_pick,Miocene,Lower,Aquitanian,Lenticulina hanseni,,23.04,20.45,high,
+Upper Miocene (Messinian) Bolivina denticulata,134,132,stage_pick,Miocene,Upper,Messinian,Bolivina denticulata,,7.246,5.333,high,
+Upper Miocene (Tortonian) Catinaster calyculus,132,128,stage_pick,Miocene,Upper,Tortonian,Catinaster calyculus,,11.63,7.246,high,
+Upper Miocene (Messinian) Discoaster berggrenii C,131,124,stage_pick,Miocene,Upper,Messinian,Discoaster berggrenii C,,7.246,5.333,high,
+Upper Miocene (Messinian) Reophax davepopei,131,130,stage_pick,Miocene,Upper,Messinian,Reophax davepopei,,7.246,5.333,high,
+non-marine sediment,130,74,lithology_fauna,,,,,,,,high,
+shell fragments,130,109,lithology_fauna,,,,,,,,high,
+Lower Eocene (Ypresian) Fasciculithus tympaniformis,129,120,stage_pick,Eocene,Lower,Ypresian,Fasciculithus tympaniformis,,56.0,48.07,high,
+Lower Miocene (Aquitanian) Planulina palmerae,129,124,stage_pick,Miocene,Lower,Aquitanian,Planulina palmerae,,23.04,20.45,high,
+Upper Pliocene (Piacenzian) Cassidulina laevigata carinata acme / L,127,126,stage_pick,Pliocene,Upper,Piacenzian,Cassidulina laevigata carinata acme / L,,3.6,2.58,high,
+Upper Eocene (Priabonian) Globorotalia pomeroli,127,120,stage_pick,Eocene,Upper,Priabonian,Globorotalia pomeroli,,37.71,33.9,high,
+Upper Miocene (Tortonian) Discoaster calcaris,124,123,stage_pick,Miocene,Upper,Tortonian,Discoaster calcaris,,11.63,7.246,high,
+siltstone,118,75,lithology_fauna,,,,,,,,high,
+Middle Eocene (Bartonian) Chiasmolithus grandis,117,108,stage_pick,Eocene,Middle,Bartonian,Chiasmolithus grandis,,41.03,37.71,high,
+Upper Miocene (Tortonian) Eponides mansfieldi,117,113,stage_pick,Miocene,Upper,Tortonian,Eponides mansfieldi,,11.63,7.246,high,
+Upper Miocene (Tortonian) Cibicides inflata,116,115,stage_pick,Miocene,Upper,Tortonian,Cibicides inflata,,11.63,7.246,high,
+Middle Miocene (Serravallian) Fohsella praefohsi,116,115,stage_pick,Miocene,Middle,Serravallian,Fohsella praefohsi,,13.82,11.63,high,
+Middle Miocene (Serravallian) Cyclicargolithus floridanus,115,111,stage_pick,Miocene,Middle,Serravallian,Cyclicargolithus floridanus,,13.82,11.63,high,
+Upper Oligocene (Chattian) Paragloborotalia opima nana,114,106,stage_pick,Oligocene,Upper,Chattian,Paragloborotalia opima nana,,27.3,23.04,high,
+Lower Miocene (Burdigalian) Catapsydrax stainforthi,114,107,stage_pick,Miocene,Lower,Burdigalian,Catapsydrax stainforthi,,20.45,15.98,high,
+Lower Oligocene (Rupelian) Globigerina gortani,114,102,stage_pick,Oligocene,Lower,Rupelian,Globigerina gortani,,33.9,27.3,high,
+Middle Eocene (Bartonian) Sphenolithus furcatolithoides,111,107,stage_pick,Eocene,Middle,Bartonian,Sphenolithus furcatolithoides,,41.03,37.71,high,
+Lower Eocene (Ypresian) Tribrachiatus orthostylus,110,105,stage_pick,Eocene,Lower,Ypresian,Tribrachiatus orthostylus,,56.0,48.07,high,
+Lower Miocene (Burdigalian) Sphenolithus conicus,110,107,stage_pick,Miocene,Lower,Burdigalian,Sphenolithus conicus,,20.45,15.98,high,
+Upper Pliocene (Piacenzian) Cycloperfolithus carlae,109,101,stage_pick,Pliocene,Upper,Piacenzian,Cycloperfolithus carlae,,3.6,2.58,high,
+Middle Miocene (Serravallian) Calcidiscus premacintyrei,107,103,stage_pick,Miocene,Middle,Serravallian,Calcidiscus premacintyrei,,13.82,11.63,high,
+Lower Pleistocene (Calabrian) Lithostromation perdurum,106,102,stage_pick,Pleistocene,Lower,Calabrian,Lithostromation perdurum,,1.8,0.774,high,
+Lower Eocene (Ypresian) Tribrachiatus bramlettei,106,98,stage_pick,Eocene,Lower,Ypresian,Tribrachiatus bramlettei,,56.0,48.07,high,
+Lower Eocene (Ypresian) Morozovella rex / subbotinae,104,98,stage_pick,Eocene,Lower,Ypresian,Morozovella rex / subbotinae,,56.0,48.07,high,
+Upper Miocene (Messinian) Discoaster quinqueramus acme,100,99,stage_pick,Miocene,Upper,Messinian,Discoaster quinqueramus,acme,7.246,5.333,high,
+Upper Miocene (Tortonian) Cibicides carstensi increase,98,97,stage_pick,Miocene,Upper,Tortonian,Cibicides carstensi,increase,11.63,7.246,high,
+Lower Miocene (Burdigalian) Siphogenerina fredsmithi,94,89,stage_pick,Miocene,Lower,Burdigalian,Siphogenerina fredsmithi,,20.45,15.98,high,
+Middle Eocene (Bartonian) Sphenolithus spiniger,93,89,stage_pick,Eocene,Middle,Bartonian,Sphenolithus spiniger,,41.03,37.71,high,
+Lower Miocene (Aquitanian) Cyclicargolithus abisectus increase,92,90,stage_pick,Miocene,Lower,Aquitanian,Cyclicargolithus abisectus,increase,23.04,20.45,high,
+Lower Eocene (Ypresian) Toweius pertusus,92,88,stage_pick,Eocene,Lower,Ypresian,Toweius pertusus,,56.0,48.07,high,
+Lower Eocene (Ypresian) Acarinina wilcoxensis,92,88,stage_pick,Eocene,Lower,Ypresian,Acarinina wilcoxensis,,56.0,48.07,high,
+Lower Oligocene (Rupelian) Sphenolithus akropodus,92,82,stage_pick,Oligocene,Lower,Rupelian,Sphenolithus akropodus,,33.9,27.3,high,
+Middle Eocene (Lutetian) Igorina broedermanni,91,85,stage_pick,Eocene,Middle,Lutetian,Igorina broedermanni,,48.07,41.03,high,
+Upper Oligocene (Chattian) Sphenolithus delphix,91,87,stage_pick,Oligocene,Upper,Chattian,Sphenolithus delphix,,27.3,23.04,high,
+Lower Eocene (Ypresian) Radiolarian acme C,91,84,stage_pick,Eocene,Lower,Ypresian,Radiolarian,acme C,56.0,48.07,high,
+Lower Eocene (Ypresian) Fasciculithus involutus,91,87,stage_pick,Eocene,Lower,Ypresian,Fasciculithus involutus,,56.0,48.07,high,
+Lower Miocene (Burdigalian) Globigerinoides primordius,91,86,stage_pick,Miocene,Lower,Burdigalian,Globigerinoides primordius,,20.45,15.98,high,
+Lower Oligocene (Rupelian) Reticulofenestra circus,88,80,stage_pick,Oligocene,Lower,Rupelian,Reticulofenestra circus,,33.9,27.3,high,
+Middle Eocene (Bartonian) Acarinina spinuloinflata,86,81,stage_pick,Eocene,Middle,Bartonian,Acarinina spinuloinflata,,41.03,37.71,high,
+Lower Pleistocene (Gelasian) Calcidiscus macintyrei increase,84,84,stage_pick,Pleistocene,Lower,Gelasian,Calcidiscus macintyrei,increase,2.58,1.8,high,
+Lower Miocene (Aquitanian) Helicosphaera recta,83,80,stage_pick,Miocene,Lower,Aquitanian,Helicosphaera recta,,23.04,20.45,high,
+Lower Oligocene (Rupelian) Sphenolithus pseudoradians,83,80,stage_pick,Oligocene,Lower,Rupelian,Sphenolithus pseudoradians,,33.9,27.3,high,
+Upper (Late) Miocene,83,82,stage_pick,Miocene,Upper,,,epoch/series pick,11.63,5.333,medium,"series/epoch only, no stage; ages are the full series/epoch span; Early/Late synonym given in parentheses"
+Middle Eocene (Lutetian) Morozovella aragonensis,82,78,stage_pick,Eocene,Middle,Lutetian,Morozovella aragonensis,,48.07,41.03,high,
+Upper Eocene (Priabonian) Discoaster saipanensis,82,82,stage_pick,Eocene,Upper,Priabonian,Discoaster saipanensis,,37.71,33.9,high,
+gypsum,81,69,lithology_fauna,,,,,,,,high,
+Lower Oligocene (Rupelian) Discoaster nodifer,81,75,stage_pick,Oligocene,Lower,Rupelian,Discoaster nodifer,,33.9,27.3,high,
+Lower Pleistocene (Gelasian) Menardella pertenuis,81,80,stage_pick,Pleistocene,Lower,Gelasian,Menardella pertenuis,,2.58,1.8,high,
+Upper Eocene (Priabonian) Globigerinatheka mexicana,81,78,stage_pick,Eocene,Upper,Priabonian,Globigerinatheka mexicana,,37.71,33.9,high,
+Upper Oligocene (Chattian) Clausicoccus fenestratus,80,77,stage_pick,Oligocene,Upper,Chattian,Clausicoccus fenestratus,,27.3,23.04,high,
+Upper Paleocene (Thanetian) Ericsonia robusta,79,73,stage_pick,Paleocene,Upper,Thanetian,Ericsonia robusta,,59.24,56.0,high,
+Middle Eocene (Bartonian) Truncorotaloides rohri,79,75,stage_pick,Eocene,Middle,Bartonian,Truncorotaloides rohri,,41.03,37.71,high,
+Upper Paleocene (Thanetian) Bathysiphon spp increase,79,69,stage_pick,Paleocene,Upper,Thanetian,Bathysiphon spp,increase,59.24,56.0,high,spp = several species
+Middle Eocene (Lutetian) Discoaster lodoensis,78,75,stage_pick,Eocene,Middle,Lutetian,Discoaster lodoensis,,48.07,41.03,high,
+Lower Eocene (Ypresian) Morozovella aequa,78,74,stage_pick,Eocene,Lower,Ypresian,Morozovella aequa,,56.0,48.07,high,
+Lower Pliocene (Zanclean) Globorotalia plesiotumida acme,77,74,stage_pick,Pliocene,Lower,Zanclean,Globorotalia plesiotumida,acme,5.333,3.6,high,
+Lower Eocene (Ypresian) Morozovella velascoenesis,76,71,stage_pick,Eocene,Lower,Ypresian,Morozovella velascoenesis,,56.0,48.07,medium,taxon spelling suspect: probably Morozovella velascoensis; stage age unaffected
+Lower Paleocene (Danian) Parasubbotina pseudobulloides,76,73,stage_pick,Paleocene,Lower,Danian,Parasubbotina pseudobulloides,,66.0,61.66,high,
+Upper Oligocene (Chattian) Triquetrorhabdulus carinatus acme,75,70,stage_pick,Oligocene,Upper,Chattian,Triquetrorhabdulus carinatus,acme,27.3,23.04,high,
+Upper Cretaceous (Cenomanian) Favusella washitensis,74,67,stage_pick,Cretaceous,Upper,Cenomanian,Favusella washitensis,,100.5,93.9,high,
+Lower Oligocene (Rupelian) Reticulofenestra hillae,73,71,stage_pick,Oligocene,Lower,Rupelian,Reticulofenestra hillae,,33.9,27.3,high,
+Upper Cretaceous (Turonian) Helvetoglobotruncana helvetica,71,65,stage_pick,Cretaceous,Upper,Turonian,Helvetoglobotruncana helvetica,,93.9,89.8,high,
+Upper Paleocene (Thanetian) Subbotina triloculinoides,71,68,stage_pick,Paleocene,Upper,Thanetian,Subbotina triloculinoides,,59.24,56.0,high,
+Upper Miocene (Tortonian) Cibicides trincherasensis,70,70,stage_pick,Miocene,Upper,Tortonian,Cibicides trincherasensis,,11.63,7.246,high,
+Upper Miocene (Messinian) Bigenerina irregularis / 6,69,68,stage_pick,Miocene,Upper,Messinian,Bigenerina irregularis / 6,,7.246,5.333,high,
+Lower Miocene (Burdigalian) Saracenaria sp. / D,68,66,stage_pick,Miocene,Lower,Burdigalian,Saracenaria sp. / D,,20.45,15.98,high,
+Lower Pleistocene (Calabrian) Reticulofenestra asanoi,68,68,stage_pick,Pleistocene,Lower,Calabrian,Reticulofenestra asanoi,,1.8,0.774,high,
+Upper Paleocene (Thanetian) Planulorotalites pseudomenardii,67,65,stage_pick,Paleocene,Upper,Thanetian,Planulorotalites pseudomenardii,,59.24,56.0,medium,taxon spelling suspect: probably Planorotalites pseudomenardii (genus spelled Planorotalites elsewhere in dump); stage age unaffected
+Upper Eocene (Priabonian) Subbotina linaperta,66,62,stage_pick,Eocene,Upper,Priabonian,Subbotina linaperta,,37.71,33.9,high,
+oxidized shale,66,42,lithology_fauna,,,,,,,,high,
+Upper Oligocene (Chattian) Globigerina sellii,66,64,stage_pick,Oligocene,Upper,Chattian,Globigerina sellii,,27.3,23.04,high,
+Lower Eocene (Ypresian) Tribrachiatus contortus,65,61,stage_pick,Eocene,Lower,Ypresian,Tribrachiatus contortus,,56.0,48.07,high,
+Upper Miocene (Tortonian) Discoaster exilis increase,65,63,stage_pick,Miocene,Upper,Tortonian,Discoaster exilis,increase,11.63,7.246,high,
+Lower Eocene (Ypresian) Acarinina soldadoensis,65,63,stage_pick,Eocene,Lower,Ypresian,Acarinina soldadoensis,,56.0,48.07,high,
+Middle Miocene (Langhian) Cibicides 38,64,61,stage_pick,Miocene,Middle,Langhian,Cibicides 38,,15.98,13.82,high,
+Middle Eocene (Bartonian) Truncorotaloides topilensis,63,62,stage_pick,Eocene,Middle,Bartonian,Truncorotaloides topilensis,,41.03,37.71,high,
+deepwater facies Harang,63,62,lithology_fauna,,,,Harang,,,,medium,deepwater facies named after a fauna/local name; no stage in string
+Lower Cretaceous Ferry Lake Anhydrite,62,57,lithostratigraphic_unit,Cretaceous,Lower,,,lithostratigraphic/provincial unit,,,low,unit: Ferry Lake Anhydrite
+Upper Paleocene (Thanetian) Heliolithus kleinpellii,62,59,stage_pick,Paleocene,Upper,Thanetian,Heliolithus kleinpellii,,59.24,56.0,high,
+Jurassic Norphlet Formation,62,59,lithostratigraphic_unit,Jurassic,,,,lithostratigraphic/provincial unit,,,low,unit: Norphlet Formation
+Lower Miocene (Burdigalian) Gyroidina 8,62,62,stage_pick,Miocene,Lower,Burdigalian,Gyroidina 8,,20.45,15.98,high,
+Middle Eocene (Bartonian) Turborotalia frontosa,61,58,stage_pick,Eocene,Middle,Bartonian,Turborotalia frontosa,,41.03,37.71,high,
+Upper Cretaceous (Cenomanian) Rotalipora appenninica,61,54,stage_pick,Cretaceous,Upper,Cenomanian,Rotalipora appenninica,,100.5,93.9,high,
+miliolid limestone,61,33,lithology_fauna,,,,,,,,high,
+Lower Eocene (Ypresian) Morozovella formosa formosa,61,61,stage_pick,Eocene,Lower,Ypresian,Morozovella formosa formosa,,56.0,48.07,high,
+transported inner shelf facies,61,38,lithology_fauna,,,,,,,,high,
+Lower Miocene (Aquitanian) Triquetrorhabdulus challengeri,59,57,stage_pick,Miocene,Lower,Aquitanian,Triquetrorhabdulus challengeri,,23.04,20.45,high,
+Middle Eocene (Bartonian) Chiasmolithus solitus,58,54,stage_pick,Eocene,Middle,Bartonian,Chiasmolithus solitus,,41.03,37.71,high,
+Jurassic Smackover Formation,56,44,lithostratigraphic_unit,Jurassic,,,,lithostratigraphic/provincial unit,,,low,unit: Smackover Formation
+Lower Oligocene (Rupelian) Pseudohastigerina micra,56,52,stage_pick,Oligocene,Lower,Rupelian,Pseudohastigerina micra,,33.9,27.3,high,
+Lower Cretaceous-Upper Jurassic Cotton Valley Group/Provincial Stage,56,49,stage_pick,Cretaceous-Jurassic,Lower-Upper,,,,,,low,mixed range; unit: Cotton Valley Group/Provincial Stage
+Lower Eocene (Ypresian) Prinsius bisulcus,56,56,stage_pick,Eocene,Lower,Ypresian,Prinsius bisulcus,,56.0,48.07,high,
+Lower Oligocene (Rupelian) Lanternithus minutus,56,52,stage_pick,Oligocene,Lower,Rupelian,Lanternithus minutus,,33.9,27.3,high,
+Upper Paleocene (Thanetian) Fasciculithus billii,55,54,stage_pick,Paleocene,Upper,Thanetian,Fasciculithus billii,,59.24,56.0,high,
+Lower Eocene (Ypresian) Discoaster kuepperi,55,54,stage_pick,Eocene,Lower,Ypresian,Discoaster kuepperi,,56.0,48.07,high,
+Lower Paleocene (Danian) Praemurica uncinata,55,55,stage_pick,Paleocene,Lower,Danian,Praemurica uncinata,,66.0,61.66,high,
+Upper Cretaceous (Maastrichtian) Globotruncana ventricosa,54,54,stage_pick,Cretaceous,Upper,Maastrichtian,Globotruncana ventricosa,,72.2,66.0,high,
+Middle Pleistocene (Ionian) Gephyrocapsa caribbeanica increase,54,54,stage_pick,Pleistocene,Middle,Ionian,Gephyrocapsa caribbeanica,increase,0.774,0.129,medium,Ionian is an informal name; ICS formal equivalent Chibanian (ratified 2020). Ages = Middle Pleistocene/Chibanian
+local marker ostracod (see remarks),54,29,local_marker,,,,ostracod,local marker,,,high,see remarks
+Lower (Early) Cretaceous,54,51,stage_pick,Cretaceous,Lower,,,epoch/series pick,143.1,100.5,medium,"series/epoch only, no stage; ages are the full series/epoch span; Early/Late synonym given in parentheses"
+Lower Cretaceous Paluxy Formation,53,53,lithostratigraphic_unit,Cretaceous,Lower,,,lithostratigraphic/provincial unit,,,low,unit: Paluxy Formation
+Lower Pleistocene (Calabrian) Scyphosphaera pulcherima,53,53,stage_pick,Pleistocene,Lower,Calabrian,Scyphosphaera pulcherima,,1.8,0.774,medium,taxon spelling suspect: probably Scyphosphaera pulcherrima; stage age unaffected
+Upper Eocene (Priabonian) Globigerinatheka tropicalis,53,52,stage_pick,Eocene,Upper,Priabonian,Globigerinatheka tropicalis,,37.71,33.9,high,
+Lower Eocene (Ypresian) Prinsius martinii,52,51,stage_pick,Eocene,Lower,Ypresian,Prinsius martinii,,56.0,48.07,high,
+Upper Miocene (Tortonian) Discoaster musicus,52,52,stage_pick,Miocene,Upper,Tortonian,Discoaster musicus,,11.63,7.246,high,
+Lower Eocene (Ypresian) Toweius eminens,52,51,stage_pick,Eocene,Lower,Ypresian,Toweius eminens,,56.0,48.07,high,
+Lower Cretaceous Mooringsport Formation,52,50,lithostratigraphic_unit,Cretaceous,Lower,,,lithostratigraphic/provincial unit,,,low,unit: Mooringsport Formation
+Upper Miocene (Tortonian) Bigenerina 2,51,50,stage_pick,Miocene,Upper,Tortonian,Bigenerina 2,,11.63,7.246,high,
+Lower Paleocene (Danian) Praemurica trinidadensis,51,44,stage_pick,Paleocene,Lower,Danian,Praemurica trinidadensis,,66.0,61.66,high,
+Upper Cretaceous (Cenomanian) Rotalipora greenhornensis,50,50,stage_pick,Cretaceous,Upper,Cenomanian,Rotalipora greenhornensis,,100.5,93.9,high,
+Upper Paleocene (Thanetian) Heliolithus riedelli,49,47,stage_pick,Paleocene,Upper,Thanetian,Heliolithus riedelli,,59.24,56.0,high,
+Lower Cretaceous (Albian) Planomalina buxtorfi,49,46,stage_pick,Cretaceous,Lower,Albian,Planomalina buxtorfi,,113.2,100.5,high,
+Upper Cretaceous (Cenomanian) Coriollithon kennedyi,49,46,stage_pick,Cretaceous,Upper,Cenomanian,Coriollithon kennedyi,,100.5,93.9,medium,taxon spelling suspect: probably Corollithion kennedyi; stage age unaffected
+salt weld,48,41,structure_surface,,,,,,,,high,
+Lower Eocene (Ypresian) Morozovella quetra,48,46,stage_pick,Eocene,Lower,Ypresian,Morozovella quetra,,56.0,48.07,high,
+Upper Miocene (Tortonian) Discoaster bellus,48,46,stage_pick,Miocene,Upper,Tortonian,Discoaster bellus,,11.63,7.246,high,
+Upper Paleocene (Thanetian) Heliolithus cantabriae,48,45,stage_pick,Paleocene,Upper,Thanetian,Heliolithus cantabriae,,59.24,56.0,high,
+Middle Eocene (Lutetian) Chiasmolithus gigas,47,46,stage_pick,Eocene,Middle,Lutetian,Chiasmolithus gigas,,48.07,41.03,high,
+Upper Cretaceous (Maastrichtian) Rosita fornicata,47,47,stage_pick,Cretaceous,Upper,Maastrichtian,Rosita fornicata,,72.2,66.0,high,
+Upper Eocene (Priabonian) Sphenolithus obtusus,47,47,stage_pick,Eocene,Upper,Priabonian,Sphenolithus obtusus,,37.71,33.9,high,
+Lower Cretaceous (Albian) Orbitolina texana,47,40,stage_pick,Cretaceous,Lower,Albian,Orbitolina texana,,113.2,100.5,high,
+Middle Eocene (Lutetian) Nannotetrina fulgens,47,46,stage_pick,Eocene,Middle,Lutetian,Nannotetrina fulgens,,48.07,41.03,high,
+Upper Pliocene (Piacenzian) Textularia 1,47,45,stage_pick,Pliocene,Upper,Piacenzian,Textularia 1,,3.6,2.58,high,
+Lower Eocene (Ypresian) Toweius callosus,46,44,stage_pick,Eocene,Lower,Ypresian,Toweius callosus,,56.0,48.07,high,
+Upper Eocene (Priabonian) Hantkenina alabamensis,46,41,stage_pick,Eocene,Upper,Priabonian,Hantkenina alabamensis,,37.71,33.9,high,
+Lower Cretaceous (Albian) Biticinella breggiensis,46,40,stage_pick,Cretaceous,Lower,Albian,Biticinella breggiensis,,113.2,100.5,high,
+Upper Oligocene (Chattian) Discorbis gravelli,45,43,stage_pick,Oligocene,Upper,Chattian,Discorbis gravelli,,27.3,23.04,high,
+Lower Paleocene (Danian) Praemurica inconstans,45,43,stage_pick,Paleocene,Lower,Danian,Praemurica inconstans,,66.0,61.66,high,
+Lower Pliocene (Zanclean) Discoaster quintatus,45,43,stage_pick,Pliocene,Lower,Zanclean,Discoaster quintatus,,5.333,3.6,high,
+Lower Pliocene (Zanclean) Sphenolithus verensis,45,43,stage_pick,Pliocene,Lower,Zanclean,Sphenolithus verensis,,5.333,3.6,high,
+Lower Pleistocene (Calabrian) Pseudoemiliania pacifica,45,43,stage_pick,Pleistocene,Lower,Calabrian,Pseudoemiliania pacifica,,1.8,0.774,high,
+Lower Eocene (Ypresian) Rzehakina epigona,45,45,stage_pick,Eocene,Lower,Ypresian,Rzehakina epigona,,56.0,48.07,high,
+sandstone,43,38,lithology_fauna,,,,,,,,high,
+Upper Cretaceous (Campanian) Globotruncanita elevata,43,42,stage_pick,Cretaceous,Upper,Campanian,Globotruncanita elevata,,83.6,72.2,high,
+ash,43,26,lithology_fauna,,,,,,,,high,
+Lower Oligocene (Rupelian) Chiloguembelina cubensis,43,39,stage_pick,Oligocene,Lower,Rupelian,Chiloguembelina cubensis,,33.9,27.3,high,
+Lower Miocene (Aquitanian) Sphenolithus dissimilis,42,41,stage_pick,Miocene,Lower,Aquitanian,Sphenolithus dissimilis,,23.04,20.45,high,
+Middle Eocene (Lutetian) Globigerinoides higginsi,42,41,stage_pick,Eocene,Middle,Lutetian,Globigerinoides higginsi,,48.07,41.03,high,
+Middle Eocene (Lutetian) Discoaster wemmelensis,42,41,stage_pick,Eocene,Middle,Lutetian,Discoaster wemmelensis,,48.07,41.03,high,
+Upper Cretaceous (Campanian) Eiffellithus eximius,41,41,stage_pick,Cretaceous,Upper,Campanian,Eiffellithus eximius,,83.6,72.2,high,
+Miocene,41,40,stage_pick,Miocene,,,,epoch/series pick,23.04,5.333,medium,"series/epoch only, no stage; ages are the full series/epoch span"
+Lower Cretaceous (Aptian) Choffatella decipiens,41,37,stage_pick,Cretaceous,Lower,Aptian,Choffatella decipiens,,121.4,113.2,high,
+Lower Eocene (Ypresian) Morozovella acuta,41,39,stage_pick,Eocene,Lower,Ypresian,Morozovella acuta,,56.0,48.07,high,
+Lower Cretaceous Rodessa Formation,41,41,lithostratigraphic_unit,Cretaceous,Lower,,,lithostratigraphic/provincial unit,,,low,unit: Rodessa Formation
+Lower Cretaceous (Aptian) Nannoconus steinmanni,41,38,stage_pick,Cretaceous,Lower,Aptian,Nannoconus steinmanni,,121.4,113.2,high,
+fault,41,40,structure_surface,,,,,,,,high,
+Lower Cretaceous Fredericksburg Group/Provincial Stage,41,39,provincial_unit,Cretaceous,Lower,,,lithostratigraphic/provincial unit,,,low,unit: Fredericksburg Group/Provincial Stage
+Middle Eocene (Bartonian) Orbulinoides beckmanni,41,40,stage_pick,Eocene,Middle,Bartonian,Orbulinoides beckmanni,,41.03,37.71,high,
+Jurassic Haynesville Formation,40,39,lithostratigraphic_unit,Jurassic,,,,lithostratigraphic/provincial unit,,,low,unit: Haynesville Formation
+Lower Oligocene (Rupelian) Cibicides pippeni,40,34,stage_pick,Oligocene,Lower,Rupelian,Cibicides pippeni,,33.9,27.3,high,
+Upper Cretaceous (Cenomanian) Rotalipora cushmani,39,39,stage_pick,Cretaceous,Upper,Cenomanian,Rotalipora cushmani,,100.5,93.9,high,
+Upper Paleocene (Thanetian) Morozovella angulata,39,37,stage_pick,Paleocene,Upper,Thanetian,Morozovella angulata,,59.24,56.0,high,
+charophytes,39,25,lithology_fauna,,,,Charophyta,,,,high,non-marine indicator
+Upper Paleocene (Thanetian) Fasciculithus ullii,38,37,stage_pick,Paleocene,Upper,Thanetian,Fasciculithus ullii,,59.24,56.0,high,
+Lower Oligocene (Rupelian) Helicosphaera reticulata,38,38,stage_pick,Oligocene,Lower,Rupelian,Helicosphaera reticulata,,33.9,27.3,high,
+Upper Cretaceous (Maastrichtian) Abathomphalus mayaroensis,37,36,stage_pick,Cretaceous,Upper,Maastrichtian,Abathomphalus mayaroensis,,72.2,66.0,high,
+inclusion in salt,37,27,structure_surface,,,,,,,,high,sediment inclusion within salt body
+Middle Eocene (Bartonian) Morozovella lehneri,37,37,stage_pick,Eocene,Middle,Bartonian,Morozovella lehneri,,41.03,37.71,high,
+Lower Eocene (Ypresian) Subbotina velascoensis,37,31,stage_pick,Eocene,Lower,Ypresian,Subbotina velascoensis,,56.0,48.07,high,
+deepwater facies Listerella fauna,36,36,lithology_fauna,,,,Listerella fauna,,,,medium,deepwater facies named after a fauna/local name; no stage in string
+Upper Oligocene (Chattian) Heterostegina texana,36,35,stage_pick,Oligocene,Upper,Chattian,Heterostegina texana,,27.3,23.04,high,
+Upper Cretaceous (Maastrichtian) Globotruncana lapparenti,36,36,stage_pick,Cretaceous,Upper,Maastrichtian,Globotruncana lapparenti,,72.2,66.0,high,
+Lower Cretaceous Albian Stage,36,28,stage_pick,Cretaceous,Lower,Albian,,stage pick,113.2,100.5,high,stage named without marker taxon ('<stage> Stage' form)
+Lower Cretaceous (Albian) Ticinella roberti / bejaouaensis,36,32,stage_pick,Cretaceous,Lower,Albian,Ticinella roberti / bejaouaensis,,113.2,100.5,high,
+Upper Paleocene (Selandian) Fasciculithus chowii,35,33,stage_pick,Paleocene,Upper,Selandian,Fasciculithus chowii,,61.66,59.24,high,Selandian under 'Upper Paleocene' is Gulf Coast usage; ICS chart does not subdivide Paleocene into series
+Lower Cretaceous (Albian) Eocytheropteron trinitiensis (ostracod),35,34,stage_pick,Cretaceous,Lower,Albian,Eocytheropteron trinitiensis,,113.2,100.5,high,group: ostracod
+Lower Eocene (Ypresian) Discoaster mahmoudii,35,34,stage_pick,Eocene,Lower,Ypresian,Discoaster mahmoudii,,56.0,48.07,high,
+Upper Oligocene (Chattian) Marginulina vaginata,35,33,stage_pick,Oligocene,Upper,Chattian,Marginulina vaginata,,27.3,23.04,high,
+Lower Cretaceous Hosston (Travis Peak) Formation,35,34,lithostratigraphic_unit,Cretaceous,Lower,,,lithostratigraphic/provincial unit,,,low,unit: Hosston (Travis Peak) Formation
+Lower Cretaceous (Albian) Rotalipora ticinensis,35,30,stage_pick,Cretaceous,Lower,Albian,Rotalipora ticinensis,,113.2,100.5,high,
+Lower Oligocene (Rupelian) Globigerina tapuriensis,35,32,stage_pick,Oligocene,Lower,Rupelian,Globigerina tapuriensis,,33.9,27.3,high,
+Middle Eocene (Lutetian) Blackites gladius,34,34,stage_pick,Eocene,Middle,Lutetian,Blackites gladius,,48.07,41.03,high,
+Upper Miocene (Tortonian) Textularia G,34,31,stage_pick,Miocene,Upper,Tortonian,Textularia G,,11.63,7.246,high,
+Lower Oligocene (Rupelian) Ismolithus recurvus,34,34,stage_pick,Oligocene,Lower,Rupelian,Ismolithus recurvus,,33.9,27.3,high,
+Middle Eocene (Lutetian) Discoaster sublodoensis,34,33,stage_pick,Eocene,Middle,Lutetian,Discoaster sublodoensis,,48.07,41.03,high,
+Middle Miocene (Serravallian) Coccolithus miopelagicus increase,34,34,stage_pick,Miocene,Middle,Serravallian,Coccolithus miopelagicus,increase,13.82,11.63,high,
+Lower Eocene (Ypresian) Acarinina angulosa,34,32,stage_pick,Eocene,Lower,Ypresian,Acarinina angulosa,,56.0,48.07,high,
+Upper Miocene (Tortonian) Discoaster hamatus large,34,34,stage_pick,Miocene,Upper,Tortonian,Discoaster hamatus large,,11.63,7.246,high,
+Upper Cretaceous (Maastrichtian) Aspidolithus parcus constrictus,34,34,stage_pick,Cretaceous,Upper,Maastrichtian,Aspidolithus parcus constrictus,,72.2,66.0,high,
+Lower Cretaceous (Albian) Coskinolinoides texanus,33,32,stage_pick,Cretaceous,Lower,Albian,Coskinolinoides texanus,,113.2,100.5,high,
+Upper Paleocene (Selandian) Cruciplacolithus tenuis increase,33,33,stage_pick,Paleocene,Upper,Selandian,Cruciplacolithus tenuis,increase,61.66,59.24,high,Selandian under 'Upper Paleocene' is Gulf Coast usage; ICS chart does not subdivide Paleocene into series
+Middle Eocene (Bartonian) Acarinina pentacamerata,33,33,stage_pick,Eocene,Middle,Bartonian,Acarinina pentacamerata,,41.03,37.71,high,
+Upper Cretaceous (Santonian) Marginotruncana renzi,33,32,stage_pick,Cretaceous,Upper,Santonian,Marginotruncana renzi,,85.7,83.6,high,
+Upper Cretaceous (Turonian) Praeglobotruncana stephani,33,32,stage_pick,Cretaceous,Upper,Turonian,Praeglobotruncana stephani,,93.9,89.8,high,
+Oligocene,33,33,stage_pick,Oligocene,,,,epoch/series pick,33.9,23.04,medium,"series/epoch only, no stage; ages are the full series/epoch span"
+oolites,32,18,lithology_fauna,,,,,,,,high,
+Upper (Late) Cretaceous,32,32,stage_pick,Cretaceous,Upper,,,epoch/series pick,100.5,66.0,medium,"series/epoch only, no stage; ages are the full series/epoch span; Early/Late synonym given in parentheses"
+Middle Eocene (Bartonian) Sphenolithus furcatolithioides increase,32,32,stage_pick,Eocene,Middle,Bartonian,Sphenolithus furcatolithioides,increase,41.03,37.71,medium,taxon spelling suspect: probably Sphenolithus furcatolithoides (also present as its own string); stage age unaffected
+Upper Oligocene (Chattian) Bolivina perca,32,31,stage_pick,Oligocene,Upper,Chattian,Bolivina perca,,27.3,23.04,high,
+Lower Pleistocene (Calabrian) Reticulofenestra asanoi acme,32,32,stage_pick,Pleistocene,Lower,Calabrian,Reticulofenestra asanoi,acme,1.8,0.774,high,
+Middle Miocene,32,31,stage_pick,Miocene,Middle,,,epoch/series pick,15.98,11.63,medium,"series/epoch only, no stage; ages are the full series/epoch span"
+calcite,32,30,lithology_fauna,,,,,,,,high,
+Upper-Lower Cretaceous Washita Group/Provincial Stage,32,32,stage_pick,Cretaceous,Upper-Lower,,,,,,low,mixed range; unit: Washita Group/Provincial Stage
+Upper Cretaceous Maastrichtian Stage,32,31,stage_pick,Cretaceous,Upper,Maastrichtian,,stage pick,72.2,66.0,high,stage named without marker taxon ('<stage> Stage' form)
+Lower Cretaceous (Berriasian) Polycostella senaria,32,28,stage_pick,Cretaceous,Lower,Berriasian,Polycostella senaria,,143.1,137.05,high,
+Upper Cretaceous (Santonian) Dicarinella concavata,31,29,stage_pick,Cretaceous,Upper,Santonian,Dicarinella concavata,,85.7,83.6,high,
+reefal material,31,22,lithology_fauna,,,,,,,,high,
+Upper Cretaceous (Cenomanian) Rhagodiscus asper,31,31,stage_pick,Cretaceous,Upper,Cenomanian,Rhagodiscus asper,,100.5,93.9,high,
+Upper Oligocene (Chattian) Robulus A,30,27,stage_pick,Oligocene,Upper,Chattian,Robulus A,,27.3,23.04,high,
+Lower Cretaceous Sligo (Pettet) Formation,30,28,lithostratigraphic_unit,Cretaceous,Lower,,,lithostratigraphic/provincial unit,,,low,unit: Sligo (Pettet) Formation
+Holocene Globorotalia inflata,30,30,stage_pick,Holocene,,,Globorotalia inflata,,0.0117,0.0,medium,"epoch named, no stage; ages are the full epoch span"
+Lower Cretaceous (Albian) Dictyoconus walnutensis,30,29,stage_pick,Cretaceous,Lower,Albian,Dictyoconus walnutensis,,113.2,100.5,high,
+Upper Cretaceous (Maastrichtian) Uniplanarius trifidus,30,29,stage_pick,Cretaceous,Upper,Maastrichtian,Uniplanarius trifidus,,72.2,66.0,high,
+Upper Oligocene (Chattian) Zygrhablithus bijugatus,30,28,stage_pick,Oligocene,Upper,Chattian,Zygrhablithus bijugatus,,27.3,23.04,high,
+Upper Paleocene (Selandian) Morozovella conicotruncana,30,30,stage_pick,Paleocene,Upper,Selandian,Morozovella conicotruncana,,61.66,59.24,high,Selandian under 'Upper Paleocene' is Gulf Coast usage; ICS chart does not subdivide Paleocene into series
+Upper Paleocene (Thanetian) Acarinina mckannai,30,30,stage_pick,Paleocene,Upper,Thanetian,Acarinina mckannai,,59.24,56.0,high,
+Upper Cretaceous Cenomanian Stage,30,26,stage_pick,Cretaceous,Upper,Cenomanian,,stage pick,100.5,93.9,high,stage named without marker taxon ('<stage> Stage' form)
+Upper Cretaceous Selma Chalk (or Group),30,29,lithostratigraphic_unit,Cretaceous,Upper,,,lithostratigraphic/provincial unit,,,low,unit: Selma Chalk (or Group)
+Upper Cretaceous (Campanian) Aspidolithus parcus parcus,30,28,stage_pick,Cretaceous,Upper,Campanian,Aspidolithus parcus parcus,,83.6,72.2,high,
+Lower Cretaceous (Aptian) Hedbergella trochoidea,30,27,stage_pick,Cretaceous,Lower,Aptian,Hedbergella trochoidea,,121.4,113.2,high,
+domal material,29,29,lithology_fauna,,,,,,,,high,
+Lower Miocene (Burdigalian) Ilselithina fusa,29,29,stage_pick,Miocene,Lower,Burdigalian,Ilselithina fusa,,20.45,15.98,high,
+Upper Eocene (Priabonian) Globigerinatheka barri,29,28,stage_pick,Eocene,Upper,Priabonian,Globigerinatheka barri,,37.71,33.9,high,
+Upper Jurassic (Tithonian) Polycostella beckmanni,29,26,stage_pick,Jurassic,Upper,Tithonian,Polycostella beckmanni,,149.2,143.1,high,
+Lower Pleistocene (Gelasian) Discoaster brouweri increase,29,29,stage_pick,Pleistocene,Lower,Gelasian,Discoaster brouweri,increase,2.58,1.8,high,
+Lower Cretaceous (Hauterivian) Cruciellipsis cuvillieri,29,23,stage_pick,Cretaceous,Lower,Hauterivian,Cruciellipsis cuvillieri,,132.6,125.77,high,
+Upper Miocene (Tortonian) Globorotalia siakensis,29,29,stage_pick,Miocene,Upper,Tortonian,Globorotalia siakensis,,11.63,7.246,high,
+Pliocene,29,29,stage_pick,Pliocene,,,,epoch/series pick,5.333,2.58,medium,"series/epoch only, no stage; ages are the full series/epoch span"
+Upper Jurassic (Tithonian) Hexalithus noelae,28,26,stage_pick,Jurassic,Upper,Tithonian,Hexalithus noelae,,149.2,143.1,high,
+Lower Eocene (Ypresian) Toweius crassus,28,28,stage_pick,Eocene,Lower,Ypresian,Toweius crassus,,56.0,48.07,high,
+Lower Cretaceous (Barremian) Calcicalathina oblongata,28,25,stage_pick,Cretaceous,Lower,Barremian,Calcicalathina oblongata,,125.77,121.4,high,
+Upper Paleocene (Selandian) Igorina pusilla pusilla,28,28,stage_pick,Paleocene,Upper,Selandian,Igorina pusilla pusilla,,61.66,59.24,high,Selandian under 'Upper Paleocene' is Gulf Coast usage; ICS chart does not subdivide Paleocene into series
+Lower Eocene-Upper Paleocene Wilcox Group/Provincial Stage,28,26,stage_pick,Eocene-Paleocene,Lower-Upper,,,,,,low,mixed range; unit: Wilcox Group/Provincial Stage
+Lower Miocene (Burdigalian) Cristellaria A,27,27,stage_pick,Miocene,Lower,Burdigalian,Cristellaria A,,20.45,15.98,high,
+Middle Eocene,27,25,stage_pick,Eocene,Middle,,,epoch/series pick,48.07,37.71,medium,"series/epoch only, no stage; ages are the full series/epoch span; Middle Eocene = Lutetian+Bartonian (stage equivalence)"
+Upper Cretaceous (Cenomanian) Rotalipora gandolfii,27,25,stage_pick,Cretaceous,Upper,Cenomanian,Rotalipora gandolfii,,100.5,93.9,high,
+Lower Eocene (Ypresian) Morozovella lensiformis,27,27,stage_pick,Eocene,Lower,Ypresian,Morozovella lensiformis,,56.0,48.07,high,
+Lower Cretaceous James Formation,27,26,lithostratigraphic_unit,Cretaceous,Lower,,,lithostratigraphic/provincial unit,,,low,unit: James Formation
+Middle Miocene (Serravallian) Cyclicargolithus floridanus increase,27,27,stage_pick,Miocene,Middle,Serravallian,Cyclicargolithus floridanus,increase,13.82,11.63,high,
+Lower (Early) Miocene,26,26,stage_pick,Miocene,Lower,,,epoch/series pick,23.04,15.98,medium,"series/epoch only, no stage; ages are the full series/epoch span; Early/Late synonym given in parentheses"
+Upper Paleocene (Thanetian) Prinsius martinii increase,26,26,stage_pick,Paleocene,Upper,Thanetian,Prinsius martinii,increase,59.24,56.0,high,
+Lower Oligocene (Rupelian) Bolivina mexicana,26,25,stage_pick,Oligocene,Lower,Rupelian,Bolivina mexicana,,33.9,27.3,high,
+Upper Paleocene (Selandian) Cruciplacolithus edwardsii,26,24,stage_pick,Paleocene,Upper,Selandian,Cruciplacolithus edwardsii,,61.66,59.24,high,Selandian under 'Upper Paleocene' is Gulf Coast usage; ICS chart does not subdivide Paleocene into series
+Lower Eocene (Ypresian) Chiasmolithus bidens,26,25,stage_pick,Eocene,Lower,Ypresian,Chiasmolithus bidens,,56.0,48.07,high,
+Paleocene,25,20,stage_pick,Paleocene,,,,epoch/series pick,66.0,56.0,medium,"series/epoch only, no stage; ages are the full series/epoch span"
+Lower Cretaceous (Albian) Rotalipora subticinensis,25,24,stage_pick,Cretaceous,Lower,Albian,Rotalipora subticinensis,,113.2,100.5,high,
+Lower Eocene (Ypresian) Ellipsolithus distichus,25,25,stage_pick,Eocene,Lower,Ypresian,Ellipsolithus distichus,,56.0,48.07,high,
+Upper Cretaceous Campanian Stage,25,22,stage_pick,Cretaceous,Upper,Campanian,,stage pick,83.6,72.2,high,stage named without marker taxon ('<stage> Stage' form)
+Lower Oligocene (Rupelian) Anomalina bilateralis,24,24,stage_pick,Oligocene,Lower,Rupelian,Anomalina bilateralis,,33.9,27.3,high,
+Lower Miocene (Aquitanian) Sphenolithus capricornutus,24,24,stage_pick,Miocene,Lower,Aquitanian,Sphenolithus capricornutus,,23.04,20.45,high,
+Upper Jurassic (Tithonian) Stephanolithion bigotii bigotii,24,22,stage_pick,Jurassic,Upper,Tithonian,Stephanolithion bigotii bigotii,,149.2,143.1,high,
+Upper Paleocene (Selandian) Neochiastozygus saepes,24,24,stage_pick,Paleocene,Upper,Selandian,Neochiastozygus saepes,,61.66,59.24,high,Selandian under 'Upper Paleocene' is Gulf Coast usage; ICS chart does not subdivide Paleocene into series
+Lower Miocene (Aquitanian) Discoaster saundersi,24,24,stage_pick,Miocene,Lower,Aquitanian,Discoaster saundersi,,23.04,20.45,high,
+Middle Eocene (Bartonian) Sphenolithus radians,23,23,stage_pick,Eocene,Middle,Bartonian,Sphenolithus radians,,41.03,37.71,high,
+Upper Cretaceous (Santonian) Marginotruncana sigali,23,22,stage_pick,Cretaceous,Upper,Santonian,Marginotruncana sigali,,85.7,83.6,high,
+Lower (Early) Eocene,23,20,stage_pick,Eocene,Lower,,,epoch/series pick,56.0,48.07,medium,"series/epoch only, no stage; ages are the full series/epoch span; Lower Eocene = Ypresian (stage equivalence); Early/Late synonym given in parentheses"
+Lower Cretaceous Aptian Stage,23,18,stage_pick,Cretaceous,Lower,Aptian,,stage pick,121.4,113.2,high,stage named without marker taxon ('<stage> Stage' form)
+Lower Eocene (Ypresian) Apectodinium homomorphum acme/PETM,23,22,stage_pick,Eocene,Lower,Ypresian,Apectodinium homomorphum,acme (PETM),56.0,48.07,high,
+Upper Miocene (Tortonian) Discoaster praebollii,23,18,stage_pick,Miocene,Upper,Tortonian,Discoaster praebollii,,11.63,7.246,high,
+Upper Cretaceous (Maastrichtian) Watznaueria barnesae,23,23,stage_pick,Cretaceous,Upper,Maastrichtian,Watznaueria barnesae,,72.2,66.0,high,
+Upper Jurassic (Tithonian) Watznaueria britannica increase,23,21,stage_pick,Jurassic,Upper,Tithonian,Watznaueria britannica,increase,149.2,143.1,high,
+Middle Pleistocene (Ionian) Gephyrocapsa parallela,23,23,stage_pick,Pleistocene,Middle,Ionian,Gephyrocapsa parallela,,0.774,0.129,medium,Ionian is an informal name; ICS formal equivalent Chibanian (ratified 2020). Ages = Middle Pleistocene/Chibanian
+Lower Cretaceous (Albian) Hayesites albiensis,22,22,stage_pick,Cretaceous,Lower,Albian,Hayesites albiensis,,113.2,100.5,high,
+Upper Paleocene (Selandian) Chiasmolithus danicus,22,20,stage_pick,Paleocene,Upper,Selandian,Chiasmolithus danicus,,61.66,59.24,high,Selandian under 'Upper Paleocene' is Gulf Coast usage; ICS chart does not subdivide Paleocene into series
+Middle Pleistocene (Ionian) Gephyrocapsa caribbeanica flood,22,21,stage_pick,Pleistocene,Middle,Ionian,Gephyrocapsa caribbeanica,flood,0.774,0.129,medium,Ionian is an informal name; ICS formal equivalent Chibanian (ratified 2020). Ages = Middle Pleistocene/Chibanian
+Lower Pliocene (Zanclean) Discoaster challengeri,22,20,stage_pick,Pliocene,Lower,Zanclean,Discoaster challengeri,,5.333,3.6,high,
+Middle Miocene (Langhian) Globorotalia siakensis coil-change left-to-right,22,21,stage_pick,Miocene,Middle,Langhian,Globorotalia siakensis,coil-change left-to-right,15.98,13.82,high,
+Lower Eocene (Ypresian) Rhabdosphaera inflata,22,20,stage_pick,Eocene,Lower,Ypresian,Rhabdosphaera inflata,,56.0,48.07,high,
+Upper Cretaceous (Cenomanian) Helenea chiastia,22,22,stage_pick,Cretaceous,Upper,Cenomanian,Helenea chiastia,,100.5,93.9,high,
+Upper Cretaceous (Santonian) Marginotruncana sinuosa,22,21,stage_pick,Cretaceous,Upper,Santonian,Marginotruncana sinuosa,,85.7,83.6,high,
+Upper Eocene (Priabonian) Pemma papillatum,22,22,stage_pick,Eocene,Upper,Priabonian,Pemma papillatum,,37.71,33.9,high,
+Upper Paleocene (Selandian) Planorotalites compressa,21,20,stage_pick,Paleocene,Upper,Selandian,Planorotalites compressa,,61.66,59.24,high,Selandian under 'Upper Paleocene' is Gulf Coast usage; ICS chart does not subdivide Paleocene into series
+Upper Jurassic (Oxfordian) Globuligerina oxfordiana increase,21,19,stage_pick,Jurassic,Upper,Oxfordian,Globuligerina oxfordiana,increase,161.5,154.8,high,
+Lower Oligocene (Rupelian) Marginulina texana,21,21,stage_pick,Oligocene,Lower,Rupelian,Marginulina texana,,33.9,27.3,high,
+Lower Eocene (Ypresian) Planorotalites chapmani,21,21,stage_pick,Eocene,Lower,Ypresian,Planorotalites chapmani,,56.0,48.07,high,
+Upper Cretaceous (Campanian) Lithastrinus grillii,21,19,stage_pick,Cretaceous,Upper,Campanian,Lithastrinus grillii,,83.6,72.2,high,
+salt stringer,20,12,structure_surface,,,,,,,,high,salt-related body; could also be read as lithology
+Upper Cretaceous (Cenomanian) Braarudosphaera africana,20,20,stage_pick,Cretaceous,Upper,Cenomanian,Braarudosphaera africana,,100.5,93.9,high,
+Upper Cretaceous (Campanian) Globorotalites conicus,20,20,stage_pick,Cretaceous,Upper,Campanian,Globorotalites conicus,,83.6,72.2,high,
+Lower Oligocene (Rupelian) Ericsonia formosa increase,20,19,stage_pick,Oligocene,Lower,Rupelian,Ericsonia formosa,increase,33.9,27.3,high,
+Lower Cretaceous (Albian) Cythereis fredericksburgensis (ostracod),20,20,stage_pick,Cretaceous,Lower,Albian,Cythereis fredericksburgensis,,113.2,100.5,high,group: ostracod
+Upper Oligocene (Chattian) Marginulina idiomorpha,20,19,stage_pick,Oligocene,Upper,Chattian,Marginulina idiomorpha,,27.3,23.04,high,
+Upper Oligocene (Chattian) Marginulina howei,20,18,stage_pick,Oligocene,Upper,Chattian,Marginulina howei,,27.3,23.04,high,
+Upper Miocene (Messinian) Discoaster berggrenii B,19,18,stage_pick,Miocene,Upper,Messinian,Discoaster berggrenii B,,7.246,5.333,high,
+Lower Cretaceous (Aptian) Nannoconus truitti acme,19,18,stage_pick,Cretaceous,Lower,Aptian,Nannoconus truitti,acme,121.4,113.2,high,
+Lower Cretaceous (Aptian) Micrantholithus hoschulzii,19,19,stage_pick,Cretaceous,Lower,Aptian,Micrantholithus hoschulzii,,121.4,113.2,high,
+Middle Pleistocene (Ionian) Gephyrocapsa oceanica flood,19,19,stage_pick,Pleistocene,Middle,Ionian,Gephyrocapsa oceanica,flood,0.774,0.129,medium,Ionian is an informal name; ICS formal equivalent Chibanian (ratified 2020). Ages = Middle Pleistocene/Chibanian
+Middle Eocene (Bartonian) Campylosphaera dela,19,19,stage_pick,Eocene,Middle,Bartonian,Campylosphaera dela,,41.03,37.71,high,
+Middle Miocene (Serravallian) Cibicides barnetti,19,18,stage_pick,Miocene,Middle,Serravallian,Cibicides barnetti,,13.82,11.63,high,
+Lower Oligocene,19,16,stage_pick,Oligocene,Lower,,,epoch/series pick,33.9,27.3,medium,"series/epoch only, no stage; ages are the full series/epoch span; Lower Oligocene = Rupelian (ICS chart has no Paleogene subseries; stage equivalence)"
+Upper Miocene (Tortonian) Discamminoides tobleri,19,19,stage_pick,Miocene,Upper,Tortonian,Discamminoides tobleri,,11.63,7.246,high,
+deepwater facies Pontchartrain,19,18,lithology_fauna,,,,Pontchartrain,,,,medium,deepwater facies named after a fauna/local name; no stage in string
+Lower Miocene (Burdigalian) Discoaster druggii increase,18,18,stage_pick,Miocene,Lower,Burdigalian,Discoaster druggii,increase,20.45,15.98,medium,taxon spelling suspect: probably Discoaster druggii (cf. 'Discoaster druggii increase' in dump); stage age unaffected
+Upper Jurassic (Tithonian) Reinholdella A increase,18,16,stage_pick,Jurassic,Upper,Tithonian,Reinholdella A,increase,149.2,143.1,high,
+Lower Eocene (Ypresian) Morozovella edgari,18,18,stage_pick,Eocene,Lower,Ypresian,Morozovella edgari,,56.0,48.07,high,
+Paleocene Midway Group/Provincial Stage,18,17,provincial_unit,Paleocene,,,,lithostratigraphic/provincial unit,,,low,unit: Midway Group/Provincial Stage
+Lower Cretaceous (Aptian) Nannoconid crisis,18,17,stage_pick,Cretaceous,Lower,Aptian,Nannoconid,crisis,121.4,113.2,high,
+Lower Cretaceous (Albian) Hedbergella gorbachikae,18,18,stage_pick,Cretaceous,Lower,Albian,Hedbergella gorbachikae,,113.2,100.5,high,
+Upper Cretaceous (Maastrichtian) Gansserina gansseri,18,18,stage_pick,Cretaceous,Upper,Maastrichtian,Gansserina gansseri,,72.2,66.0,high,
+Upper Cretaceous (Campanian) Eprolithus floralis,18,17,stage_pick,Cretaceous,Upper,Campanian,Eprolithus floralis,,83.6,72.2,high,
+Upper Cretaceous (Maastrichtian) Micula decussata,18,17,stage_pick,Cretaceous,Upper,Maastrichtian,Micula decussata,,72.2,66.0,high,
+Upper Cretaceous (Cenomanian) Axopodorhabdus albianus,17,17,stage_pick,Cretaceous,Upper,Cenomanian,Axopodorhabdus albianus,,100.5,93.9,high,
+Lower Cretaceous (Valanginian) Rucinolithus wisei,17,16,stage_pick,Cretaceous,Lower,Valanginian,Rucinolithus wisei,,137.05,132.6,high,
+Upper Oligocene (Chattian) Cibicides jeffersonensis,17,15,stage_pick,Oligocene,Upper,Chattian,Cibicides jeffersonensis,,27.3,23.04,high,
+Lower Pliocene (Zanclean) Globorotalia plesiotumida,17,16,stage_pick,Pliocene,Lower,Zanclean,Globorotalia plesiotumida,,5.333,3.6,high,
+deepwater facies Abbeville Iberia,17,15,lithology_fauna,,,,Abbeville Iberia,,,,medium,deepwater facies named after a fauna/local name; no stage in string
+Upper Cretaceous (Maastrichtian) Contusotruncana contusa,17,17,stage_pick,Cretaceous,Upper,Maastrichtian,Contusotruncana contusa,,72.2,66.0,high,
+dolomite,17,17,lithology_fauna,,,,,,,,high,
+Upper Cretaceous (Turonian) Helvetoglobotruncana praehelvetica,17,17,stage_pick,Cretaceous,Upper,Turonian,Helvetoglobotruncana praehelvetica,,93.9,89.8,high,
+Lower Cretaceous (Valanginian) Micrantholithus speetonensis,17,15,stage_pick,Cretaceous,Lower,Valanginian,Micrantholithus speetonensis,,137.05,132.6,high,
+volcanics,17,13,lithology_fauna,,,,,,,,high,
+Lower Paleocene (Danian) Globocontusa daubjergensis,17,16,stage_pick,Paleocene,Lower,Danian,Globocontusa daubjergensis,,66.0,61.66,high,
+Lower Cretaceous (Albian) Barkerina barkerensis,17,16,stage_pick,Cretaceous,Lower,Albian,Barkerina barkerensis,,113.2,100.5,high,
+Upper Paleocene (Thanetian) Momipites wyomingensis increase,17,17,stage_pick,Paleocene,Upper,Thanetian,Momipites wyomingensis,increase,59.24,56.0,high,
+Lower Eocene (Ypresian) Thomsonipollis magnificus increase,16,15,stage_pick,Eocene,Lower,Ypresian,Thomsonipollis magnificus,increase,56.0,48.07,high,
+Eocene,16,16,stage_pick,Eocene,,,,epoch/series pick,56.0,33.9,medium,"series/epoch only, no stage; ages are the full series/epoch span"
+Lower Cretaceous (Aptian) Nannoconus bucheri,16,16,stage_pick,Cretaceous,Lower,Aptian,Nannoconus bucheri,,121.4,113.2,high,
+Upper Cretaceous (Campanian) Marthasterites furcatus,16,15,stage_pick,Cretaceous,Upper,Campanian,Marthasterites furcatus,,83.6,72.2,high,
+Lower Cretaceous (Albian) Buccicrenata subgoodlandensis,16,16,stage_pick,Cretaceous,Lower,Albian,Buccicrenata subgoodlandensis,,113.2,100.5,high,
+Lower Cretaceous (Aptian) Conusphaera rothii,16,16,stage_pick,Cretaceous,Lower,Aptian,Conusphaera rothii,,121.4,113.2,high,
+Lower Oligocene (Rupelian) Ericsonia subdisticha acme,16,16,stage_pick,Oligocene,Lower,Rupelian,Ericsonia subdisticha,acme,33.9,27.3,high,
+Lower Paleocene (Danian) Hornibrookina edwardsii,16,15,stage_pick,Paleocene,Lower,Danian,Hornibrookina edwardsii,,66.0,61.66,high,
+Middle Pleistocene (Ionian) Sangamon fauna,16,16,stage_pick,Pleistocene,Middle,Ionian,Sangamon fauna,,0.774,0.129,medium,Ionian is an informal name; ICS formal equivalent Chibanian (ratified 2020). Ages = Middle Pleistocene/Chibanian; Sangamon(ian) is a regional N. American interglacial usually placed near the Middle/Upper Pleistocene boundary
+Oligocene Frio Formation/Provincial Stage,15,15,provincial_unit,Oligocene,,,,lithostratigraphic/provincial unit,,,low,unit: Frio Formation/Provincial Stage
+Upper Oligocene (Chattian) Cibicides hazzardi,15,15,stage_pick,Oligocene,Upper,Chattian,Cibicides hazzardi,,27.3,23.04,high,
+Upper Eocene (Priabonian) Pemma basquensis,15,15,stage_pick,Eocene,Upper,Priabonian,Pemma basquensis,,37.71,33.9,high,
+black shale,15,14,lithology_fauna,,,,,,,,high,
+Cretaceous,15,15,stage_pick,Cretaceous,,,,epoch/series pick,143.1,66.0,medium,"series/epoch only, no stage; ages are the full series/epoch span"
+Upper Cretaceous (Santonian) Dicarinella asymetrica,15,15,stage_pick,Cretaceous,Upper,Santonian,Dicarinella asymetrica,,85.7,83.6,high,
+Upper Cretaceous (Maastrichtian) Reinhardtites levis,15,14,stage_pick,Cretaceous,Upper,Maastrichtian,Reinhardtites levis,,72.2,66.0,high,
+Upper Cretaceous (Santonian) Lithastrinus septenarius,15,15,stage_pick,Cretaceous,Upper,Santonian,Lithastrinus septenarius,,85.7,83.6,high,
+Lower Pliocene (Zanclean) Triquetrorhabdulus rugosus,15,15,stage_pick,Pliocene,Lower,Zanclean,Triquetrorhabdulus rugosus,,5.333,3.6,high,
+Upper Cretaceous (Coniacian) Whiteinella archaeocretacea,15,15,stage_pick,Cretaceous,Upper,Coniacian,Whiteinella archaeocretacea,,89.8,85.7,high,
+Upper (Late) Paleocene,15,12,stage_pick,Paleocene,Upper,,,epoch/series pick,61.66,56.0,medium,"series/epoch only, no stage; ages are the full series/epoch span; Upper Paleocene = Selandian+Thanetian, as this dump assigns both stages to Upper Paleocene; Early/Late synonym given in parentheses"
+Lower Cretaceous (Aptian) Micrantholithus obtusus,15,15,stage_pick,Cretaceous,Lower,Aptian,Micrantholithus obtusus,,121.4,113.2,high,
+Upper Cretaceous (Cenomanian) Rotalipora reicheli,15,15,stage_pick,Cretaceous,Upper,Cenomanian,Rotalipora reicheli,,100.5,93.9,high,
+Lower Cretaceous Punta Gorda Formation,15,14,lithostratigraphic_unit,Cretaceous,Lower,,,lithostratigraphic/provincial unit,,,low,unit: Punta Gorda Formation
+Lower Cretaceous (Aptian) Favusella hoteriva,15,14,stage_pick,Cretaceous,Lower,Aptian,Favusella hoteriva,,121.4,113.2,medium,taxon spelling suspect: probably Favusella hoterivica; stage age unaffected
+Upper Jurassic (Oxfordian) Lotharingius crucicentralis,15,14,stage_pick,Jurassic,Upper,Oxfordian,Lotharingius crucicentralis,,161.5,154.8,high,
+Middle Miocene (Serravallian) Discoaster kugleri acme,15,15,stage_pick,Miocene,Middle,Serravallian,Discoaster kugleri,acme,13.82,11.63,high,
+Lower Cretaceous Barremian Stage,15,13,stage_pick,Cretaceous,Lower,Barremian,,stage pick,125.77,121.4,high,stage named without marker taxon ('<stage> Stage' form)
+Upper Cretaceous (Campanian) Marginotruncana coronata,14,14,stage_pick,Cretaceous,Upper,Campanian,Marginotruncana coronata,,83.6,72.2,high,
+Upper Cretaceous (Maastrichtian) Globotruncana linneiana,14,14,stage_pick,Cretaceous,Upper,Maastrichtian,Globotruncana linneiana,,72.2,66.0,high,
+basement rock,14,12,lithology_fauna,,,,,,,,high,
+Lower Pliocene (Zanclean) Discoaster variabilis,14,14,stage_pick,Pliocene,Lower,Zanclean,Discoaster variabilis,,5.333,3.6,high,
+Lower Cretaceous (Hauterivian) Tubodiscus verenae,14,13,stage_pick,Cretaceous,Lower,Hauterivian,Tubodiscus verenae,,132.6,125.77,high,
+Lower Cretaceous (Hauterivian) Speetonia colligata,14,13,stage_pick,Cretaceous,Lower,Hauterivian,Speetonia colligata,,132.6,125.77,high,
+Upper Cretaceous (Cenomanian) Rotalipora brotzeni,14,14,stage_pick,Cretaceous,Upper,Cenomanian,Rotalipora brotzeni,,100.5,93.9,high,
+Upper Cretaceous (Cenomanian) Globigerinelloides bentonensis increase,14,14,stage_pick,Cretaceous,Upper,Cenomanian,Globigerinelloides bentonensis,increase,100.5,93.9,high,
+Upper Cretaceous (Maastrichtian) Micula murus,14,14,stage_pick,Cretaceous,Upper,Maastrichtian,Micula murus,,72.2,66.0,high,
+Illinoian fauna (local marker),14,14,local_marker,,,,Illinoian fauna,local marker,,,high,North American glacial stage name (regional)
+Lower Cretaceous Sunniland Formation,14,14,lithostratigraphic_unit,Cretaceous,Lower,,,lithostratigraphic/provincial unit,,,low,unit: Sunniland Formation
+Lower Cretaceous (Hauterivian) Lithraphidites bollii,13,13,stage_pick,Cretaceous,Lower,Hauterivian,Lithraphidites bollii,,132.6,125.77,high,
+Pleistocene,13,13,stage_pick,Pleistocene,,,,epoch/series pick,2.58,0.0117,medium,"series/epoch only, no stage; ages are the full series/epoch span"
+Lower Oligocene (Rupelian) Nodosaria blanpiedi,13,12,stage_pick,Oligocene,Lower,Rupelian,Nodosaria blanpiedi,,33.9,27.3,high,
+Upper Oligocene Chattian Stage,13,11,stage_pick,Oligocene,Upper,Chattian,,stage pick,27.3,23.04,high,stage named without marker taxon ('<stage> Stage' form)
+Upper Paleocene (Thanetian) Mompites actinus,13,13,stage_pick,Paleocene,Upper,Thanetian,Mompites actinus,,59.24,56.0,medium,taxon spelling suspect: probably Momipites actinus (cf. Momipites wyomingensis in dump); stage age unaffected
+Lower Cretaceous Berriasian Stage,13,12,stage_pick,Cretaceous,Lower,Berriasian,,stage pick,143.1,137.05,high,stage named without marker taxon ('<stage> Stage' form)
+Lower Cretaceous (Aptian) Nannoconus kamptneri,13,13,stage_pick,Cretaceous,Lower,Aptian,Nannoconus kamptneri,,121.4,113.2,high,
+Upper Cretaceous (Campanian) Globotruncanita calcarata,13,13,stage_pick,Cretaceous,Upper,Campanian,Globotruncanita calcarata,,83.6,72.2,high,
+Lower Cretaceous (Aptian) Globigerinelloides algerianus,13,13,stage_pick,Cretaceous,Lower,Aptian,Globigerinelloides algerianus,,121.4,113.2,high,
+caprock,13,13,lithology_fauna,,,,,,,,high,
+Lower Eocene (Ypresian) Apectodinium homomorphum,13,13,stage_pick,Eocene,Lower,Ypresian,Apectodinium homomorphum,,56.0,48.07,high,
+Upper Cretaceous Tuscaloosa Formation (or Group),13,13,lithostratigraphic_unit,Cretaceous,Upper,,,lithostratigraphic/provincial unit,,,low,unit: Tuscaloosa Formation (or Group)
+Upper Cretaceous Turonian Stage,13,13,stage_pick,Cretaceous,Upper,Turonian,,stage pick,93.9,89.8,high,stage named without marker taxon ('<stage> Stage' form)
+Lower Cretaceous (Berriasian) Schuleridea acuminata,12,12,stage_pick,Cretaceous,Lower,Berriasian,Schuleridea acuminata,,143.1,137.05,high,
+Upper Cretaceous (Santonian) Marginotruncana schneegansi,12,11,stage_pick,Cretaceous,Upper,Santonian,Marginotruncana schneegansi,,85.7,83.6,high,
+Upper Cretaceous (Campanian) Reinhardtites anthophorus,12,12,stage_pick,Cretaceous,Upper,Campanian,Reinhardtites anthophorus,,83.6,72.2,high,
+Upper (Late) Eocene,12,11,stage_pick,Eocene,Upper,,,epoch/series pick,37.71,33.9,medium,"series/epoch only, no stage; ages are the full series/epoch span; Upper Eocene = Priabonian (stage equivalence); Early/Late synonym given in parentheses"
+overturned section,12,12,structure_surface,,,,,,,,high,
+Middle Eocene (Bartonian) Hantkenina dumblei,12,12,stage_pick,Eocene,Middle,Bartonian,Hantkenina dumblei,,41.03,37.71,high,
+Upper Jurassic (Kimmeridgian) Crepidolithus perforatus,12,12,stage_pick,Jurassic,Upper,Kimmeridgian,Crepidolithus perforatus,,154.8,149.2,high,
+Upper Oligocene (Chattian) Camerina A,12,12,stage_pick,Oligocene,Upper,Chattian,Camerina A,,27.3,23.04,high,
+Upper Jurassic Oxfordian Stage,12,8,stage_pick,Jurassic,Upper,Oxfordian,,stage pick,161.5,154.8,high,stage named without marker taxon ('<stage> Stage' form)
+Lower Cretaceous (Albian) Crucicribrum anglicum,12,12,stage_pick,Cretaceous,Lower,Albian,Crucicribrum anglicum,,113.2,100.5,high,
+granite wash,12,9,lithology_fauna,,,,,,,,high,
+Lower Cretaceous (Albian) Paraticinella transitoria,12,10,stage_pick,Cretaceous,Lower,Albian,Paraticinella transitoria,,113.2,100.5,high,
+Lower Eocene (Ypresian) Eocladopyxis peniculata increase,12,11,stage_pick,Eocene,Lower,Ypresian,Eocladopyxis peniculata,increase,56.0,48.07,high,
+Upper Pleistocene,12,12,stage_pick,Pleistocene,Upper,,,epoch/series pick,0.129,0.0117,medium,"series/epoch only, no stage; ages are the full series/epoch span"
+Upper Jurassic (Tithonian) Epistomina mosquensis,12,9,stage_pick,Jurassic,Upper,Tithonian,Epistomina mosquensis,,149.2,143.1,high,
+Upper Jurassic (Tithonian) Hutsonia vulgaris,12,11,stage_pick,Jurassic,Upper,Tithonian,Hutsonia vulgaris,,149.2,143.1,high,
+Wisconsin fauna (local marker),12,12,local_marker,,,,Wisconsin fauna,local marker,,,high,North American glacial stage name (regional)
+Upper Cretaceous (Coniacian) Stoverius achylosus,12,12,stage_pick,Cretaceous,Upper,Coniacian,Stoverius achylosus,,89.8,85.7,high,
+Upper Cretaceous (Cenomanian) Fossocytheridea lenoirensis (ostracod),12,12,stage_pick,Cretaceous,Upper,Cenomanian,Fossocytheridea lenoirensis,,100.5,93.9,high,group: ostracod
+Oligocene Vicksburg Group/Provincial Stage,12,12,provincial_unit,Oligocene,,,,lithostratigraphic/provincial unit,,,low,unit: Vicksburg Group/Provincial Stage
+Upper Paleocene (Thanetian) Adnatosphaeridium multispinosum increase,12,11,stage_pick,Paleocene,Upper,Thanetian,Adnatosphaeridium multispinosum,increase,59.24,56.0,high,
+Upper Paleocene (Danian) Inaperturopollenites hiatus increase,12,12,stage_pick,Paleocene,Upper,Danian,Inaperturopollenites hiatus,increase,,,low,series/stage conflict: Danian is Lower Paleocene by ICS/dump convention
+Upper Paleocene (Selandian) Alnipollenites verus increase,11,10,stage_pick,Paleocene,Upper,Selandian,Alnipollenites verus,increase,61.66,59.24,high,Selandian under 'Upper Paleocene' is Gulf Coast usage; ICS chart does not subdivide Paleocene into series
+Lower Cretaceous Valanginian Stage,11,8,stage_pick,Cretaceous,Lower,Valanginian,,stage pick,137.05,132.6,high,stage named without marker taxon ('<stage> Stage' form)
+Lower Miocene (Burdigalian) Camerina 1,11,11,stage_pick,Miocene,Lower,Burdigalian,Camerina 1,,20.45,15.98,high,
+Middle Pleistocene (Ionian) Emiliania huxleyi base of acme,11,10,stage_pick,Pleistocene,Middle,Ionian,Emiliania huxleyi,base of acme,0.774,0.129,medium,Ionian is an informal name; ICS formal equivalent Chibanian (ratified 2020). Ages = Middle Pleistocene/Chibanian
+Upper Oligocene (Chattian) Sphenolithus conicus acme,11,11,stage_pick,Oligocene,Upper,Chattian,Sphenolithus conicus,acme,27.3,23.04,high,
+Upper Cretaceous (Campanian) Anomalina henbesti,11,11,stage_pick,Cretaceous,Upper,Campanian,Anomalina henbesti,,83.6,72.2,high,
+Upper Cretaceous (Coniacian) Hedbergella planispira,11,11,stage_pick,Cretaceous,Upper,Coniacian,Hedbergella planispira,,89.8,85.7,high,
+Upper Jurassic (Kimmeridgian) Gonyaulacysta jurassica,10,9,stage_pick,Jurassic,Upper,Kimmeridgian,Gonyaulacysta jurassica,,154.8,149.2,high,
+Upper Cretaceous Coniacian Stage,10,10,stage_pick,Cretaceous,Upper,Coniacian,,stage pick,89.8,85.7,high,stage named without marker taxon ('<stage> Stage' form)
+Upper Cretaceous Santonian Stage,10,9,stage_pick,Cretaceous,Upper,Santonian,,stage pick,85.7,83.6,high,stage named without marker taxon ('<stage> Stage' form)
+Upper Jurassic (Tithonian) Epistomina uhligi,10,10,stage_pick,Jurassic,Upper,Tithonian,Epistomina uhligi,,149.2,143.1,high,
+Lower Cretaceous (Aptian) Epistomina caracolla,10,10,stage_pick,Cretaceous,Lower,Aptian,Epistomina caracolla,,121.4,113.2,high,
+Lower Eocene (Ypresian) Eocladopyxis peniculata,10,10,stage_pick,Eocene,Lower,Ypresian,Eocladopyxis peniculata,,56.0,48.07,high,
+deepwater facies Cyclammina,10,10,lithology_fauna,,,,Cyclammina,,,,medium,deepwater facies named after a fauna/local name; no stage in string
+Upper Cretaceous (Coniacian) Hedbergella amabilis,10,10,stage_pick,Cretaceous,Upper,Coniacian,Hedbergella amabilis,,89.8,85.7,high,
+deepwater facies Planulina,10,10,lithology_fauna,,,,Planulina,,,,medium,deepwater facies named after a fauna/local name; no stage in string
+brown shale,10,10,lithology_fauna,,,,,,,,high,
+Upper Cretaceous (Coniacian) Dicarinella hagni,10,10,stage_pick,Cretaceous,Upper,Coniacian,Dicarinella hagni,,89.8,85.7,high,
+Lower Cretaceous (Barremian) Lenticulina saxonica,10,10,stage_pick,Cretaceous,Lower,Barremian,Lenticulina saxonica,,125.77,121.4,high,
+Middle Miocene (Langhian) Discoaster druggi,10,10,stage_pick,Miocene,Middle,Langhian,Discoaster druggi,,15.98,13.82,medium,taxon spelling suspect: probably Discoaster druggii (cf. 'Discoaster druggii increase' in dump); stage age unaffected
+Upper Cretaceous (Cenomanian) Hayesites irregularis,10,9,stage_pick,Cretaceous,Upper,Cenomanian,Hayesites irregularis,,100.5,93.9,high,
+Lower Eocene (Ypresian) Cruciplacolithus frequens,10,10,stage_pick,Eocene,Lower,Ypresian,Cruciplacolithus frequens,,56.0,48.07,high,
+Upper Cretaceous (Turonian) Planulina eaglefordensis,10,9,stage_pick,Cretaceous,Upper,Turonian,Planulina eaglefordensis,,93.9,89.8,high,
+Lower Cretaceous (Aptian) Planomalina cheniourensis,10,9,stage_pick,Cretaceous,Lower,Aptian,Planomalina cheniourensis,,121.4,113.2,high,
+Lower Paleocene Danian Stage,10,10,stage_pick,Paleocene,Lower,Danian,,stage pick,66.0,61.66,high,stage named without marker taxon ('<stage> Stage' form)
+Middle Eocene (Lutetian) Hantkenina nuttalli,9,9,stage_pick,Eocene,Middle,Lutetian,Hantkenina nuttalli,,48.07,41.03,high,
+Jurassic Buckner Formation,9,9,lithostratigraphic_unit,Jurassic,,,,lithostratigraphic/provincial unit,,,low,unit: Buckner Formation
+Lower Pliocene (Zanclean) Sphenolithus grandis,9,9,stage_pick,Pliocene,Lower,Zanclean,Sphenolithus grandis,,5.333,3.6,high,
+Upper Cretaceous (Campanian) Planulina taylorensis,9,9,stage_pick,Cretaceous,Upper,Campanian,Planulina taylorensis,,83.6,72.2,high,
+Lower Cretaceous (Hauterivian) Everticyclammina virginulina,9,9,stage_pick,Cretaceous,Lower,Hauterivian,Everticyclammina virginulina,,132.6,125.77,medium,taxon spelling suspect: probably Everticyclammina virguliana; stage age unaffected
+Lower Cretaceous (Hauterivian) Eiffellithus windii,9,9,stage_pick,Cretaceous,Lower,Hauterivian,Eiffellithus windii,,132.6,125.77,high,
+Middle Pleistocene (Ionian) Gephyrocapsa omega,9,9,stage_pick,Pleistocene,Middle,Ionian,Gephyrocapsa omega,,0.774,0.129,medium,Ionian is an informal name; ICS formal equivalent Chibanian (ratified 2020). Ages = Middle Pleistocene/Chibanian
+Upper Oligocene,9,9,stage_pick,Oligocene,Upper,,,epoch/series pick,27.3,23.04,medium,"series/epoch only, no stage; ages are the full series/epoch span; Upper Oligocene = Chattian (stage equivalence)"
+Upper Cretaceous Eagle Ford Group/Provincial Stage,9,8,provincial_unit,Cretaceous,Upper,,,lithostratigraphic/provincial unit,,,low,unit: Eagle Ford Group/Provincial Stage
+Middle Eocene Claiborne Group/Provincial Stage,9,9,provincial_unit,Eocene,Middle,,,lithostratigraphic/provincial unit,,,low,unit: Claiborne Group/Provincial Stage
+Lower Cretaceous (Albian) Sollasites falklandensis,9,9,stage_pick,Cretaceous,Lower,Albian,Sollasites falklandensis,,113.2,100.5,high,
+Middle Eocene (Lutetian) Morozovella caucasica,9,9,stage_pick,Eocene,Middle,Lutetian,Morozovella caucasica,,48.07,41.03,high,
+Upper Jurassic Tithonian Stage,9,9,stage_pick,Jurassic,Upper,Tithonian,,stage pick,149.2,143.1,high,stage named without marker taxon ('<stage> Stage' form)
+Upper Jurassic (Tithonian) Lenticulina quenstedti,9,8,stage_pick,Jurassic,Upper,Tithonian,Lenticulina quenstedti,,149.2,143.1,high,
+Lower Pliocene (Zanclean) Sphenolithus abies A,9,9,stage_pick,Pliocene,Lower,Zanclean,Sphenolithus abies A,,5.333,3.6,high,
+Upper Cretaceous (Cenomanian) Braarudosphaera stenorhetha,9,9,stage_pick,Cretaceous,Upper,Cenomanian,Braarudosphaera stenorhetha,,100.5,93.9,high,
+Upper Cretaceous (Cenomanian) Lithraphidites acutus,9,9,stage_pick,Cretaceous,Upper,Cenomanian,Lithraphidites acutus,,100.5,93.9,high,
+Upper Cretaceous (Coniacian) Dicarinella imbricata,9,9,stage_pick,Cretaceous,Upper,Coniacian,Dicarinella imbricata,,89.8,85.7,high,
+Lower Eocene (Ypresian) Chiasmolithus californicus,9,8,stage_pick,Eocene,Lower,Ypresian,Chiasmolithus californicus,,56.0,48.07,high,
+Lower Cretaceous (Barremian) Conusphaera mexicana,8,7,stage_pick,Cretaceous,Lower,Barremian,Conusphaera mexicana,,125.77,121.4,high,
+Lower Cretaceous (Albian) Diadorhombus rectus,8,8,stage_pick,Cretaceous,Lower,Albian,Diadorhombus rectus,,113.2,100.5,high,
+Lower (Early) Paleocene,8,7,stage_pick,Paleocene,Lower,,,epoch/series pick,66.0,61.66,medium,"series/epoch only, no stage; ages are the full series/epoch span; Lower Paleocene = Danian (stage equivalence); Early/Late synonym given in parentheses"
+Lower Cretaceous (Aptian) Assipetra infracretacea,8,7,stage_pick,Cretaceous,Lower,Aptian,Assipetra infracretacea,,121.4,113.2,high,
+Lower Oligocene (Rupelian) Textularia mississippiensis seligi,8,7,stage_pick,Oligocene,Lower,Rupelian,Textularia mississippiensis seligi,,33.9,27.3,high,
+Upper Jurassic Kimmeridgian Stage,8,6,stage_pick,Jurassic,Upper,Kimmeridgian,,stage pick,154.8,149.2,high,stage named without marker taxon ('<stage> Stage' form)
+Lower Pliocene,8,8,stage_pick,Pliocene,Lower,,,epoch/series pick,5.333,3.6,medium,"series/epoch only, no stage; ages are the full series/epoch span; Lower Pliocene = Zanclean"
+Lower Cretaceous (Aptian) Hedbergella sigali,8,8,stage_pick,Cretaceous,Lower,Aptian,Hedbergella sigali,,121.4,113.2,high,
+Upper Cretaceous (Campanian) Archaeoglobigerina bosquensis,8,8,stage_pick,Cretaceous,Upper,Campanian,Archaeoglobigerina bosquensis,,83.6,72.2,high,
+Upper Cretaceous (Coniacian) Rhagodiscus achylostaurion,8,8,stage_pick,Cretaceous,Upper,Coniacian,Rhagodiscus achylostaurion,,89.8,85.7,high,
+Lower Oligocene Rupelian Stage,8,8,stage_pick,Oligocene,Lower,Rupelian,,stage pick,33.9,27.3,high,stage named without marker taxon ('<stage> Stage' form)
+Upper Pliocene,8,8,stage_pick,Pliocene,Upper,,,epoch/series pick,3.6,2.58,medium,"series/epoch only, no stage; ages are the full series/epoch span; Upper Pliocene = Piacenzian"
+Oligocene Anahuac Formation/Provincial Stage,8,8,provincial_unit,Oligocene,,,,lithostratigraphic/provincial unit,,,low,unit: Anahuac Formation/Provincial Stage
+Lower Oligocene (Rupelian) Discoaster ornatus,8,8,stage_pick,Oligocene,Lower,Rupelian,Discoaster ornatus,,33.9,27.3,high,
+Middle Miocene (Serravallian) Coccolithus miopelagicus,8,7,stage_pick,Miocene,Middle,Serravallian,Coccolithus miopelagicus,,13.82,11.63,high,
+Lower Pliocene (Zanclean) Discoaster  decorus,8,7,stage_pick,Pliocene,Lower,Zanclean,Discoaster decorus,,5.333,3.6,high,double space in source string
+Upper Cretaceous (Turonian) Lithraphidites pseudoquatratus,8,8,stage_pick,Cretaceous,Upper,Turonian,Lithraphidites pseudoquatratus,,93.9,89.8,medium,taxon spelling suspect: probably Lithraphidites pseudoquadratus; stage age unaffected
+Lower Cretaceous (Albian) Hedbergella infracretacea,8,8,stage_pick,Cretaceous,Lower,Albian,Hedbergella infracretacea,,113.2,100.5,high,
+Upper Paleocene (Selandian) Deflandrea lucyedwardsiae increase,8,8,stage_pick,Paleocene,Upper,Selandian,Deflandrea lucyedwardsiae,increase,61.66,59.24,high,Selandian under 'Upper Paleocene' is Gulf Coast usage; ICS chart does not subdivide Paleocene into series
+Upper Jurassic (Tithonian) Galliaecytheridea postrotunda,8,8,stage_pick,Jurassic,Upper,Tithonian,Galliaecytheridea postrotunda,,149.2,143.1,high,
+Lower Eocene (Ypresian) Caryapollenites veripites increase,8,8,stage_pick,Eocene,Lower,Ypresian,Caryapollenites veripites,increase,56.0,48.07,high,
+Lower Cretaceous Upper Glen Rose Formation,8,8,lithostratigraphic_unit,Cretaceous,Lower,,,lithostratigraphic/provincial unit,,,low,unit: Upper Glen Rose Formation
+Lower Pleistocene (Calabrian) Pseudoemiliania lacunosa increase,8,8,stage_pick,Pleistocene,Lower,Calabrian,Pseudoemiliania lacunosa,increase,1.8,0.774,high,
+Lower Cretaceous (Hauterivian) Muderongia simplex,8,7,stage_pick,Cretaceous,Lower,Hauterivian,Muderongia simplex,,132.6,125.77,high,
+Lower Oligocene (Rupelian) Cibicides mississippiensis,8,8,stage_pick,Oligocene,Lower,Rupelian,Cibicides mississippiensis,,33.9,27.3,high,
+Upper Paleocene (Selandian) Thomsonipollis magnificus increase,8,8,stage_pick,Paleocene,Upper,Selandian,Thomsonipollis magnificus,increase,61.66,59.24,high,Selandian under 'Upper Paleocene' is Gulf Coast usage; ICS chart does not subdivide Paleocene into series
+Middle Pleistocene (Ionian) Gephyrocapsa aperta,8,7,stage_pick,Pleistocene,Middle,Ionian,Gephyrocapsa aperta,,0.774,0.129,medium,Ionian is an informal name; ICS formal equivalent Chibanian (ratified 2020). Ages = Middle Pleistocene/Chibanian
+Lower Eocene (Ypresian) Apectodinium augustum,8,8,stage_pick,Eocene,Lower,Ypresian,Apectodinium augustum,,56.0,48.07,high,
+Upper Cretaceous (Maastrichtian) Pyramidina szajnoche,7,7,stage_pick,Cretaceous,Upper,Maastrichtian,Pyramidina szajnoche,,72.2,66.0,medium,taxon spelling suspect: probably Pyramidina szajnochae; stage age unaffected
+Lower Cretaceous (Aptian) Globigerinelloides blowi,7,7,stage_pick,Cretaceous,Lower,Aptian,Globigerinelloides blowi,,121.4,113.2,high,
+Jurassic,7,7,stage_pick,Jurassic,,,,epoch/series pick,201.4,143.1,medium,"series/epoch only, no stage; ages are the full series/epoch span"
+Upper Cretaceous (Santonian) Dicarinella primitiva,7,7,stage_pick,Cretaceous,Upper,Santonian,Dicarinella primitiva,,85.7,83.6,high,
+Upper Cretaceous (Maastrichtian) Tranolithus orionatus,7,7,stage_pick,Cretaceous,Upper,Maastrichtian,Tranolithus orionatus,,72.2,66.0,high,
+Lower Pliocene (Zanclean) Reticulofenestra pseudoumbilica B,7,7,stage_pick,Pliocene,Lower,Zanclean,Reticulofenestra pseudoumbilica B,,5.333,3.6,high,
+Upper Jurassic (Kimmeridgian) Calcivascularis cassidyi,7,7,stage_pick,Jurassic,Upper,Kimmeridgian,Calcivascularis cassidyi,,154.8,149.2,high,
+Upper Paleocene (Thanetian) Trichodinium hirsutum,7,7,stage_pick,Paleocene,Upper,Thanetian,Trichodinium hirsutum,,59.24,56.0,high,
+Upper Paleocene (Selandian) Caryapollenites veripites FAD,7,7,stage_pick,Paleocene,Upper,Selandian,Caryapollenites veripites,first occurrence (FAD),61.66,59.24,high,Selandian under 'Upper Paleocene' is Gulf Coast usage; ICS chart does not subdivide Paleocene into series
+Lower Cretaceous (Aptian) Paraticinella eubejaouaensis,7,6,stage_pick,Cretaceous,Lower,Aptian,Paraticinella eubejaouaensis,,121.4,113.2,high,
+Upper Eocene (Priabonian) Pemma stratdneri,7,6,stage_pick,Eocene,Upper,Priabonian,Pemma stratdneri,,37.71,33.9,medium,taxon spelling suspect: probably Pemma stradneri; stage age unaffected
+Lower Eocene (Ypresian) Toweius magnicrassus,7,7,stage_pick,Eocene,Lower,Ypresian,Toweius magnicrassus,,56.0,48.07,high,
+Lower Cretaceous Trinity Group/Provincial Stage,7,7,provincial_unit,Cretaceous,Lower,,,lithostratigraphic/provincial unit,,,low,unit: Trinity Group/Provincial Stage
+Middle Miocene (Serravallian) Sphenolithus moriformis,7,7,stage_pick,Miocene,Middle,Serravallian,Sphenolithus moriformis,,13.82,11.63,high,
+Lower Pleistocene (Calabrian) Gephyrocapsa B,7,7,stage_pick,Pleistocene,Lower,Calabrian,Gephyrocapsa B,,1.8,0.774,high,
+Upper Miocene (Tortonian) Discoaster hamatus A,7,7,stage_pick,Miocene,Upper,Tortonian,Discoaster hamatus A,,11.63,7.246,high,
+Lower Paleocene (Danian) Parvularugoglobigerina eugubina,7,7,stage_pick,Paleocene,Lower,Danian,Parvularugoglobigerina eugubina,,66.0,61.66,high,
+Upper Miocene (Messinian) Discoaster variabilis (downdip),7,7,stage_pick,Miocene,Upper,Messinian,Discoaster variabilis,,7.246,5.333,high,setting qualifier: downdip
+Lower Eocene (Ypresian) Pistillipollenites mcgregorii,7,7,stage_pick,Eocene,Lower,Ypresian,Pistillipollenites mcgregorii,,56.0,48.07,high,
+Lower Oligocene (Rupelian) Reticulofenestra hampdenensis,7,7,stage_pick,Oligocene,Lower,Rupelian,Reticulofenestra hampdenensis,,33.9,27.3,high,
+Middle Eocene Bartonian Stage,7,7,stage_pick,Eocene,Middle,Bartonian,,stage pick,41.03,37.71,high,stage named without marker taxon ('<stage> Stage' form)
+Lower Miocene (Aquitanian) Cristellaria R,6,6,stage_pick,Miocene,Lower,Aquitanian,Cristellaria R,,23.04,20.45,high,
+Upper Jurassic (Tithonian) Anfractus harrisonii,6,6,stage_pick,Jurassic,Upper,Tithonian,Anfractus harrisonii,,149.2,143.1,high,
+Middle Miocene (Serravallian) Coccolithus miopelagicus consistent,6,6,stage_pick,Miocene,Middle,Serravallian,Coccolithus miopelagicus,consistent occurrence,13.82,11.63,high,
+Lower Paleocene (Danian) Parvularugoglobigerina fringa,6,6,stage_pick,Paleocene,Lower,Danian,Parvularugoglobigerina fringa,,66.0,61.66,high,
+Lower Cretaceous Pine Island Formation,6,6,lithostratigraphic_unit,Cretaceous,Lower,,,lithostratigraphic/provincial unit,,,low,unit: Pine Island Formation
+Lower Cretaceous Hauterivian Stage,6,5,stage_pick,Cretaceous,Lower,Hauterivian,,stage pick,132.6,125.77,high,stage named without marker taxon ('<stage> Stage' form)
+Lower Paleocene (Danian) Cyclagelosphaera alta,6,6,stage_pick,Paleocene,Lower,Danian,Cyclagelosphaera alta,,66.0,61.66,high,
+Upper Cretaceous (Cenomanian) Globigerinelloides bentonensis,6,5,stage_pick,Cretaceous,Upper,Cenomanian,Globigerinelloides bentonensis,,100.5,93.9,high,
+Lower Cretaceous (Aptian) Nannoconus colomii,6,6,stage_pick,Cretaceous,Lower,Aptian,Nannoconus colomii,,121.4,113.2,high,
+local marker nannofossil (see remarks),6,2,local_marker,,,,nannofossil,local marker,,,high,see remarks
+Jurassic Pine Hill Anhydrite Member,6,6,lithostratigraphic_unit,Jurassic,,,,lithostratigraphic/provincial unit,,,low,unit: Pine Hill Anhydrite Member
+Jurassic Bossier Formation,6,6,lithostratigraphic_unit,Jurassic,,,,lithostratigraphic/provincial unit,,,low,unit: Bossier Formation
+Upper Cretaceous Navarro Group/Provincial Stage,6,6,provincial_unit,Cretaceous,Upper,,,lithostratigraphic/provincial unit,,,low,unit: Navarro Group/Provincial Stage
+Middle Pleistocene (Ionian) Helicosphaera inversa,6,6,stage_pick,Pleistocene,Middle,Ionian,Helicosphaera inversa,,0.774,0.129,medium,Ionian is an informal name; ICS formal equivalent Chibanian (ratified 2020). Ages = Middle Pleistocene/Chibanian
+Middle Pleistocene (Ionian) Pontosphaera indooceanica,6,6,stage_pick,Pleistocene,Middle,Ionian,Pontosphaera indooceanica,,0.774,0.129,medium,Ionian is an informal name; ICS formal equivalent Chibanian (ratified 2020). Ages = Middle Pleistocene/Chibanian
+Upper Eocene Jackson Group/Provincial Stage,6,6,provincial_unit,Eocene,Upper,,,lithostratigraphic/provincial unit,,,low,unit: Jackson Group/Provincial Stage
+Upper Jurassic (Kimmeridgian) Watznaueria  manivitae,6,6,stage_pick,Jurassic,Upper,Kimmeridgian,Watznaueria manivitae,,154.8,149.2,high,double space in source string
+Middle Jurassic Callovian Stage,6,6,stage_pick,Jurassic,Middle,Callovian,,stage pick,165.3,161.5,high,stage named without marker taxon ('<stage> Stage' form)
+Lower Cretaceous (Barremian) Epistomina hechti,6,6,stage_pick,Cretaceous,Lower,Barremian,Epistomina hechti,,125.77,121.4,high,
+Upper Cretaceous (Santonian) Quadrum gartneri,6,6,stage_pick,Cretaceous,Upper,Santonian,Quadrum gartneri,,85.7,83.6,high,
+Upper Cretaceous (Maastrichtian) Micula prinsii,6,6,stage_pick,Cretaceous,Upper,Maastrichtian,Micula prinsii,,72.2,66.0,high,
+Upper Cretaceous (Cenomanian) Textularia rioensis,6,6,stage_pick,Cretaceous,Upper,Cenomanian,Textularia rioensis,,100.5,93.9,high,
+Upper Oligocene (Chattian) Dictyococcites bisectus increase,5,5,stage_pick,Oligocene,Upper,Chattian,Dictyococcites bisectus,increase,27.3,23.04,high,
+Middle Miocene (Serravallian) Discoaster divaricatus,5,5,stage_pick,Miocene,Middle,Serravallian,Discoaster divaricatus,,13.82,11.63,high,
+Lower Oligocene (Rupelian) Spiroplectammina mississippiensis,5,5,stage_pick,Oligocene,Lower,Rupelian,Spiroplectammina mississippiensis,,33.9,27.3,high,
+Upper Jurassic (Tithonian) Buccicrenata italica increase,5,5,stage_pick,Jurassic,Upper,Tithonian,Buccicrenata italica,increase,149.2,143.1,high,
+Lower Cretaceous Lower Glen Rose Formation,5,3,lithostratigraphic_unit,Cretaceous,Lower,,,lithostratigraphic/provincial unit,,,low,unit: Lower Glen Rose Formation
+Upper Miocene (Messinian) Discoaster quinqueramus  variety?,5,4,stage_pick,Miocene,Upper,Messinian,Discoaster quinqueramus variety?,,7.246,5.333,high,double space in source string; author query mark in taxon
+Upper Miocene (Tortonian) Reticulofenestra pseudoumbilica C,5,4,stage_pick,Miocene,Upper,Tortonian,Reticulofenestra pseudoumbilica C,,11.63,7.246,high,
+Lower Eocene (Ypresian) Apectodinium parvum,5,5,stage_pick,Eocene,Lower,Ypresian,Apectodinium parvum,,56.0,48.07,high,
+Lower Cretaceous (Albian) Prediscosphaera columnata increase,5,5,stage_pick,Cretaceous,Lower,Albian,Prediscosphaera columnata,increase,113.2,100.5,high,
+Lower Eocene (Ypresian) Holkopollenites chemardensis,5,5,stage_pick,Eocene,Lower,Ypresian,Holkopollenites chemardensis,,56.0,48.07,high,
+Upper Jurassic (Tithonian) Eoguttulina amygdalina,5,3,stage_pick,Jurassic,Upper,Tithonian,Eoguttulina amygdalina,,149.2,143.1,high,
+Upper Cretaceous (Cenomanian) Lenticulina washitensis,5,5,stage_pick,Cretaceous,Upper,Cenomanian,Lenticulina washitensis,,100.5,93.9,high,
+Lower Cretaceous (Berriasian) Pentaschuleridea pentagonalis (ostracod),5,5,stage_pick,Cretaceous,Lower,Berriasian,Pentaschuleridea pentagonalis,,143.1,137.05,high,group: ostracod
+Upper Cretaceous (Santonian) Hedbergella delrioensis,5,5,stage_pick,Cretaceous,Upper,Santonian,Hedbergella delrioensis,,85.7,83.6,high,
+Jurassic Louann Salt,5,5,lithostratigraphic_unit,Jurassic,,,,lithostratigraphic/provincial unit,,,low,unit: Louann Salt
+Upper Paleocene (Thanetian) Mompites anellus,5,5,stage_pick,Paleocene,Upper,Thanetian,Mompites anellus,,59.24,56.0,medium,taxon spelling suspect: probably Momipites anellus (cf. Momipites wyomingensis in dump); stage age unaffected
+Upper Eocene (Priabonian) Chiasmolithus consuetus,5,5,stage_pick,Eocene,Upper,Priabonian,Chiasmolithus consuetus,,37.71,33.9,high,
+Upper Eocene (Priabonian) Micrantholithus procerus,5,5,stage_pick,Eocene,Upper,Priabonian,Micrantholithus procerus,,37.71,33.9,high,
+Upper Paleocene (Selandian) Discoaster diastypus,5,5,stage_pick,Paleocene,Upper,Selandian,Discoaster diastypus,,61.66,59.24,high,Selandian under 'Upper Paleocene' is Gulf Coast usage; ICS chart does not subdivide Paleocene into series
+Upper Jurassic (Oxfordian) Stephanolithion bigotii maximum,5,5,stage_pick,Jurassic,Upper,Oxfordian,Stephanolithion bigotii,maximum,161.5,154.8,high,
+Lower Oligocene (Rupelian) Discorbis D,5,4,stage_pick,Oligocene,Lower,Rupelian,Discorbis D,,33.9,27.3,high,
+Upper Eocene (Priabonian) Micrantholithus altus,5,5,stage_pick,Eocene,Upper,Priabonian,Micrantholithus altus,,37.71,33.9,high,
+Triassic,5,4,stage_pick,Triassic,,,,epoch/series pick,251.902,201.4,medium,"series/epoch only, no stage; ages are the full series/epoch span"
+Lower Cretaceous (Barremian) Schuleridea lacustris (ostracod),5,4,stage_pick,Cretaceous,Lower,Barremian,Schuleridea lacustris,,125.77,121.4,high,group: ostracod
+Lower Cretaceous (Barremian) Lenticulina ouachensis increase,5,5,stage_pick,Cretaceous,Lower,Barremian,Lenticulina ouachensis,increase,125.77,121.4,high,
+Lower Cretaceous (Barremian) Clavihedbergella eocretacea,5,4,stage_pick,Cretaceous,Lower,Barremian,Clavihedbergella eocretacea,,125.77,121.4,high,
+Lower Pliocene (Zanclean) Sphenolithus abies giant,5,5,stage_pick,Pliocene,Lower,Zanclean,Sphenolithus abies giant,,5.333,3.6,high,
+Lower Paleocene (Danian) Neobiscutum parvulum,4,4,stage_pick,Paleocene,Lower,Danian,Neobiscutum parvulum,,66.0,61.66,high,
+Lower Paleocene (Danian) Vaginulina midwayensis,4,4,stage_pick,Paleocene,Lower,Danian,Vaginulina midwayensis,,66.0,61.66,high,
+Upper Miocene (Tortonian) Catinaster coalitus extensus,4,4,stage_pick,Miocene,Upper,Tortonian,Catinaster coalitus extensus,,11.63,7.246,high,
+Lower Cretaceous Pearsall Formation,4,4,lithostratigraphic_unit,Cretaceous,Lower,,,lithostratigraphic/provincial unit,,,low,unit: Pearsall Formation
+Lower Miocene Burdigalian Stage,4,3,stage_pick,Miocene,Lower,Burdigalian,,stage pick,20.45,15.98,high,stage named without marker taxon ('<stage> Stage' form)
+Lower Pleistocene,4,4,stage_pick,Pleistocene,Lower,,,epoch/series pick,2.58,0.774,medium,"series/epoch only, no stage; ages are the full series/epoch span; Lower Pleistocene = Gelasian+Calabrian"
+Upper Jurassic (Tithonian) Lotharingius sigillatus,4,4,stage_pick,Jurassic,Upper,Tithonian,Lotharingius sigillatus,,149.2,143.1,high,
+Lower Cretaceous (Albian) Cytheridea goodlandensis (ostracod),4,4,stage_pick,Cretaceous,Lower,Albian,Cytheridea goodlandensis,,113.2,100.5,high,group: ostracod
+Lower Paleocene (Danian) Vaginulina longiforma,4,4,stage_pick,Paleocene,Lower,Danian,Vaginulina longiforma,,66.0,61.66,high,
+Upper Cretaceous (Santonian) Marginotruncana marginata,4,4,stage_pick,Cretaceous,Upper,Santonian,Marginotruncana marginata,,85.7,83.6,high,
+Lower Cretaceous (Berriasian) Anchispirocyclina lusitanica,4,4,stage_pick,Cretaceous,Lower,Berriasian,Anchispirocyclina lusitanica,,143.1,137.05,high,
+Lower Cretaceous (Berriasian) Epistomina stellacostata,4,4,stage_pick,Cretaceous,Lower,Berriasian,Epistomina stellacostata,,143.1,137.05,high,
+Paleozoic strata,4,3,stage_pick,Paleozoic,,,,epoch/series pick,538.8,251.902,medium,"series/epoch only, no stage; ages are the full series/epoch span; era, not epoch; era-level only (Paleozoic strata)"
+Upper Cretaceous (Turonian) Dicarinella algeriana,4,4,stage_pick,Cretaceous,Upper,Turonian,Dicarinella algeriana,,93.9,89.8,high,
+Upper Paleocene (Selandian) Thomsonipollis magnificus FAD,4,4,stage_pick,Paleocene,Upper,Selandian,Thomsonipollis magnificus,first occurrence (FAD),61.66,59.24,high,Selandian under 'Upper Paleocene' is Gulf Coast usage; ICS chart does not subdivide Paleocene into series
+Upper Paleocene (Selandian) Mompites actinus FAD,4,4,stage_pick,Paleocene,Upper,Selandian,Mompites actinus,first occurrence (FAD),61.66,59.24,medium,Selandian under 'Upper Paleocene' is Gulf Coast usage; ICS chart does not subdivide Paleocene into series; taxon spelling suspect: probably Momipites actinus (cf. Momipites wyomingensis in dump); stage age unaffected
+Upper Cretaceous Lower Tuscaloosa Formation,4,3,lithostratigraphic_unit,Cretaceous,Upper,,,lithostratigraphic/provincial unit,,,low,unit: Lower Tuscaloosa Formation
+Upper Cretaceous Austin Group/Provincial Stage,4,4,provincial_unit,Cretaceous,Upper,,,lithostratigraphic/provincial unit,,,low,unit: Austin Group/Provincial Stage
+Lower Cretaceous (Aptian) Leupoldina cabri,4,4,stage_pick,Cretaceous,Lower,Aptian,Leupoldina cabri,,121.4,113.2,high,
+Upper Pliocene Piacenzian Stage,4,4,stage_pick,Pliocene,Upper,Piacenzian,,stage pick,3.6,2.58,high,stage named without marker taxon ('<stage> Stage' form)
+Upper Eocene Priabonian Stage,4,4,stage_pick,Eocene,Upper,Priabonian,,stage pick,37.71,33.9,high,stage named without marker taxon ('<stage> Stage' form)
+Upper Eocene Ocala Formation,4,4,lithostratigraphic_unit,Eocene,Upper,,,lithostratigraphic/provincial unit,,,low,unit: Ocala Formation
+Upper Jurassic (Oxfordian) Epistomina regularis,4,4,stage_pick,Jurassic,Upper,Oxfordian,Epistomina regularis,,161.5,154.8,high,
+Upper Cretaceous (Campanian) Bukryaster hayi,4,4,stage_pick,Cretaceous,Upper,Campanian,Bukryaster hayi,,83.6,72.2,high,
+"Upper Cretaceous ""Upper"" Eutaw Formation",4,4,lithostratigraphic_unit,Cretaceous,Upper,,,lithostratigraphic/provincial unit,,,low,"unit: ""Upper"" Eutaw Formation"
+Lower Paleocene (Danian) Holkopollenites chemardensis increase,4,4,stage_pick,Paleocene,Lower,Danian,Holkopollenites chemardensis,increase,66.0,61.66,high,
+Lower Oligocene (Rupelian) Nonion struma,4,3,stage_pick,Oligocene,Lower,Rupelian,Nonion struma,,33.9,27.3,high,
+Lower Cretaceous (Aptian) Nannoconus abundans,3,3,stage_pick,Cretaceous,Lower,Aptian,Nannoconus abundans,,121.4,113.2,high,
+Middle Pleistocene (Ionian) Gephyrocapsa margerelli,3,3,stage_pick,Pleistocene,Middle,Ionian,Gephyrocapsa margerelli,,0.774,0.129,medium,Ionian is an informal name; ICS formal equivalent Chibanian (ratified 2020). Ages = Middle Pleistocene/Chibanian
+Lower Paleocene (Danian) Robulus pseudocostata,3,3,stage_pick,Paleocene,Lower,Danian,Robulus pseudocostata,,66.0,61.66,high,
+Upper Jurassic (Tithonian) Watznaueria britannica decline,3,3,stage_pick,Jurassic,Upper,Tithonian,Watznaueria britannica,decline,149.2,143.1,high,
+Lower Paleocene (Danian) Markalius inversus astroporus,3,3,stage_pick,Paleocene,Lower,Danian,Markalius inversus astroporus,,66.0,61.66,high,
+Middle Eocene (Bartonian) Ceratobulimina eximia,3,3,stage_pick,Eocene,Middle,Bartonian,Ceratobulimina eximia,,41.03,37.71,high,
+Lower Cretaceous (Aptian) Gavelinella barremiana,3,3,stage_pick,Cretaceous,Lower,Aptian,Gavelinella barremiana,,121.4,113.2,high,
+Upper Cretaceous (Campanian) Kyphopyxa christneri,3,3,stage_pick,Cretaceous,Upper,Campanian,Kyphopyxa christneri,,83.6,72.2,high,
+Lower Pliocene Zanclean Stage,3,3,stage_pick,Pliocene,Lower,Zanclean,,stage pick,5.333,3.6,high,stage named without marker taxon ('<stage> Stage' form)
+Upper Cretaceous (Campanian) Rucinolithus hayi,3,3,stage_pick,Cretaceous,Upper,Campanian,Rucinolithus hayi,,83.6,72.2,high,
+Upper Cretaceous (Coniacian) Whiteinella aprica,3,3,stage_pick,Cretaceous,Upper,Coniacian,Whiteinella aprica,,89.8,85.7,high,
+Upper Cretaceous (Santonian) Zeugrhabdotus noeliae,3,3,stage_pick,Cretaceous,Upper,Santonian,Zeugrhabdotus noeliae,,85.7,83.6,high,
+Upper Eocene (Priabonian) Bulimina jacksonensis,3,3,stage_pick,Eocene,Upper,Priabonian,Bulimina jacksonensis,,37.71,33.9,high,
+Lower Pliocene (Zanclean) Discoaster surculus acme,3,3,stage_pick,Pliocene,Lower,Zanclean,Discoaster surculus,acme,5.333,3.6,high,
+Lower Oligocene (Rupelian) Loxostoma B,3,3,stage_pick,Oligocene,Lower,Rupelian,Loxostoma B,,33.9,27.3,high,
+Lower Pliocene (Zanclean) Ceratolithus armatus,3,3,stage_pick,Pliocene,Lower,Zanclean,Ceratolithus armatus,,5.333,3.6,high,
+Lower Cretaceous (Hauterivian) Rhagodiscus dekaenelii,3,3,stage_pick,Cretaceous,Lower,Hauterivian,Rhagodiscus dekaenelii,,132.6,125.77,high,
+Upper Jurassic (Tithonian) Alveosepta jaccardi,3,3,stage_pick,Jurassic,Upper,Tithonian,Alveosepta jaccardi,,149.2,143.1,high,
+Lower Pleistocene (Calabrian) Pseudoemiliania lacunosa acme,3,3,stage_pick,Pleistocene,Lower,Calabrian,Pseudoemiliania lacunosa,acme,1.8,0.774,high,
+Lower Miocene Aquitanian Stage,3,3,stage_pick,Miocene,Lower,Aquitanian,,stage pick,23.04,20.45,high,stage named without marker taxon ('<stage> Stage' form)
+Lower Pleistocene (Calabrian) Pseudoemiliania lacunosa thick-rim,3,3,stage_pick,Pleistocene,Lower,Calabrian,Pseudoemiliania lacunosa thick-rim,,1.8,0.774,high,
+Lower Cretaceous (Aptian) Farhania varolii,3,3,stage_pick,Cretaceous,Lower,Aptian,Farhania varolii,,121.4,113.2,high,
+Holocene recent fauna,3,3,stage_pick,Holocene,,,recent fauna,,0.0117,0.0,medium,"epoch named, no stage; ages are the full epoch span"
+Lower Eocene (Ypresian) Odiosisphaera wilcoxensis,3,3,stage_pick,Eocene,Lower,Ypresian,Odiosisphaera wilcoxensis,,56.0,48.07,high,
+Lower Cretaceous (Valanginian) Globuligerina oxfordiana,3,3,stage_pick,Cretaceous,Lower,Valanginian,Globuligerina oxfordiana,,137.05,132.6,high,
+Upper Jurassic (Oxfordian) Ansulasphaera helvetica,3,3,stage_pick,Jurassic,Upper,Oxfordian,Ansulasphaera helvetica,,161.5,154.8,high,
+Lower Pliocene (Zanclean) Buliminella 1 climbing,3,3,stage_pick,Pliocene,Lower,Zanclean,Buliminella 1,climbing,5.333,3.6,high,
+Lower Cretaceous (Berriasian) Lenticulina busnardoi,2,2,stage_pick,Cretaceous,Lower,Berriasian,Lenticulina busnardoi,,143.1,137.05,high,
+Lower Cretaceous (Aptian) Lenticulina muensteri,2,2,stage_pick,Cretaceous,Lower,Aptian,Lenticulina muensteri,,121.4,113.2,high,
+Lower Pliocene (Zanclean) Sphenolithus abies acme,2,2,stage_pick,Pliocene,Lower,Zanclean,Sphenolithus abies,acme,5.333,3.6,high,
+Middle Eocene Cook Mountain Formation,2,2,lithostratigraphic_unit,Eocene,Middle,,,lithostratigraphic/provincial unit,,,low,unit: Cook Mountain Formation
+Lower Cretaceous (Barremian) Eprolithus antiquus,2,2,stage_pick,Cretaceous,Lower,Barremian,Eprolithus antiquus,,125.77,121.4,high,
+Middle Miocene (Langhian) Discoaster trinidadensis,2,2,stage_pick,Miocene,Middle,Langhian,Discoaster trinidadensis,,15.98,13.82,high,
+Upper Pliocene (Piacenzian) Discoaster asymmetricus increase,2,2,stage_pick,Pliocene,Upper,Piacenzian,Discoaster asymmetricus,increase,3.6,2.58,high,
+Upper Cretaceous (Maastrichtian) Nephrolithus frequens FAD,2,2,stage_pick,Cretaceous,Upper,Maastrichtian,Nephrolithus frequens,first occurrence (FAD),72.2,66.0,high,
+Middle Eocene (Bartonian) Eponides yeguaensis,2,2,stage_pick,Eocene,Middle,Bartonian,Eponides yeguaensis,,41.03,37.71,high,
+Middle Eocene (Bartonian) Pemma balium,2,2,stage_pick,Eocene,Middle,Bartonian,Pemma balium,,41.03,37.71,high,
+Middle Miocene (Serravallian) Cyclicargolithus floridanus very rare,2,2,stage_pick,Miocene,Middle,Serravallian,Cyclicargolithus floridanus,very rare occurrence,13.82,11.63,high,
+Lower Paleocene Clayton Formation,2,2,lithostratigraphic_unit,Paleocene,Lower,,,lithostratigraphic/provincial unit,,,low,unit: Clayton Formation
+"Lower Eocene ""Big Shale"" Unit (marine shale-Middle Wilcox)",2,2,lithostratigraphic_unit,Eocene,Lower,,,lithostratigraphic/provincial unit,,,low,"unit: ""Big Shale"" Unit (marine shale-Middle Wilcox)"
+Upper Miocene (Tortonian) Discoaster challengeri (updip),2,2,stage_pick,Miocene,Upper,Tortonian,Discoaster challengeri,,11.63,7.246,high,setting qualifier: updip
+Lower Eocene (Ypresian) Spinaepollis spinosus,2,2,stage_pick,Eocene,Lower,Ypresian,Spinaepollis spinosus,,56.0,48.07,high,
+Lower Cretaceous (Aptian) Epistomina sp.,2,2,stage_pick,Cretaceous,Lower,Aptian,Epistomina sp.,,121.4,113.2,high,
+downdip deepwater facies,2,2,lithology_fauna,,,,,,,,high,
+Lower Cretaceous (Albian) Rehacythereis? aff. R. glabrella (ostracod),2,2,stage_pick,Cretaceous,Lower,Albian,Rehacythereis? aff. R. glabrella,,113.2,100.5,high,group: ostracod; author query mark in taxon
+Lower Miocene (Burdigalian) Globorotalia birnageae,2,2,stage_pick,Miocene,Lower,Burdigalian,Globorotalia birnageae,,20.45,15.98,high,
+Middle Pleistocene (Ionian) Crenalithus doronicoides increase,2,2,stage_pick,Pleistocene,Middle,Ionian,Crenalithus doronicoides,increase,0.774,0.129,medium,Ionian is an informal name; ICS formal equivalent Chibanian (ratified 2020). Ages = Middle Pleistocene/Chibanian
+Lower Paleocene (Danian) Neobiscutum romeinii,2,2,stage_pick,Paleocene,Lower,Danian,Neobiscutum romeinii,,66.0,61.66,high,
+Upper Oligocene (Chattian) Cristellaria H,2,2,stage_pick,Oligocene,Upper,Chattian,Cristellaria H,,27.3,23.04,high,
+Upper Miocene (Messinian) Discoaster bergenii variety,2,2,stage_pick,Miocene,Upper,Messinian,Discoaster bergenii variety,,7.246,5.333,medium,taxon spelling suspect: probably Discoaster berggrenii (also present as its own string); stage age unaffected
+Upper Cretaceous Taylor Group/Provincial Stage,2,2,provincial_unit,Cretaceous,Upper,,,lithostratigraphic/provincial unit,,,low,unit: Taylor Group/Provincial Stage
+Upper Cretaceous Atkinson Formation,2,2,lithostratigraphic_unit,Cretaceous,Upper,,,lithostratigraphic/provincial unit,,,low,unit: Atkinson Formation
+Lower Eocene-Upper Paleocene Oldsmar Formation,2,2,stage_pick,Eocene-Paleocene,Lower-Upper,,,,,,low,mixed range; unit: Oldsmar Formation
+Upper Oligocene (Chattian) Miogypsinoides A,2,2,stage_pick,Oligocene,Upper,Chattian,Miogypsinoides A,,27.3,23.04,high,
+Upper Cretaceous Woodbine Group/Provincial Stage,2,2,provincial_unit,Cretaceous,Upper,,,lithostratigraphic/provincial unit,,,low,unit: Woodbine Group/Provincial Stage
+Upper Paleocene (Selandian) Adnatosphaeridium multispinosum FAD,2,2,stage_pick,Paleocene,Upper,Selandian,Adnatosphaeridium multispinosum,first occurrence (FAD),61.66,59.24,high,Selandian under 'Upper Paleocene' is Gulf Coast usage; ICS chart does not subdivide Paleocene into series
+Upper Paleocene (Selandian) Gyroidina aeris,2,2,stage_pick,Paleocene,Upper,Selandian,Gyroidina aeris,,61.66,59.24,high,Selandian under 'Upper Paleocene' is Gulf Coast usage; ICS chart does not subdivide Paleocene into series
+Upper Paleocene Selandian Stage,2,2,stage_pick,Paleocene,Upper,Selandian,,stage pick,61.66,59.24,high,stage named without marker taxon ('<stage> Stage' form)
+Upper Jurassic (Kimmeridgian) Haplophragmoides canui,2,2,stage_pick,Jurassic,Upper,Kimmeridgian,Haplophragmoides canui,,154.8,149.2,high,
+Lower Pleistocene Calabrian Stage,2,2,stage_pick,Pleistocene,Lower,Calabrian,,stage pick,1.8,0.774,high,stage named without marker taxon ('<stage> Stage' form)
+Upper Jurassic (Oxfordian) Reinholdella crebra,2,2,stage_pick,Jurassic,Upper,Oxfordian,Reinholdella crebra,,161.5,154.8,high,
+Upper Pleistocene Tarantian Stage,2,2,stage_pick,Pleistocene,Upper,Tarantian,,stage pick,0.129,0.0117,medium,Tarantian is informal; ICS stage is 'Upper Pleistocene'. Ages = Upper Pleistocene
+Middle Miocene (Serravallian) Discoaster subsurculus increase,1,1,stage_pick,Miocene,Middle,Serravallian,Discoaster subsurculus,increase,13.82,11.63,high,
+Lower Paleocene (Danian) Palaeoperidinium pyrophorum (dinoflagellate),1,1,stage_pick,Paleocene,Lower,Danian,Palaeoperidinium pyrophorum,,66.0,61.66,high,group: dinoflagellate
+Grand Isle Ash,1,1,local_marker,,,,,local marker,,,medium,named ash bed; no stage in string
+Upper Miocene (Tortonian) Catinaster coalitus very rare,1,1,stage_pick,Miocene,Upper,Tortonian,Catinaster coalitus,very rare occurrence,11.63,7.246,high,
+Lower Cretaceous Walnut Formation,1,1,lithostratigraphic_unit,Cretaceous,Lower,,,lithostratigraphic/provincial unit,,,low,unit: Walnut Formation
+Middle Eocene (Lutetian) Cyclammina caneriverensis,1,1,stage_pick,Eocene,Middle,Lutetian,Cyclammina caneriverensis,,48.07,41.03,high,
+Lower Miocene (Aquitanian) Dictyococcites nephados increase,1,1,stage_pick,Miocene,Lower,Aquitanian,Dictyococcites nephados,increase,23.04,20.45,high,
+Lower Oligocene (Rupelian) Calcidiscus lusitanicus,1,1,stage_pick,Oligocene,Lower,Rupelian,Calcidiscus lusitanicus,,33.9,27.3,high,
+Upper Jurassic (Tithonian) Paalzowella feifeli,1,1,stage_pick,Jurassic,Upper,Tithonian,Paalzowella feifeli,,149.2,143.1,high,
+Lower Eocene (Ypresian) Deflandrea lucyedwardsiae,1,1,stage_pick,Eocene,Lower,Ypresian,Deflandrea lucyedwardsiae,,56.0,48.07,high,
+Middle Pleistocene,1,1,stage_pick,Pleistocene,Middle,,,epoch/series pick,0.774,0.129,medium,"series/epoch only, no stage; ages are the full series/epoch span; Middle Pleistocene = Chibanian"
+Lower Miocene (Burdigalian) Discoaster trinidadensis increase,1,1,stage_pick,Miocene,Lower,Burdigalian,Discoaster trinidadensis,increase,20.45,15.98,high,
+Lower Eocene (Ypresian)Toweius tovae,1,1,stage_pick,Eocene,Lower,Ypresian,Toweius tovae,,56.0,48.07,high,missing space after stage parenthesis in source
+Lower Eocene Ypresian Stage,1,1,stage_pick,Eocene,Lower,Ypresian,,stage pick,56.0,48.07,high,stage named without marker taxon ('<stage> Stage' form)
+Lower Eocene Carrizo Formation,1,1,lithostratigraphic_unit,Eocene,Lower,,,lithostratigraphic/provincial unit,,,low,unit: Carrizo Formation
+Lower Cretaceous Bexar Formation,1,1,lithostratigraphic_unit,Cretaceous,Lower,,,lithostratigraphic/provincial unit,,,low,unit: Bexar Formation
+Upper Jurassic (Oxfordian) Stephanolithion hexum,1,1,stage_pick,Jurassic,Upper,Oxfordian,Stephanolithion hexum,,161.5,154.8,high,
+Upper Jurassic (Kimmeridgian) Triscutum beaminsterensis,1,1,stage_pick,Jurassic,Upper,Kimmeridgian,Triscutum beaminsterensis,,154.8,149.2,high,
+Upper Jurassic (Oxfordian) Alveosepta jaccardi acme,1,1,stage_pick,Jurassic,Upper,Oxfordian,Alveosepta jaccardi,acme,161.5,154.8,high,
+Upper Jurassic (Kimmeridgian) Ammobacculites coprolithiformis,1,1,stage_pick,Jurassic,Upper,Kimmeridgian,Ammobacculites coprolithiformis,,154.8,149.2,high,
+Middle Miocene (Serravallian) Anomalina adelensis,1,1,stage_pick,Miocene,Middle,Serravallian,Anomalina adelensis,,13.82,11.63,high,
+Lower Oligocene (Rupelian) Markalius inversus,1,1,stage_pick,Oligocene,Lower,Rupelian,Markalius inversus,,33.9,27.3,high,
+Upper Eocene (Priabonian) Neococcolithes dubius,1,1,stage_pick,Eocene,Upper,Priabonian,Neococcolithes dubius,,37.71,33.9,high,
+Upper Cretaceous (Turonian) Calculites axosuturalis,1,1,stage_pick,Cretaceous,Upper,Turonian,Calculites axosuturalis,,93.9,89.8,high,
+Upper Paleocene (Thanetian) Discoaster nobilis,1,1,stage_pick,Paleocene,Upper,Thanetian,Discoaster nobilis,,59.24,56.0,high,
+Upper Paleocene (Thanetian) Deflandrea 23 (dinoflagellate),1,1,stage_pick,Paleocene,Upper,Thanetian,Deflandrea 23,,59.24,56.0,high,group: dinoflagellate
+Upper Paleocene (Thanetian) Pullenia coryelli,1,1,stage_pick,Paleocene,Upper,Thanetian,Pullenia coryelli,,59.24,56.0,high,
+Upper Paleocene (Thanetian) Fasciculithus janii,1,1,stage_pick,Paleocene,Upper,Thanetian,Fasciculithus janii,,59.24,56.0,high,
+Upper Eocene (Priabonian) Camerina jacksonensis,1,1,stage_pick,Eocene,Upper,Priabonian,Camerina jacksonensis,,37.71,33.9,high,
+Upper Eocene (Priabonian) Discorbis cocoaensis,1,1,stage_pick,Eocene,Upper,Priabonian,Discorbis cocoaensis,,37.71,33.9,high,
+Paleocene Cedar Keys Formation,1,1,lithostratigraphic_unit,Paleocene,,,,lithostratigraphic/provincial unit,,,low,unit: Cedar Keys Formation
+Upper Paleocene (Selandian) Palmula delicatissima,1,1,stage_pick,Paleocene,Upper,Selandian,Palmula delicatissima,,61.66,59.24,high,Selandian under 'Upper Paleocene' is Gulf Coast usage; ICS chart does not subdivide Paleocene into series
+Upper Paleocene (Selandian) Apectodinium homomorphum FAD,1,1,stage_pick,Paleocene,Upper,Selandian,Apectodinium homomorphum,first occurrence (FAD),61.66,59.24,high,Selandian under 'Upper Paleocene' is Gulf Coast usage; ICS chart does not subdivide Paleocene into series
+Upper Jurassic (Oxfordian) Discorhabdus jungii,1,1,stage_pick,Jurassic,Upper,Oxfordian,Discorhabdus jungii,,161.5,154.8,high,
+Lower Pliocene (Zanclean) Discoaster intercalaris,1,1,stage_pick,Pliocene,Lower,Zanclean,Discoaster intercalaris,,5.333,3.6,high,
+Lower Pliocene (Zanclean) Amaurolithus primus,1,1,stage_pick,Pliocene,Lower,Zanclean,Amaurolithus primus,,5.333,3.6,high,
+Middle Jurassic (Callovian) Globuligerina calloviensis,1,1,stage_pick,Jurassic,Middle,Callovian,Globuligerina calloviensis,,165.3,161.5,high,
+Middle Eocene Lisbon Formation,1,1,lithostratigraphic_unit,Eocene,Middle,,,lithostratigraphic/provincial unit,,,low,unit: Lisbon Formation
+Middle Jurassic (Callovian) Garantella ornata,1,1,stage_pick,Jurassic,Middle,Callovian,Garantella ornata,,165.3,161.5,high,
+Upper Cretaceous (Maastrichtian) Rugoglobigerina pennyi,1,1,stage_pick,Cretaceous,Upper,Maastrichtian,Rugoglobigerina pennyi,,72.2,66.0,high,
+Upper Pliocene (Piacenzian) Valvulineria H,1,1,stage_pick,Pliocene,Upper,Piacenzian,Valvulineria H,,3.6,2.58,medium,taxon spelling suspect: probably Valvulina H (cf. 'Valvulina H / Alvarezina sinuata' in same stage); stage age unaffected
+Pliocene Discoaster 1,1,1,stage_pick,Pliocene,,,Discoaster 1,,5.333,2.58,medium,"epoch named, no stage; ages are the full epoch span"
+"Upper Cretaceous ""Lower"" Eutaw Formation",1,1,lithostratigraphic_unit,Cretaceous,Upper,,,lithostratigraphic/provincial unit,,,low,"unit: ""Lower"" Eutaw Formation"
+Upper Cretaceous (Campanian) Stensioina exsculpta exsculpta,1,1,stage_pick,Cretaceous,Upper,Campanian,Stensioina exsculpta exsculpta,,83.6,72.2,high,
+Lower Oligocene (Rupelian) Textularia warreni,1,1,stage_pick,Oligocene,Lower,Rupelian,Textularia warreni,,33.9,27.3,high,
+bottom of salt,1,1,structure_surface,,,,,,,,high,variant of 'base of salt'
+caprock/limestone,1,1,lithology_fauna,,,,,,,,high,
+Middle Eocene (Bartonian) Clavulinoides guayabalensis,1,1,stage_pick,Eocene,Middle,Bartonian,Clavulinoides guayabalensis,,41.03,37.71,high,
+Middle Eocene (Bartonian) Birkelundia staurion,1,1,stage_pick,Eocene,Middle,Bartonian,Birkelundia staurion,,41.03,37.71,high,
+Upper Cretaceous (Cenomanian) Ammobacculites agrestis,1,1,stage_pick,Cretaceous,Upper,Cenomanian,Ammobacculites agrestis,,100.5,93.9,high,
+deepwater facies Hackberry,1,1,lithology_fauna,,,,Hackberry,,,,medium,deepwater facies named after a fauna/local name; no stage in string
+Upper Cretaceous (Campanian) Whiteinella baltica,1,1,stage_pick,Cretaceous,Upper,Campanian,Whiteinella baltica,,83.6,72.2,high,
+Middle Eocene (Lutetian) Discocyclina advena,1,1,stage_pick,Eocene,Middle,Lutetian,Discocyclina advena,,48.07,41.03,high,
+Middle Eocene (Bartonian) Operculinoides sabinensis,1,1,stage_pick,Eocene,Middle,Bartonian,Operculinoides sabinensis,,41.03,37.71,high,
+Aftonian fauna (local marker),1,1,local_marker,,,,Aftonian fauna,local marker,,,high,"North American glacial stage name (regional, obsolete)"

@@ -1,0 +1,94 @@
+api12,report_id,code,md_a,md_b,value_a,value_b,note,corroborated_by
+608054009300,1,GEO_MIXED_SECTION,19220,19220,1,1,1 reversal(s) and 1 repeat(s) in one report,jumbled (mixed) zone@19250;condensed section@19308;out-of-place section@19400
+608054002400,2,GEO_MIXED_SECTION,15330,19290,1,2,1 reversal(s) and 2 repeat(s) in one report,
+608184001100,1,GEO_MIXED_SECTION,9945,16560,1,1,1 reversal(s) and 1 repeat(s) in one report,salt@10200
+608184002100,2,GEO_MIXED_SECTION,11210,24631,3,1,3 reversal(s) and 1 repeat(s) in one report,salt@11690;base of salt@24630
+608184003100,1,GEO_MIXED_SECTION,11110,19740,8,1,8 reversal(s) and 1 repeat(s) in one report,unconformity@11109;salt@11380;jumbled (mixed) zone@19260;reworked material@19350
+608184003100,3,GEO_MIXED_SECTION,18920,19740,4,1,4 reversal(s) and 1 repeat(s) in one report,jumbled (mixed) zone@19110;jumbled (mixed) zone@19170;jumbled (mixed) zone@19360
+608184005701,1,GEO_MIXED_SECTION,29090,30070,1,3,1 reversal(s) and 3 repeat(s) in one report,unconformity@28725;jumbled (mixed) zone@30050
+608184004900,2,GEO_MIXED_SECTION,9830,10910,1,2,1 reversal(s) and 2 repeat(s) in one report,salt@10940
+608184004900,3,GEO_MIXED_SECTION,10700,16309,1,2,1 reversal(s) and 2 repeat(s) in one report,salt@10970;condensed section@16248
+608184006400,1,GEO_MIXED_SECTION,18120,18120,1,1,1 reversal(s) and 1 repeat(s) in one report,reworked material@17730
+608184006001,2,GEO_MIXED_SECTION,15630,15749,1,1,1 reversal(s) and 1 repeat(s) in one report,
+608234001400,3,GEO_MIXED_SECTION,16199,17120,1,4,1 reversal(s) and 4 repeat(s) in one report,
+608234002000,1,GEO_MIXED_SECTION,16820,18050,2,2,2 reversal(s) and 2 repeat(s) in one report,unconformity@17689
+608234002400,1,GEO_MIXED_SECTION,14400,14880,1,2,1 reversal(s) and 2 repeat(s) in one report,
+608234002500,2,GEO_MIXED_SECTION,16700,16700,1,1,1 reversal(s) and 1 repeat(s) in one report,unconformity@16219;unconformity@16428
+608224002200,2,GEO_MIXED_SECTION,2600,15350,1,2,1 reversal(s) and 2 repeat(s) in one report,reworked material@2330
+608044001000,1,GEO_MIXED_SECTION,3920,4460,1,1,1 reversal(s) and 1 repeat(s) in one report,salt@4491
+177044099600,2,GEO_MIXED_SECTION,7280,9830,1,1,1 reversal(s) and 1 repeat(s) in one report,salt weld@7279;salt weld@7459;base of salt@9799;jumbled (mixed) zone@9800
+608074080100,2,GEO_MIXED_SECTION,8340,9270,1,1,1 reversal(s) and 1 repeat(s) in one report,out-of-place section@9210
+608074022502,1,GEO_MIXED_SECTION,16970,19370,2,1,2 reversal(s) and 1 repeat(s) in one report,salt@16670;salt@19280;jumbled (mixed) zone@19610;base of salt@19670
+608074028400,1,GEO_MIXED_SECTION,20350,22450,1,2,1 reversal(s) and 2 repeat(s) in one report,reworked material@20769;out-of-place section@22949
+608074028202,1,GEO_MIXED_SECTION,16560,18720,1,1,1 reversal(s) and 1 repeat(s) in one report,out-of-place section@16530
+608074027900,1,GEO_MIXED_SECTION,6610,27930,1,1,1 reversal(s) and 1 repeat(s) in one report,out-of-place section@6580;salt@6640;salt stringer@27909;jumbled (mixed) zone@27910;out-of-place section@27929;reworked material@28070;salt@28160
+608074031500,3,GEO_MIXED_SECTION,25950,34200,1,4,1 reversal(s) and 4 repeat(s) in one report,
+608074032600,1,GEO_MIXED_SECTION,18020,32930,2,4,2 reversal(s) and 4 repeat(s) in one report,inclusion in salt@17991
+608074067800,1,GEO_MIXED_SECTION,10680,21550,2,2,2 reversal(s) and 2 repeat(s) in one report,salt@10890
+608074031900,1,GEO_MIXED_SECTION,27450,27990,1,1,1 reversal(s) and 1 repeat(s) in one report,salt weld@28080
+608074031900,2,GEO_MIXED_SECTION,24990,27960,1,1,1 reversal(s) and 1 repeat(s) in one report,jumbled (mixed) zone@25110;jumbled (mixed) zone@28020
+608114030700,2,GEO_MIXED_SECTION,6178,16800,1,1,1 reversal(s) and 1 repeat(s) in one report,salt@6180
+608114037600,2,GEO_MIXED_SECTION,17360,18620,1,1,1 reversal(s) and 1 repeat(s) in one report,condensed section@17000;reworked material@17210;out-of-place section@18137;out-of-place section@18887
+608114053400,1,GEO_MIXED_SECTION,20710,21359,3,1,3 reversal(s) and 1 repeat(s) in one report,
+608114025800,2,GEO_MIXED_SECTION,14180,19790,1,1,1 reversal(s) and 1 repeat(s) in one report,base of salt@13688;base of salt@19700
+608114025800,4,GEO_MIXED_SECTION,14180,19790,2,1,2 reversal(s) and 1 repeat(s) in one report,base of salt@13688
+608114033400,2,GEO_MIXED_SECTION,12390,12590,1,1,1 reversal(s) and 1 repeat(s) in one report,
+608114035702,2,GEO_MIXED_SECTION,24459,26368,2,1,2 reversal(s) and 1 repeat(s) in one report,reworked material@26360;reworked material@26630
+608114048200,1,GEO_MIXED_SECTION,10350,21120,3,2,3 reversal(s) and 2 repeat(s) in one report,reworked material@10348;jumbled (mixed) zone@10440;inclusion in salt@21089;jumbled (mixed) zone@21180;reworked material@21240
+608114056000,1,GEO_MIXED_SECTION,24420,25940,1,1,1 reversal(s) and 1 repeat(s) in one report,
+608114037200,1,GEO_MIXED_SECTION,20620,20920,4,2,4 reversal(s) and 2 repeat(s) in one report,salt@20199;jumbled (mixed) zone@20500;jumbled (mixed) zone@20780
+608114037200,2,GEO_MIXED_SECTION,19590,30869,3,6,3 reversal(s) and 6 repeat(s) in one report,salt stringer@19420;reworked material@31055
+608114058006,1,GEO_MIXED_SECTION,22140,22140,1,1,1 reversal(s) and 1 repeat(s) in one report,
+608114054800,1,GEO_MIXED_SECTION,9740,9740,1,1,1 reversal(s) and 1 repeat(s) in one report,
+608114035900,1,GEO_MIXED_SECTION,16170,20940,1,2,1 reversal(s) and 2 repeat(s) in one report,base of salt@15717
+608114061100,2,GEO_MIXED_SECTION,10310,22950,2,3,2 reversal(s) and 3 repeat(s) in one report,salt@10610;fault@23229
+608114053200,2,GEO_MIXED_SECTION,27650,31250,1,1,1 reversal(s) and 1 repeat(s) in one report,
+608114052300,1,GEO_MIXED_SECTION,10520,20700,2,7,2 reversal(s) and 7 repeat(s) in one report,maximum flooding surface@10449;maximum flooding surface@10639;jumbled (mixed) zone@20730
+608084005400,2,GEO_MIXED_SECTION,16710,20860,2,1,2 reversal(s) and 1 repeat(s) in one report,salt@21220
+608084001200,1,GEO_MIXED_SECTION,24280,25240,1,1,1 reversal(s) and 1 repeat(s) in one report,salt@24364;base of salt@24610
+608084001700,1,GEO_MIXED_SECTION,25930,29199,1,2,1 reversal(s) and 2 repeat(s) in one report,
+608084005000,2,GEO_MIXED_SECTION,20258,29770,2,6,2 reversal(s) and 6 repeat(s) in one report,jumbled (mixed) zone@20255;jumbled (mixed) zone@20290
+608084000400,2,GEO_MIXED_SECTION,9510,10050,1,3,1 reversal(s) and 3 repeat(s) in one report,reworked material@9570
+608084000402,1,GEO_MIXED_SECTION,22560,28590,1,2,1 reversal(s) and 2 repeat(s) in one report,jumbled (mixed) zone@22323;reworked material@22980
+608084004301,1,GEO_MIXED_SECTION,26900,27140,1,1,1 reversal(s) and 1 repeat(s) in one report,
+608084002200,2,GEO_MIXED_SECTION,24239,30560,1,2,1 reversal(s) and 2 repeat(s) in one report,unconformity@24569
+608084002100,2,GEO_MIXED_SECTION,17960,18560,1,1,1 reversal(s) and 1 repeat(s) in one report,salt@18590
+608084004701,1,GEO_MIXED_SECTION,13670,16960,1,2,1 reversal(s) and 2 repeat(s) in one report,
+608084003102,1,GEO_MIXED_SECTION,17599,18380,2,4,2 reversal(s) and 4 repeat(s) in one report,jumbled (mixed) zone@17540;jumbled (mixed) zone@18440
+608084002400,1,GEO_MIXED_SECTION,11110,11620,1,2,1 reversal(s) and 2 repeat(s) in one report,
+608244000301,3,GEO_MIXED_SECTION,20109,22550,2,3,2 reversal(s) and 3 repeat(s) in one report,
+608174057600,2,GEO_MIXED_SECTION,6850,8800,1,1,1 reversal(s) and 1 repeat(s) in one report,
+608174083300,2,GEO_MIXED_SECTION,6000,6600,1,2,1 reversal(s) and 2 repeat(s) in one report,
+608174140300,2,GEO_MIXED_SECTION,13144,23805,1,7,1 reversal(s) and 7 repeat(s) in one report,
+608174094001,1,GEO_MIXED_SECTION,20030,22799,2,1,2 reversal(s) and 1 repeat(s) in one report,
+608174141700,1,GEO_MIXED_SECTION,20790,21929,1,3,1 reversal(s) and 3 repeat(s) in one report,
+608174105802,1,GEO_MIXED_SECTION,24840,24840,1,1,1 reversal(s) and 1 repeat(s) in one report,out-of-place section@24838
+608174099300,1,GEO_MIXED_SECTION,16230,16230,1,1,1 reversal(s) and 1 repeat(s) in one report,
+608174126402,1,GEO_MIXED_SECTION,24362,24670,1,1,1 reversal(s) and 1 repeat(s) in one report,base of salt@24361
+608174087800,2,GEO_MIXED_SECTION,12880,19680,1,2,1 reversal(s) and 2 repeat(s) in one report,base of salt@19400;jumbled (mixed) zone@19700;jumbled (mixed) zone@19820
+608174114900,1,GEO_MIXED_SECTION,15370,28080,1,5,1 reversal(s) and 5 repeat(s) in one report,base of salt@15129;out-of-place section@15130;reworked material@28200
+608174085700,3,GEO_MIXED_SECTION,13780,20940,2,1,2 reversal(s) and 1 repeat(s) in one report,jumbled (mixed) zone@14030;reworked material@20939
+608154002900,1,GEO_MIXED_SECTION,7010,7550,1,1,1 reversal(s) and 1 repeat(s) in one report,
+608154007000,2,GEO_MIXED_SECTION,6380,22230,2,6,2 reversal(s) and 6 repeat(s) in one report,reworked material@22350;salt@22498
+177242000700,1,GEO_MIXED_SECTION,11030,11030,1,1,1 reversal(s) and 1 repeat(s) in one report,
+177244084701,1,GEO_MIXED_SECTION,9820,14019,1,4,1 reversal(s) and 4 repeat(s) in one report,
+177244097001,1,GEO_MIXED_SECTION,18240,18240,1,1,1 reversal(s) and 1 repeat(s) in one report,jumbled (mixed) zone@18418
+427014000200,1,GEO_MIXED_SECTION,8800,8800,1,1,1 reversal(s) and 1 repeat(s) in one report,reworked material@8799
+177074086800,1,GEO_MIXED_SECTION,14990,15710,1,1,1 reversal(s) and 1 repeat(s) in one report,
+177074090900,1,GEO_MIXED_SECTION,17010,21810,1,5,1 reversal(s) and 5 repeat(s) in one report,
+608164037600,1,GEO_MIXED_SECTION,8530,10270,1,3,1 reversal(s) and 3 repeat(s) in one report,
+608164013601,1,GEO_MIXED_SECTION,5201,5760,1,1,1 reversal(s) and 1 repeat(s) in one report,
+177054129100,1,GEO_MIXED_SECTION,5880,5880,1,1,1 reversal(s) and 1 repeat(s) in one report,
+177064057200,1,GEO_MIXED_SECTION,8690,9770,2,1,2 reversal(s) and 1 repeat(s) in one report,
+177024134301,1,GEO_MIXED_SECTION,10820,11570,1,1,1 reversal(s) and 1 repeat(s) in one report,salt weld@11569
+608124010101,1,GEO_MIXED_SECTION,26060,31010,1,3,1 reversal(s) and 3 repeat(s) in one report,jumbled (mixed) zone@26013
+608124007801,1,GEO_MIXED_SECTION,22320,24480,2,2,2 reversal(s) and 2 repeat(s) in one report,fault@24779;jumbled (mixed) zone@24780
+608124010001,2,GEO_MIXED_SECTION,25900,31260,1,4,1 reversal(s) and 4 repeat(s) in one report,reworked material@25780;fault@26139;maximum flooding surface@30899;fault@31110;maximum flooding surface@31349;maximum flooding surface@31438
+608124003600,1,GEO_MIXED_SECTION,17450,23900,1,2,1 reversal(s) and 2 repeat(s) in one report,reworked material@17510
+608124011900,1,GEO_MIXED_SECTION,20210,20210,1,1,1 reversal(s) and 1 repeat(s) in one report,base of salt@20031;jumbled (mixed) zone@20032;reworked material@20690
+608124000500,3,GEO_MIXED_SECTION,2059,19310,1,2,1 reversal(s) and 2 repeat(s) in one report,reworked material@19250
+608124008101,1,GEO_MIXED_SECTION,18059,18060,1,2,1 reversal(s) and 2 repeat(s) in one report,out-of-place section@18210
+608124003202,1,GEO_MIXED_SECTION,27700,28343,1,1,1 reversal(s) and 1 repeat(s) in one report,maximum flooding surface@27220;maximum flooding surface@27400;maximum flooding surface@27549;unconformity@27608;maximum flooding surface@27638;maximum flooding surface@28662
+608124001700,1,GEO_MIXED_SECTION,20200,26450,1,1,1 reversal(s) and 1 repeat(s) in one report,
+608124001700,2,GEO_MIXED_SECTION,20590,24939,1,2,1 reversal(s) and 2 repeat(s) in one report,
+608124004800,4,GEO_MIXED_SECTION,13650,23080,1,5,1 reversal(s) and 5 repeat(s) in one report,
