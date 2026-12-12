@@ -1,0 +1,13 @@
+# Source: data/petgeo2018-008_si_003.pdf (BOEM Biostratigraphic Chart of the Gulf of Mexico Offshore Region, Jurassic to Quaternary, Witrock et al. 2003; Petroleum Geoscience 2018 supplement)
+# PDF sha256 869bde8faa96d2c60474b308340a505eb7855a4cbf71d165c74439a2dd278317
+# Method: fill colour of the seven filled rectangles of the Bathymetric Zonation diagram (page 1, y 2975-3185 pt), ordered by x position = codes 1..7, read from the PDF vector drawing with PyMuPDF (get_drawings). No values typed.
+# Code 0 is not on the chart: muted tan chosen in build_gde.py. Blank ecozone = neutral grey, also chosen there.
+code,hex,source
+0,#C8B48A,chosen (not from chart)
+1,#7FC31C,chart PDF
+2,#33CCCC,chart PDF
+3,#CCFFFF,chart PDF
+4,#CCECFF,chart PDF
+5,#99CCFF,chart PDF
+6,#00CCFF,chart PDF
+7,#CCCCFF,chart PDF

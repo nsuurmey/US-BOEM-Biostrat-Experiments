@@ -1,0 +1,24 @@
+# Source: https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf (fetched with WebFetch; numbers read from text layer of the saved PDF)
+# Chart: ICS International Chronostratigraphic Chart v2024/12 (December 2024)
+# Date fetched: 2026-12-06
+# base_ma/top_ma are millions of years (Ma); base = older boundary, top = younger boundary. top_ma of each row = base_ma of the next-younger unit; present = 0.
+# Uncertainty (+/-) and approximate (~) markers printed on the chart are NOT kept in the numeric columns. Approximate (~) on chart: Rhaetian 205.7, Norian 227.3, Carnian 237 (and Cambrian stages). See chart for +/- values (e.g. Campanian 83.6 +/-0.2, Maastrichtian 72.2 +/-0.2, Cenomanian 100.5 +/-0.1, Hettangian 201.4 +/-0.2, Induan 251.902 +/-0.024).
+# Note: PDF text layer gives boundary numbers without table geometry; numbers were paired to units by the chart's top-to-bottom order. Series/system grouping and Chibanian top (0.129 = base of Upper Pleistocene) follow chart structure. Upper Pleistocene (0.0117-0.129) has no formal stage name on the chart and is omitted from the stage file.
+series,system,base_ma,top_ma
+Holocene,Quaternary,0.0117,0
+Upper Pleistocene,Quaternary,0.129,0.0117
+Middle Pleistocene,Quaternary,0.774,0.129
+Lower Pleistocene,Quaternary,2.58,0.774
+Pliocene,Neogene,5.333,2.58
+Miocene,Neogene,23.04,5.333
+Oligocene,Paleogene,33.9,23.04
+Eocene,Paleogene,56.00,33.9
+Paleocene,Paleogene,66.00,56.00
+Upper Cretaceous,Cretaceous,100.5,66.00
+Lower Cretaceous,Cretaceous,143.1,100.5
+Upper Jurassic,Jurassic,161.5,143.1
+Middle Jurassic,Jurassic,174.7,161.5
+Lower Jurassic,Jurassic,201.4,174.7
+Upper Triassic,Triassic,237,201.4
+Middle Triassic,Triassic,246.7,237
+Lower Triassic,Triassic,251.902,246.7

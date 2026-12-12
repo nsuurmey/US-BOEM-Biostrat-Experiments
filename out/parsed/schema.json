@@ -1,0 +1,279 @@
+{
+ "header": [
+  {
+   "name": "record_type",
+   "start": 1,
+   "length": 1,
+   "type": "CHAR",
+   "description": "Record type H-Header"
+  },
+  {
+   "name": "api12",
+   "start": 2,
+   "length": 12,
+   "type": "CHAR",
+   "description": "API well number"
+  },
+  {
+   "name": "report_id",
+   "start": 14,
+   "length": 2,
+   "type": "NUM",
+   "description": "Paleo report ID number"
+  },
+  {
+   "name": "total_reports",
+   "start": 16,
+   "length": 2,
+   "type": "NUM",
+   "description": "Total number of reports for API"
+  },
+  {
+   "name": "area",
+   "start": 18,
+   "length": 2,
+   "type": "CHAR",
+   "description": "Surface area"
+  },
+  {
+   "name": "block",
+   "start": 20,
+   "length": 6,
+   "type": "CHAR",
+   "description": "Surface block"
+  },
+  {
+   "name": "lease",
+   "start": 26,
+   "length": 7,
+   "type": "CHAR",
+   "description": "Lease number"
+  },
+  {
+   "name": "well_name",
+   "start": 33,
+   "length": 5,
+   "type": "CHAR",
+   "description": "Well name"
+  },
+  {
+   "name": "public_info_code",
+   "start": 38,
+   "length": 1,
+   "type": "CHAR",
+   "description": "Public information code (Y=released)"
+  },
+  {
+   "name": "public_release_date",
+   "start": 39,
+   "length": 8,
+   "type": "DATE",
+   "description": "Public release date MMDDYYYY"
+  },
+  {
+   "name": "paleo_effective_date",
+   "start": 47,
+   "length": 8,
+   "type": "DATE",
+   "description": "Paleo effective date MMDDYYYY"
+  },
+  {
+   "name": "paleo_report_source",
+   "start": 55,
+   "length": 35,
+   "type": "CHAR",
+   "description": "Paleo report source"
+  },
+  {
+   "name": "paleo_reporter",
+   "start": 90,
+   "length": 37,
+   "type": "CHAR",
+   "description": "Paleo reporter"
+  },
+  {
+   "name": "drilling_operator",
+   "start": 127,
+   "length": 50,
+   "type": "CHAR",
+   "description": "Drilling operator"
+  },
+  {
+   "name": "high_sample",
+   "start": 177,
+   "length": 5,
+   "type": "NUM",
+   "description": "Shallowest paleo sample MD"
+  },
+  {
+   "name": "low_sample",
+   "start": 182,
+   "length": 5,
+   "type": "NUM",
+   "description": "Deepest paleo sample MD"
+  },
+  {
+   "name": "ecozone_eq_mms",
+   "start": 187,
+   "length": 1,
+   "type": "CHAR",
+   "description": "Ecozone EQ MMS (Y=equivalent)"
+  },
+  {
+   "name": "first_sample_examined",
+   "start": 188,
+   "length": 5,
+   "type": "CHAR",
+   "description": "Depth of first paleo sample analyzed"
+  },
+  {
+   "name": "borehole_md",
+   "start": 193,
+   "length": 5,
+   "type": "NUM",
+   "description": "Borehole measured depth"
+  },
+  {
+   "name": "borehole_tvd",
+   "start": 198,
+   "length": 5,
+   "type": "NUM",
+   "description": "True vertical depth"
+  },
+  {
+   "name": "rkb_elevation",
+   "start": 203,
+   "length": 5,
+   "type": "NUM",
+   "description": "RKB elevation"
+  },
+  {
+   "name": "water_depth",
+   "start": 208,
+   "length": 5,
+   "type": "NUM",
+   "description": "Water depth"
+  },
+  {
+   "name": "surface_x",
+   "start": 213,
+   "length": 16,
+   "type": "NUM",
+   "description": "Surface X coordinate"
+  },
+  {
+   "name": "surface_y",
+   "start": 229,
+   "length": 16,
+   "type": "NUM",
+   "description": "Surface Y coordinate"
+  },
+  {
+   "name": "surface_lat",
+   "start": 245,
+   "length": 12,
+   "type": "NUM",
+   "description": "Surface latitude"
+  },
+  {
+   "name": "surface_lon",
+   "start": 257,
+   "length": 13,
+   "type": "NUM",
+   "description": "Surface longitude"
+  },
+  {
+   "name": "remark",
+   "start": 270,
+   "length": null,
+   "type": "CHAR",
+   "description": "Remark (open-ended)"
+  }
+ ],
+ "paleo": [
+  {
+   "name": "record_type",
+   "start": 1,
+   "length": 1,
+   "type": "CHAR",
+   "description": "Record type P-Point"
+  },
+  {
+   "name": "api12",
+   "start": 2,
+   "length": 12,
+   "type": "CHAR",
+   "description": "API well number"
+  },
+  {
+   "name": "report_id",
+   "start": 14,
+   "length": 2,
+   "type": "NUM",
+   "description": "Paleo report ID number"
+  },
+  {
+   "name": "total_reports",
+   "start": 16,
+   "length": 2,
+   "type": "NUM",
+   "description": "Total number of reports for API"
+  },
+  {
+   "name": "md",
+   "start": 18,
+   "length": 5,
+   "type": "NUM",
+   "description": "Measured depth"
+  },
+  {
+   "name": "tvd",
+   "start": 23,
+   "length": 5,
+   "type": "NUM",
+   "description": "True vertical depth"
+  },
+  {
+   "name": "age_def_pos",
+   "start": 28,
+   "length": 3,
+   "type": "CHAR",
+   "description": "Age definite/possible"
+  },
+  {
+   "name": "age_at_in",
+   "start": 31,
+   "length": 2,
+   "type": "CHAR",
+   "description": "Age AT/IN (AT=top, IN=within)"
+  },
+  {
+   "name": "paleo_age",
+   "start": 33,
+   "length": 100,
+   "type": "CHAR",
+   "description": "Paleo age"
+  },
+  {
+   "name": "eco_def_pos",
+   "start": 133,
+   "length": 3,
+   "type": "CHAR",
+   "description": "Ecozone definite/possible"
+  },
+  {
+   "name": "eco_at_in",
+   "start": 136,
+   "length": 2,
+   "type": "CHAR",
+   "description": "Ecozone AT/IN"
+  },
+  {
+   "name": "ecozone",
+   "start": 138,
+   "length": 1,
+   "type": "CHAR",
+   "description": "Ecozone classification"
+  }
+ ]
+}

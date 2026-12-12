@@ -1,0 +1,60 @@
+# Source: https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf (fetched with WebFetch; numbers read from text layer of the saved PDF)
+# Chart: ICS International Chronostratigraphic Chart v2024/12 (December 2024)
+# Date fetched: 2026-12-06
+# base_ma/top_ma are millions of years (Ma); base = older boundary, top = younger boundary. top_ma of each row = base_ma of the next-younger unit; present = 0.
+# Uncertainty (+/-) and approximate (~) markers printed on the chart are NOT kept in the numeric columns. Approximate (~) on chart: Rhaetian 205.7, Norian 227.3, Carnian 237 (and Cambrian stages). See chart for +/- values (e.g. Campanian 83.6 +/-0.2, Maastrichtian 72.2 +/-0.2, Cenomanian 100.5 +/-0.1, Hettangian 201.4 +/-0.2, Induan 251.902 +/-0.024).
+# Note: PDF text layer gives boundary numbers without table geometry; numbers were paired to units by the chart's top-to-bottom order. Series/system grouping and Chibanian top (0.129 = base of Upper Pleistocene) follow chart structure. Upper Pleistocene (0.0117-0.129) has no formal stage name on the chart and is omitted from the stage file.
+stage,series,system,base_ma,top_ma
+Meghalayan,Holocene,Quaternary,0.0042,0
+Northgrippian,Holocene,Quaternary,0.0082,0.0042
+Greenlandian,Holocene,Quaternary,0.0117,0.0082
+Chibanian,Pleistocene,Quaternary,0.774,0.129
+Calabrian,Pleistocene,Quaternary,1.80,0.774
+Gelasian,Pleistocene,Quaternary,2.58,1.80
+Piacenzian,Pliocene,Neogene,3.600,2.58
+Zanclean,Pliocene,Neogene,5.333,3.600
+Messinian,Miocene,Neogene,7.246,5.333
+Tortonian,Miocene,Neogene,11.63,7.246
+Serravallian,Miocene,Neogene,13.82,11.63
+Langhian,Miocene,Neogene,15.98,13.82
+Burdigalian,Miocene,Neogene,20.45,15.98
+Aquitanian,Miocene,Neogene,23.04,20.45
+Chattian,Oligocene,Paleogene,27.30,23.04
+Rupelian,Oligocene,Paleogene,33.9,27.30
+Priabonian,Eocene,Paleogene,37.71,33.9
+Bartonian,Eocene,Paleogene,41.03,37.71
+Lutetian,Eocene,Paleogene,48.07,41.03
+Ypresian,Eocene,Paleogene,56.00,48.07
+Thanetian,Paleocene,Paleogene,59.24,56.00
+Selandian,Paleocene,Paleogene,61.66,59.24
+Danian,Paleocene,Paleogene,66.00,61.66
+Maastrichtian,Upper Cretaceous,Cretaceous,72.2,66.00
+Campanian,Upper Cretaceous,Cretaceous,83.6,72.2
+Santonian,Upper Cretaceous,Cretaceous,85.7,83.6
+Coniacian,Upper Cretaceous,Cretaceous,89.8,85.7
+Turonian,Upper Cretaceous,Cretaceous,93.9,89.8
+Cenomanian,Upper Cretaceous,Cretaceous,100.5,93.9
+Albian,Lower Cretaceous,Cretaceous,113.2,100.5
+Aptian,Lower Cretaceous,Cretaceous,121.4,113.2
+Barremian,Lower Cretaceous,Cretaceous,125.77,121.4
+Hauterivian,Lower Cretaceous,Cretaceous,132.6,125.77
+Valanginian,Lower Cretaceous,Cretaceous,137.05,132.6
+Berriasian,Lower Cretaceous,Cretaceous,143.1,137.05
+Tithonian,Upper Jurassic,Jurassic,149.2,143.1
+Kimmeridgian,Upper Jurassic,Jurassic,154.8,149.2
+Oxfordian,Upper Jurassic,Jurassic,161.5,154.8
+Callovian,Middle Jurassic,Jurassic,165.3,161.5
+Bathonian,Middle Jurassic,Jurassic,168.2,165.3
+Bajocian,Middle Jurassic,Jurassic,170.9,168.2
+Aalenian,Middle Jurassic,Jurassic,174.7,170.9
+Toarcian,Lower Jurassic,Jurassic,184.2,174.7
+Pliensbachian,Lower Jurassic,Jurassic,192.9,184.2
+Sinemurian,Lower Jurassic,Jurassic,199.5,192.9
+Hettangian,Lower Jurassic,Jurassic,201.4,199.5
+Rhaetian,Upper Triassic,Triassic,205.7,201.4
+Norian,Upper Triassic,Triassic,227.3,205.7
+Carnian,Upper Triassic,Triassic,237,227.3
+Ladinian,Middle Triassic,Triassic,241.464,237
+Anisian,Middle Triassic,Triassic,246.7,241.464
+Olenekian,Lower Triassic,Triassic,249.9,246.7
+Induan,Lower Triassic,Triassic,251.902,249.9

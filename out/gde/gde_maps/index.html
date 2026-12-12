@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GoM GDE maps (ecozone by time slice)</title>
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<style>
+:root { --surface-0:#f5f3ee; --surface-1:#fff; --line:#dedad2; --text:#191919; --text2:#666; --mono:ui-monospace,Menlo,Consolas,monospace; --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+* { box-sizing:border-box; }
+html,body { margin:0; height:100%; font:14px/1.45 var(--sans); color:var(--text); background:var(--surface-0); }
+header { min-height:52px; display:flex; align-items:center; gap:16px; padding:6px 16px; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+header h1 { font-size:15px; margin:0; font-weight:650; white-space:nowrap; }
+header h1 span { font-weight:400; color:var(--text2); }
+#tabs { display:flex; gap:4px; flex-wrap:wrap; }
+#tabs button { font:inherit; font-size:13px; padding:4px 10px; border:1px solid var(--line); background:var(--surface-1); border-radius:6px; cursor:pointer; }
+#tabs button[aria-pressed="true"] { background:#191919; color:#fff; border-color:#191919; }
+#tabs button .n { color:var(--text2); font-size:11px; margin-left:4px; }
+#tabs button[aria-pressed="true"] .n { color:#ccc; }
+main { position:relative; height:calc(100% - 52px - var(--hh,0px) - 58px); min-height:300px; }
+#map { position:absolute; inset:0; }
+#panel { position:absolute; top:10px; left:10px; width:290px; max-height:calc(100% - 20px); overflow:auto; background:rgba(255,255,255,.96); border:1px solid var(--line); border-radius:8px; padding:10px 12px; font-size:12.5px; z-index:2; }
+#panel h2 { font-size:13px; margin:0 0 4px; }
+.sw { display:flex; align-items:center; gap:7px; margin:2px 0; }
+.sw i { width:14px; height:14px; border:1px solid #1a1a1a; border-radius:3px; flex:none; }
+.sw.dia i { transform:rotate(45deg) scale(.75); background:#fff; }
+.sw.line i { height:0; border:0; border-top:2px dashed #222; border-radius:0; }
+.sw.dot i { width:6px; height:6px; border-radius:50%; background:#9a9a9a; border:0; margin:0 4px; }
+.row { margin:8px 0 0; display:flex; flex-direction:column; gap:3px; }
+label { display:flex; gap:6px; align-items:center; cursor:pointer; }
+.stat { color:var(--text2); font-size:12px; margin-top:6px; }
+footer { height:58px; padding:6px 16px; font-size:11.5px; color:#333; border-top:1px solid var(--line); overflow:auto; }
+.maplibregl-popup-content { font-size:12px; font-family:var(--sans); }
+.maplibregl-popup-content code { font-family:var(--mono); }
+</style>
+</head>
+<body>
+<header>
+  <h1>GoM GDE maps <span>ecozone by time slice</span></h1>
+  <nav id="tabs" aria-label="Time slice"></nav>
+</header>
+<main>
+  <div id="map"></div>
+  <div id="panel">
+    <h2 id="ptitle"></h2>
+    <div id="legend"></div>
+    <div class="row">
+      <label><input type="checkbox" id="c-surface" checked> nearest-well surface (masked)</label>
+      <label><input type="checkbox" id="c-edge" checked> approximate shelf edge</label>
+      <label><input type="checkbox" id="c-cov" checked> wells with no call in slice (coverage)</label>
+      <label><input type="checkbox" id="c-zero" checked> wells only in zero-sample reports</label>
+    </div>
+    <div class="stat" id="stat"></div>
+  </div>
+</main>
+<footer id="cap"></footer>
+<script>
+const ZERO_NOTE = "diamond-like ring: well only in zero-sample reports (HIGH = LOW SAMPLE = 0, probably a 'no samples' convention)";
+let META, ALL, cur = null, map, popup;
+const el = id => document.getElementById(id);
+
+async function boot() {
+  META = await (await fetch("data/meta.json")).json();
+  ALL = await (await fetch("data/all_wells.json")).json();
+  el("cap").textContent = META.caption + "  " + META.eq_n_note + "  Surface locations; deviated wells may be offset. Blank = unknown (beyond " + META.mask_km +
+    " km of a well with a call), not 'no deposition'. No seismic, analog or outcrop control. Colours: one-hue ramp (validated); code 0 tan chosen here.";
+  const tabs = el("tabs");
+  META.slices.forEach(s => {
+    const b = document.createElement("button");
+    b.textContent = s.slice; b.dataset.stem = s.stem; b.setAttribute("aria-pressed", "false");
+    b.innerHTML += ' <span class="n">' + s.wells.toLocaleString() + "</span>";
+    b.onclick = () => select(s.stem);
+    tabs.appendChild(b);
+  });
+  const cols = ["match", ["get", "c"]];
+  META.legend.forEach(r => { cols.push(+r.code, r.color_hex); });
+  cols.push(META.blank_color);
+  window.COLEXPR = cols;
+  map = new maplibregl.Map({ container: "map", style: "https://tiles.openfreemap.org/styles/positron",
+    bounds: [[-97.4, 25.6], [-83.2, 30.5]], fitBoundsOptions: { padding: 30 }, attributionControl: { compact: true } });
+  map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
+  map.addControl(new maplibregl.ScaleControl({ unit: "metric" }), "bottom-right");
+  popup = new maplibregl.Popup({ closeButton: true, closeOnClick: true, offset: 8, maxWidth: "300px" });
+  map.on("click", "wells", e => {
+    const p = e.features[0].properties, z = META.legend.find(r => +r.code === +p.c);
+    popup.setLngLat(e.features[0].geometry.coordinates).setHTML(
+      "<b>API10 <code>" + p.a + "</code></b><br>dominant: " + p.c + " " + z.label + "<br>median " + p.m + ", shallowest " + p.s + ", deepest " + p.d +
+      "<br>" + p.n + " intervals, " + Math.round(p.t).toLocaleString() + " ft" + (p.z !== "none" ? "<br>zero-sample reports: " + p.z : "") +
+      (p.f ? "<br><span style='color:#666'>" + p.f.replace(/;/g, "; ") + "</span>" : "") +
+      "<br><a href='../../atlas/index.html#w=" + p.a + "' target='_blank'>open in atlas</a>").addTo(map);
+  });
+  map.on("mouseenter", "wells", () => { map.getCanvas().style.cursor = "pointer"; });
+  map.on("mouseleave", "wells", () => { map.getCanvas().style.cursor = ""; });
+  map.on("load", () => {
+    map.addSource("allwells", { type: "geojson", data: { type: "FeatureCollection", features: ALL.a.map((a, i) => ({ type: "Feature", geometry: { type: "Point", coordinates: [ALL.x[i], ALL.y[i]] }, properties: { a } })) } });
+    map.addLayer({ id: "cov", type: "circle", source: "allwells", paint: { "circle-radius": 1.6, "circle-color": "#9a9a9a", "circle-opacity": .6 } });
+    const hash = location.hash.replace("#", "");
+    select(META.slices.some(s => s.stem === hash) ? hash : META.slices[0].stem);
+  });
+  ["c-surface", "c-edge", "c-cov", "c-zero"].forEach(id => el(id).onchange = applyVis);
+  buildLegend();
+}
+
+function buildLegend() {
+  const L = el("legend");
+  L.innerHTML = META.legend.map(r => {
+    const d = r.code === "0" ? "above sea level" : (r.water_depth_m_high == null ? ">" + r.water_depth_m_low + " m" : r.water_depth_m_low + "-" + r.water_depth_m_high + " m");
+    return '<div class="sw"><i style="background:' + r.color_hex + '"></i><span><b>' + r.code + "</b> " + r.label + " <span style='color:#666'>(" + d + ")</span></span></div>";
+  }).join("") +
+  '<div class="sw dia"><i></i><span>ring marker: zero-sample reports only</span></div>' +
+  '<div class="sw dot"><i></i><span>well in dump, no call in this slice</span></div>' +
+  '<div class="sw line"><i></i><span>approx. shelf edge (200 m, zones 3|4)</span></div>';
+}
+
+function applyVis() {
+  if (!map.getLayer("surf")) return;
+  map.setLayoutProperty("surf", "visibility", el("c-surface").checked ? "visible" : "none");
+  map.setLayoutProperty("edge", "visibility", el("c-edge").checked ? "visible" : "none");
+  map.setLayoutProperty("cov", "visibility", el("c-cov").checked ? "visible" : "none");
+  map.setFilter("wells", el("c-zero").checked ? null : ["!=", ["get", "z"], "all"]);
+}
+
+function select(stem) {
+  const s = META.slices.find(x => x.stem === stem);
+  cur = s; location.hash = stem;
+  document.querySelectorAll("#tabs button").forEach(b => b.setAttribute("aria-pressed", b.dataset.stem === stem ? "true" : "false"));
+  el("ptitle").textContent = s.slice + " (" + s.top_ma + "-" + s.base_ma + " Ma)";
+  const st = s.stats;
+  el("stat").innerHTML = s.wells.toLocaleString() + " wells with an ecozone call (" + s.wells_wo_zero.toLocaleString() + " excluding zero-sample-only wells).<br>" +
+    "Spearman(median code, latitude) " + (st.spearman == null ? "n/a" : st.spearman.toFixed(2)) + "; " + (st.pct_agree == null ? "n/a" : Math.round(st.pct_agree * 100)) + "% of wells at or deeper than wells to the north (50 km).<br>" +
+    st.n_code0 + " code-0 wells; " + st.n_disp + " displaced-fauna and " + st.n_tt + " transported-terrestrial pieces flagged.";
+  ["wells", "edge", "surf"].forEach(id => { if (map.getLayer(id)) map.removeLayer(id); });
+  ["wells_src", "edge_src", "surf_src"].forEach(id => { if (map.getSource(id)) map.removeSource(id); });
+  const b = s.bounds; // [west, south, east, north]
+  map.addSource("surf_src", { type: "image", url: "data/" + stem + "_surface.png", coordinates: [[b[0], b[3]], [b[2], b[3]], [b[2], b[1]], [b[0], b[1]]] });
+  map.addLayer({ id: "surf", type: "raster", source: "surf_src", paint: { "raster-opacity": .85, "raster-resampling": "nearest" } }, "cov");
+  map.addSource("edge_src", { type: "geojson", data: "data/" + stem + "_shelf.json" });
+  map.addLayer({ id: "edge", type: "line", source: "edge_src", paint: { "line-color": "#222", "line-width": 1.6, "line-dasharray": [3, 2] } });
+  map.addSource("wells_src", { type: "geojson", data: "data/" + stem + "_wells.json" });
+  map.addLayer({ id: "wells", type: "circle", source: "wells_src", paint: {
+    "circle-radius": ["case", ["==", ["get", "z"], "all"], 5, 3.6],
+    "circle-color": window.COLEXPR,
+    "circle-stroke-color": "#1a1a1a",
+    "circle-stroke-width": ["case", ["==", ["get", "z"], "all"], 2.2, .6] } });
+  applyVis();
+}
+boot();
+</script>
+</body>
+</html>

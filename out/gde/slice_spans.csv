@@ -1,0 +1,16 @@
+slice,top,base,n_strings,next_top_minus_base
+Pleistocene,0.0117,2.58,67,0.0
+Pliocene,2.58,5.333,58,0.0
+Upper Miocene,5.333,11.63,82,0.0
+Middle Miocene,11.63,15.98,48,0.0
+Lower Miocene,15.98,23.04,47,0.0
+Oligocene,23.04,33.9,67,0.0
+Upper Eocene,33.9,37.71,24,0.0
+Middle Eocene,37.71,48.07,38,0.0
+Lower Eocene,48.07,56.0,52,0.0
+Upper Paleocene,56.0,61.66,42,0.0
+Lower Paleocene,61.66,66.0,19,0.0
+Upper Cretaceous,66.0,100.5,91,0.0
+Lower Cretaceous,100.5,143.1,79,0.0
+Upper Jurassic,143.1,161.5,36,0.0
+Middle Jurassic,161.5,165.3,3,

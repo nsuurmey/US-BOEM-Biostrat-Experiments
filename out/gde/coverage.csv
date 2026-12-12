@@ -1,0 +1,12 @@
+slice,top_ma,base_ma,wells,reports,pieces,intervals,wells_zero_sample_only,reports_zero_sample,wells_without_zero_sample,wells_code0_dominant,wells_any_code0,displaced_fauna_pieces,transported_terrestrial_pieces,reports_disagree_wells,span_crosses_slice_wells,area_within_10km_km2,area_within_25km_km2,area_10km_without_zero_sample_km2,grid_cells_class_changed_without_zero_sample,spearman_median_code_vs_lat,pct_wells_at_or_deeper_than_north,n_wells_in_agreement_test
+Pleistocene,0.0117,2.58,3397,4006,10126,10089,57,59,3340,1,20,24,4,225,0,152624,263600,151940,0.0077,-0.456,0.839,3381
+Pliocene,2.58,5.333,2713,3224,6466,6422,38,39,2675,2,14,9,4,174,0,167012,276304,166508,0.0044,-0.545,0.812,2701
+Upper Miocene,5.333,11.63,2400,2917,7538,7467,33,33,2367,3,29,10,10,176,0,173004,298032,172908,0.0057,-0.455,0.771,2392
+Middle Miocene,11.63,15.98,1347,1615,3789,3715,22,22,1325,5,25,10,15,74,11,130596,286540,130368,0.0041,-0.234,0.781,1336
+Lower Miocene,15.98,23.04,860,1049,2524,2478,17,18,843,2,14,1,3,66,0,86624,227740,86276,0.006,-0.327,0.702,840
+Oligocene,23.04,33.9,272,325,551,509,0,0,272,2,5,2,2,16,0,55160,181960,55160,0.0,-0.325,0.781,247
+Upper Eocene,33.9,37.71,167,198,256,240,0,0,167,2,6,0,4,11,0,36448,123916,36448,0.0,-0.268,0.727,150
+Middle Eocene,37.71,48.07,181,211,308,276,0,0,181,2,6,0,3,12,3,39300,135080,39300,0.0,-0.325,0.722,162
+Lower Eocene,48.07,56.0,167,195,275,252,0,0,167,2,5,1,1,12,0,36732,124772,36732,0.0,-0.384,0.698,149
+Upper Paleocene,56.0,61.66,118,134,165,152,0,0,118,0,2,0,1,7,5,27384,99220,27384,0.0,-0.408,0.679,106
+Upper Cretaceous,66.0,100.5,113,133,214,201,0,0,113,2,6,0,1,12,0,27052,110324,27052,0.0,-0.444,0.744,90

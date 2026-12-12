@@ -1,0 +1,53 @@
+Gate 0: legend text matches PDF (codes 1-7); chart colours {1: '#7FC31C', 2: '#33CCCC', 3: '#CCFFFF', 4: '#CCECFF', 5: '#99CCFF', 6: '#00CCFF', 7: '#CCCCFF'}
+Reconciled: reports 14732 paleo rows 197059 ecozone intervals 28321
+slice spans (from age_map.csv):
+               slice       top     base  n_strings  next_top_minus_base
+0        Pleistocene    0.0117    2.580         67                  0.0
+1           Pliocene    2.5800    5.333         58                  0.0
+2      Upper Miocene    5.3330   11.630         82                  0.0
+3     Middle Miocene   11.6300   15.980         48                  0.0
+4      Lower Miocene   15.9800   23.040         47                  0.0
+5          Oligocene   23.0400   33.900         67                  0.0
+6       Upper Eocene   33.9000   37.710         24                  0.0
+7      Middle Eocene   37.7100   48.070         38                  0.0
+8       Lower Eocene   48.0700   56.000         52                  0.0
+9    Upper Paleocene   56.0000   61.660         42                  0.0
+10   Lower Paleocene   61.6600   66.000         19                  0.0
+11  Upper Cretaceous   66.0000  100.500         91                  0.0
+12  Lower Cretaceous  100.5000  143.100         79                  0.0
+13    Upper Jurassic  143.1000  161.500         36                  0.0
+14   Middle Jurassic  161.5000  165.300          3                  NaN
+Zero-sample reports: 3872
+Picks: {'n_dated_rows': 114838, 'dropped': {'DATA_PICK_OUTSIDE_SAMPLED': 202, 'DATA_PICK_BELOW_TD': 103}, 'n_pos_dropped': 512, 'reports_pos_only': 460, 'picks_used': 114533, 'reports_with_picks': 14403}
+Interval reconciliation closes: 28,321 intervals, 40372 pieces, MD thickness exact
+Wells (API10): 10620 with coordinates: 10620 without: 0 coord varies: 0
+Wells per slice:
+slice
+Pleistocene         3397
+Pliocene            2713
+Upper Miocene       2400
+Middle Miocene      1347
+Lower Miocene        860
+Oligocene            272
+Upper Eocene         167
+Middle Eocene        181
+Lower Eocene         167
+Upper Paleocene      118
+Lower Paleocene       69
+Upper Cretaceous     113
+Lower Cretaceous      75
+Upper Jurassic        30
+Middle Jurassic        4
+Mapped slices: ['Pleistocene', 'Pliocene', 'Upper Miocene', 'Middle Miocene', 'Lower Miocene', 'Oligocene', 'Upper Eocene', 'Middle Eocene', 'Lower Eocene', 'Upper Paleocene', 'Upper Cretaceous']
+  Pleistocene: wells 3397, rho -0.46, agree 0.84
+  Pliocene: wells 2713, rho -0.55, agree 0.81
+  Upper Miocene: wells 2400, rho -0.46, agree 0.77
+  Middle Miocene: wells 1347, rho -0.23, agree 0.78
+  Lower Miocene: wells 860, rho -0.33, agree 0.70
+  Oligocene: wells 272, rho -0.32, agree 0.78
+  Upper Eocene: wells 167, rho -0.27, agree 0.73
+  Middle Eocene: wells 181, rho -0.32, agree 0.72
+  Lower Eocene: wells 167, rho -0.38, agree 0.70
+  Upper Paleocene: wells 118, rho -0.41, agree 0.68
+  Upper Cretaceous: wells 113, rho -0.44, agree 0.74
+Reconciliation: {"reports_total": 14732, "reports_total_key": 14732, "paleo_rows": 197059, "paleo_rows_key": 197059, "intervals_total": 28321, "pieces_total": 40372, "reports_with_intervals": 7512, "reports_without_intervals": 7220, "reports_with_intervals_and_dated_picks": 7316, "reports_with_intervals_no_dated_picks": 196, "reports_with_intervals_and_picks_zero_sample": 129, "pieces_undated_above_first_pick": 6585, "pieces_undated_no_picks": 308, "pieces_age_order_reversed": 830, "pieces_other_unsliced": 47, "wells_undated": 4349, "wells_age_order_reversed": 433, "wells_other_unsliced": 30, "wells_total": 10620, "wells_total_key": 10620, "wells_without_coord": 0, "pick_rows_dated": 114838, "pick_rows_dropped_below_td": 103, "pick_rows_dropped_outside_sampled": 202, "pos_picks_dropped_disagree": 512, "reports_pos_only_picks": 460, "picks_used": 114533}

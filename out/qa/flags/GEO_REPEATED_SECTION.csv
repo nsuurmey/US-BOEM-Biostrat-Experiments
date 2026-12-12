@@ -1,0 +1,1147 @@
+api12,report_id,code,md_a,md_b,value_a,value_b,note,corroborated_by
+608054000200,1,GEO_REPEATED_SECTION,12810,12930,Zanclean,Piacenzian,Zanclean at 12810 repeated at 12930 below intervening younger Piacenzian at 12929,
+608054000270,1,GEO_REPEATED_SECTION,12810,12959,Zanclean,Piacenzian,Zanclean at 12810 repeated at 12959 below intervening younger Piacenzian at 12930,reworked material@12390
+608054000270,2,GEO_REPEATED_SECTION,12929,12959,Zanclean,Piacenzian,Zanclean at 12929 repeated at 12959 below intervening younger Piacenzian at 12930,
+608054008600,3,GEO_REPEATED_SECTION,21889,21950,Coniacian,Santonian,Coniacian at 21889 repeated at 21950 below intervening younger Santonian at 21890,
+608054008600,3,GEO_REPEATED_SECTION,23320,23650,Albian,Cenomanian,Albian at 23320 repeated at 23650 below intervening younger Cenomanian at 23410,
+608054009300,1,GEO_REPEATED_SECTION,19220,19310,Ypresian,Bartonian,Ypresian at 19220 repeated at 19310 below intervening younger Bartonian at 19309,jumbled (mixed) zone@19250;condensed section@19308;out-of-place section@19400
+608054007600,1,GEO_REPEATED_SECTION,20499,20530,Chattian,Rupelian,Chattian at 20499 repeated at 20530 below intervening older Rupelian at 20500,
+608054007600,1,GEO_REPEATED_SECTION,20500,20590,Rupelian,Chattian,Rupelian at 20500 repeated at 20590 below intervening younger Chattian at 20530,
+608054007601,1,GEO_REPEATED_SECTION,24117,24119,Bartonian,Lutetian,Bartonian at 24117 repeated at 24119 below intervening older Lutetian at 24118,
+608054007601,1,GEO_REPEATED_SECTION,24118,24120,Lutetian,Bartonian,Lutetian at 24118 repeated at 24120 below intervening younger Bartonian at 24119,
+608054007601,1,GEO_REPEATED_SECTION,24119,24148,Bartonian,Lutetian,Bartonian at 24119 repeated at 24148 below intervening older Lutetian at 24120,unconformity@24639
+608054003500,1,GEO_REPEATED_SECTION,5820,5970,Zanclean,Messinian,Zanclean at 5820 repeated at 5970 below intervening older Messinian at 5940,
+608054003500,1,GEO_REPEATED_SECTION,5940,6030,Messinian,Zanclean,Messinian at 5940 repeated at 6030 below intervening younger Zanclean at 5970,
+608054001300,4,GEO_REPEATED_SECTION,11478,11738,Bartonian,Lutetian,Bartonian at 11478 repeated at 11738 below intervening older Lutetian at 11506,reworked material@11505
+608054001301,3,GEO_REPEATED_SECTION,11850,11999,Ypresian,Lutetian,Ypresian at 11850 repeated at 11999 below intervening younger Lutetian at 11910,
+608054009200,1,GEO_REPEATED_SECTION,12849,12949,Chattian,Rupelian,Chattian at 12849 repeated at 12949 below intervening older Rupelian at 12850,reworked material@13150
+608054009200,1,GEO_REPEATED_SECTION,20310,20920,Selandian,Thanetian,Selandian at 20310 repeated at 20920 below intervening younger Thanetian at 20860,jumbled (mixed) zone@21369
+608054009200,1,GEO_REPEATED_SECTION,22689,22720,Campanian,Santonian,Campanian at 22689 repeated at 22720 below intervening older Santonian at 22690,
+608054009200,1,GEO_REPEATED_SECTION,23080,23170,Coniacian,Santonian,Coniacian at 23080 repeated at 23170 below intervening younger Santonian at 23110,
+608054003600,1,GEO_REPEATED_SECTION,11938,11940,Serravallian,Langhian,Serravallian at 11938 repeated at 11940 below intervening older Langhian at 11939,condensed section@11786;unconformity@12027;unconformity@12358
+608054003600,1,GEO_REPEATED_SECTION,11939,11969,Langhian,Serravallian,Langhian at 11939 repeated at 11969 below intervening younger Serravallian at 11940,condensed section@11786;unconformity@12027;unconformity@12358
+608054002801,1,GEO_REPEATED_SECTION,18999,19120,Priabonian,Bartonian,Priabonian at 18999 repeated at 19120 below intervening older Bartonian at 19000,
+608054002801,1,GEO_REPEATED_SECTION,19000,19420,Bartonian,Priabonian,Bartonian at 19000 repeated at 19420 below intervening younger Priabonian at 19120,
+608054002801,1,GEO_REPEATED_SECTION,19779,19781,Bartonian,Lutetian,Bartonian at 19779 repeated at 19781 below intervening older Lutetian at 19780,
+608054003000,1,GEO_REPEATED_SECTION,12039,12137,Langhian,Serravallian,Langhian at 12039 repeated at 12137 below intervening younger Serravallian at 12050,
+608054003000,2,GEO_REPEATED_SECTION,12590,12740,Chattian,Rupelian,Chattian at 12590 repeated at 12740 below intervening older Rupelian at 12710,reworked material@12980
+608054003000,2,GEO_REPEATED_SECTION,12710,12768,Rupelian,Chattian,Rupelian at 12710 repeated at 12768 below intervening younger Chattian at 12740,reworked material@12980;reworked material@13250
+608054002500,1,GEO_REPEATED_SECTION,11970,12090,Priabonian,Bartonian,Priabonian at 11970 repeated at 12090 below intervening older Bartonian at 12060,reworked material@11670
+608054003300,1,GEO_REPEATED_SECTION,14370,14430,Lutetian,Bartonian,Lutetian at 14370 repeated at 14430 below intervening younger Bartonian at 14400,
+608054001801,2,GEO_REPEATED_SECTION,14929,16220,Ypresian,Thanetian,Ypresian at 14929 repeated at 16220 below intervening older Thanetian at 14930,
+608054002000,2,GEO_REPEATED_SECTION,10459,10520,Bartonian,Lutetian,Bartonian at 10459 repeated at 10520 below intervening older Lutetian at 10460,
+608054002000,2,GEO_REPEATED_SECTION,10460,10910,Lutetian,Bartonian,Lutetian at 10460 repeated at 10910 below intervening younger Bartonian at 10520,
+608054001500,2,GEO_REPEATED_SECTION,14960,15035,Lutetian,Ypresian,Lutetian at 14960 repeated at 15035 below intervening older Ypresian at 15025,
+608054001500,2,GEO_REPEATED_SECTION,15025,15050,Ypresian,Lutetian,Ypresian at 15025 repeated at 15050 below intervening younger Lutetian at 15035,
+608054001700,2,GEO_REPEATED_SECTION,15240,15450,Lutetian,Ypresian,Lutetian at 15240 repeated at 15450 below intervening older Ypresian at 15420,
+608054001700,2,GEO_REPEATED_SECTION,15420,15509,Ypresian,Lutetian,Ypresian at 15420 repeated at 15509 below intervening younger Lutetian at 15450,
+608054002100,1,GEO_REPEATED_SECTION,14040,14280,Priabonian,Bartonian,Priabonian at 14040 repeated at 14280 below intervening older Bartonian at 14190,
+608054002400,2,GEO_REPEATED_SECTION,15330,16410,Rupelian,Burdigalian,Rupelian at 15330 repeated at 16410 below intervening younger Burdigalian at 15819,
+608054002400,2,GEO_REPEATED_SECTION,19290,19470,Ypresian,Lutetian,Ypresian at 19290 repeated at 19470 below intervening younger Lutetian at 19440,
+608184007700,1,GEO_REPEATED_SECTION,17910,18000,Tortonian,Messinian,Tortonian at 17910 repeated at 18000 below intervening younger Messinian at 17940,
+608184001100,1,GEO_REPEATED_SECTION,16560,16770,Aptian,Barremian,Aptian at 16560 repeated at 16770 below intervening older Barremian at 16680,
+608184003406,1,GEO_REPEATED_SECTION,13940,14540,Messinian,Tortonian,Messinian at 13940 repeated at 14540 below intervening older Tortonian at 14240,
+608184003406,1,GEO_REPEATED_SECTION,14240,14930,Tortonian,Messinian,Tortonian at 14240 repeated at 14930 below intervening younger Messinian at 14540,
+608184003406,1,GEO_REPEATED_SECTION,17480,17900,Tortonian,Serravallian,Tortonian at 17480 repeated at 17900 below intervening older Serravallian at 17780,
+608184003406,1,GEO_REPEATED_SECTION,17780,19219,Serravallian,Tortonian,Serravallian at 17780 repeated at 19219 below intervening younger Tortonian at 17900,jumbled (mixed) zone@19580
+608184000200,2,GEO_REPEATED_SECTION,11800,11920,Gelasian,Calabrian,Gelasian at 11800 repeated at 11920 below intervening younger Calabrian at 11890,
+608184005900,1,GEO_REPEATED_SECTION,7650,12600,Zanclean,Piacenzian,Zanclean at 7650 repeated at 12600 below intervening younger Piacenzian at 7770,jumbled (mixed) zone@7800;salt@7950;base of salt@12349;jumbled (mixed) zone@12350
+608184005903,1,GEO_REPEATED_SECTION,18750,19020,Zanclean,Messinian,Zanclean at 18750 repeated at 19020 below intervening older Messinian at 18990,
+608184005903,1,GEO_REPEATED_SECTION,18990,19320,Messinian,Zanclean,Messinian at 18990 repeated at 19320 below intervening younger Zanclean at 19020,
+608184002100,2,GEO_REPEATED_SECTION,11210,11300,Tortonian,Langhian,Tortonian at 11210 repeated at 11300 below intervening older Langhian at 11240,salt@11690
+608184004200,1,GEO_REPEATED_SECTION,24560,24830,Ypresian,Thanetian,Ypresian at 24560 repeated at 24830 below intervening older Thanetian at 24800,
+608184004201,2,GEO_REPEATED_SECTION,23910,24780,Burdigalian,Aquitanian,Burdigalian at 23910 repeated at 24780 below intervening older Aquitanian at 24750,reworked material@24120;reworked material@24570
+608184004201,2,GEO_REPEATED_SECTION,24750,24930,Aquitanian,Burdigalian,Aquitanian at 24750 repeated at 24930 below intervening younger Burdigalian at 24780,reworked material@24570
+608184003100,1,GEO_REPEATED_SECTION,18989,19020,Danian,Cenomanian,Danian at 18989 repeated at 19020 below intervening older Cenomanian at 18990,base of salt@18884;jumbled (mixed) zone@19170;jumbled (mixed) zone@19260;reworked material@19350
+608184003100,3,GEO_REPEATED_SECTION,19040,19080,Langhian,Priabonian,Langhian at 19040 repeated at 19080 below intervening older Priabonian at 19050,jumbled (mixed) zone@19110;jumbled (mixed) zone@19170;jumbled (mixed) zone@19360
+608184007900,1,GEO_REPEATED_SECTION,26290,26619,Burdigalian,Langhian,Burdigalian at 26290 repeated at 26619 below intervening younger Langhian at 26440,jumbled (mixed) zone@25840;jumbled (mixed) zone@27099
+608184007900,1,GEO_REPEATED_SECTION,26650,26950,Burdigalian,Aquitanian,Burdigalian at 26650 repeated at 26950 below intervening older Aquitanian at 26920,jumbled (mixed) zone@27099;jumbled (mixed) zone@27130
+608184002200,3,GEO_REPEATED_SECTION,8949,9070,Piacenzian,Zanclean,Piacenzian at 8949 repeated at 9070 below intervening older Zanclean at 8950,
+608184007400,1,GEO_REPEATED_SECTION,12831,12834,Zanclean,Piacenzian,Zanclean at 12831 repeated at 12834 below intervening younger Piacenzian at 12832,
+608184005700,1,GEO_REPEATED_SECTION,21353,21800,Zanclean,Messinian,Zanclean at 21353 repeated at 21800 below intervening older Messinian at 21799,base of salt@21351
+608184005701,1,GEO_REPEATED_SECTION,29090,29269,Ypresian,Lutetian,Ypresian at 29090 repeated at 29269 below intervening younger Lutetian at 29150,unconformity@28725
+608184005701,1,GEO_REPEATED_SECTION,29930,30049,Danian,Selandian,Danian at 29930 repeated at 30049 below intervening younger Selandian at 29960,jumbled (mixed) zone@30050
+608184005701,1,GEO_REPEATED_SECTION,30069,30080,Maastrichtian,Santonian,Maastrichtian at 30069 repeated at 30080 below intervening older Santonian at 30070,jumbled (mixed) zone@30050
+608184007200,1,GEO_REPEATED_SECTION,16380,16710,Burdigalian,Langhian,Burdigalian at 16380 repeated at 16710 below intervening younger Langhian at 16500,jumbled (mixed) zone@16260
+608184007201,1,GEO_REPEATED_SECTION,19379,19410,Bartonian,Lutetian,Bartonian at 19379 repeated at 19410 below intervening older Lutetian at 19380,
+608184007201,1,GEO_REPEATED_SECTION,19380,19470,Lutetian,Bartonian,Lutetian at 19380 repeated at 19470 below intervening younger Bartonian at 19410,
+608184007201,1,GEO_REPEATED_SECTION,19410,19500,Bartonian,Lutetian,Bartonian at 19410 repeated at 19500 below intervening older Lutetian at 19470,
+608184004900,2,GEO_REPEATED_SECTION,9830,9977,Calabrian,Gelasian,Calabrian at 9830 repeated at 9977 below intervening older Gelasian at 9879,
+608184004900,2,GEO_REPEATED_SECTION,9879,9978,Gelasian,Calabrian,Gelasian at 9879 repeated at 9978 below intervening younger Calabrian at 9977,
+608184004900,3,GEO_REPEATED_SECTION,10700,13820,Tortonian,Zanclean,Tortonian at 10700 repeated at 13820 below intervening younger Zanclean at 13040,salt@10970
+608184004900,3,GEO_REPEATED_SECTION,16309,16430,Chattian,Rupelian,Chattian at 16309 repeated at 16430 below intervening older Rupelian at 16310,condensed section@16248
+608184003600,1,GEO_REPEATED_SECTION,19950,20880,Langhian,Serravallian,Langhian at 19950 repeated at 20880 below intervening younger Serravallian at 20850,
+608184000801,1,GEO_REPEATED_SECTION,17680,17710,Priabonian,Bartonian,Priabonian at 17680 repeated at 17710 below intervening older Bartonian at 17709,
+608184000801,1,GEO_REPEATED_SECTION,17709,17770,Bartonian,Priabonian,Bartonian at 17709 repeated at 17770 below intervening younger Priabonian at 17710,
+608184004403,1,GEO_REPEATED_SECTION,15238,15240,Serravallian,Tortonian,Serravallian at 15238 repeated at 15240 below intervening younger Tortonian at 15239,
+608184006400,1,GEO_REPEATED_SECTION,18120,18780,Burdigalian,Tortonian,Burdigalian at 18120 repeated at 18780 below intervening younger Tortonian at 18438,reworked material@17730;reworked material@18840
+608184003000,1,GEO_REPEATED_SECTION,17910,17920,Langhian,Burdigalian,Langhian at 17910 repeated at 17920 below intervening older Burdigalian at 17911,
+608184003000,1,GEO_REPEATED_SECTION,17911,17975,Burdigalian,Langhian,Burdigalian at 17911 repeated at 17975 below intervening younger Langhian at 17920,
+608184006001,2,GEO_REPEATED_SECTION,15630,15750,Tortonian,Langhian,Tortonian at 15630 repeated at 15750 below intervening older Langhian at 15749,
+608184007000,1,GEO_REPEATED_SECTION,19030,19150,Burdigalian,Aquitanian,Burdigalian at 19030 repeated at 19150 below intervening older Aquitanian at 19090,reworked material@18940
+608184007000,1,GEO_REPEATED_SECTION,19090,19190,Aquitanian,Burdigalian,Aquitanian at 19090 repeated at 19190 below intervening younger Burdigalian at 19150,reworked material@18940
+427043001200,1,GEO_REPEATED_SECTION,6310,7390,Langhian,Burdigalian,Langhian at 6310 repeated at 7390 below intervening older Burdigalian at 6610,
+427043001200,1,GEO_REPEATED_SECTION,6610,7480,Burdigalian,Langhian,Burdigalian at 6610 repeated at 7480 below intervening younger Langhian at 7390,
+427044024100,2,GEO_REPEATED_SECTION,6090,7020,Langhian,Burdigalian,Langhian at 6090 repeated at 7020 below intervening older Burdigalian at 6750,
+427044024100,2,GEO_REPEATED_SECTION,6750,7680,Burdigalian,Langhian,Burdigalian at 6750 repeated at 7680 below intervening younger Langhian at 7020,
+427044003500,2,GEO_REPEATED_SECTION,7960,9880,Burdigalian,Aquitanian,Burdigalian at 7960 repeated at 9880 below intervening older Aquitanian at 9610,
+427044003500,2,GEO_REPEATED_SECTION,9610,10840,Aquitanian,Burdigalian,Aquitanian at 9610 repeated at 10840 below intervening younger Burdigalian at 9880,
+427044003500,3,GEO_REPEATED_SECTION,9610,9910,Burdigalian,Aquitanian,Burdigalian at 9610 repeated at 9910 below intervening older Aquitanian at 9900,
+427044003500,3,GEO_REPEATED_SECTION,9900,10510,Aquitanian,Burdigalian,Aquitanian at 9900 repeated at 10510 below intervening younger Burdigalian at 9910,unconformity@10869
+427044034200,1,GEO_REPEATED_SECTION,5580,5678,Langhian,Burdigalian,Langhian at 5580 repeated at 5678 below intervening older Burdigalian at 5640,
+427044034200,1,GEO_REPEATED_SECTION,5640,6240,Burdigalian,Langhian,Burdigalian at 5640 repeated at 6240 below intervening younger Langhian at 5678,
+427043000300,2,GEO_REPEATED_SECTION,9515,9920,Langhian,Burdigalian,Langhian at 9515 repeated at 9920 below intervening older Burdigalian at 9830,
+427044033500,2,GEO_REPEATED_SECTION,2730,2790,Piacenzian,Gelasian,Piacenzian at 2730 repeated at 2790 below intervening younger Gelasian at 2760,
+427054012200,2,GEO_REPEATED_SECTION,14760,14880,Langhian,Serravallian,Langhian at 14760 repeated at 14880 below intervening younger Serravallian at 14820,
+427054011400,2,GEO_REPEATED_SECTION,6090,6270,Zanclean,Messinian,Zanclean at 6090 repeated at 6270 below intervening older Messinian at 6150,
+427054011400,2,GEO_REPEATED_SECTION,6150,6810,Messinian,Zanclean,Messinian at 6150 repeated at 6810 below intervening younger Zanclean at 6270,
+177284000100,1,GEO_REPEATED_SECTION,7360,7749,Langhian,Serravallian,Langhian at 7360 repeated at 7749 below intervening younger Serravallian at 7420,
+608014000400,1,GEO_REPEATED_SECTION,5590,5859,Messinian,Tortonian,Messinian at 5590 repeated at 5859 below intervening older Tortonian at 5770,
+608234001600,1,GEO_REPEATED_SECTION,14820,15360,Serravallian,Langhian,Serravallian at 14820 repeated at 15360 below intervening older Langhian at 15030,reworked material@14459
+608234001900,1,GEO_REPEATED_SECTION,11040,11130,Messinian,Tortonian,Messinian at 11040 repeated at 11130 below intervening older Tortonian at 11100,jumbled (mixed) zone@11310
+608234001900,1,GEO_REPEATED_SECTION,11100,11160,Tortonian,Messinian,Tortonian at 11100 repeated at 11160 below intervening younger Messinian at 11130,jumbled (mixed) zone@11310
+608234002700,1,GEO_REPEATED_SECTION,15720,15810,Bartonian,Lutetian,Bartonian at 15720 repeated at 15810 below intervening older Lutetian at 15750,
+608234002700,1,GEO_REPEATED_SECTION,15750,15839,Lutetian,Bartonian,Lutetian at 15750 repeated at 15839 below intervening younger Bartonian at 15810,
+608234002700,1,GEO_REPEATED_SECTION,21090,21460,Berriasian,Tithonian,Berriasian at 21090 repeated at 21460 below intervening older Tithonian at 21400,
+608234002700,1,GEO_REPEATED_SECTION,21400,21520,Tithonian,Berriasian,Tithonian at 21400 repeated at 21520 below intervening younger Berriasian at 21460,
+608234002702,1,GEO_REPEATED_SECTION,19540,20260,Hauterivian,Barremian,Hauterivian at 19540 repeated at 20260 below intervening younger Barremian at 19870,reworked material@20259
+608234000700,1,GEO_REPEATED_SECTION,14580,14639,Burdigalian,Aquitanian,Burdigalian at 14580 repeated at 14639 below intervening older Aquitanian at 14610,
+608234001700,1,GEO_REPEATED_SECTION,13940,14030,Chattian,Rupelian,Chattian at 13940 repeated at 14030 below intervening older Rupelian at 13970,
+608234001700,1,GEO_REPEATED_SECTION,13970,14090,Rupelian,Chattian,Rupelian at 13970 repeated at 14090 below intervening younger Chattian at 14030,
+608234001700,1,GEO_REPEATED_SECTION,14780,15080,Cenomanian,Albian,Cenomanian at 14780 repeated at 15080 below intervening older Albian at 15020,
+608234001700,1,GEO_REPEATED_SECTION,15020,15290,Albian,Cenomanian,Albian at 15020 repeated at 15290 below intervening younger Cenomanian at 15080,
+608234001700,2,GEO_REPEATED_SECTION,14028,14030,Chattian,Rupelian,Chattian at 14028 repeated at 14030 below intervening older Rupelian at 14029,
+608234001700,2,GEO_REPEATED_SECTION,14029,14090,Rupelian,Chattian,Rupelian at 14029 repeated at 14090 below intervening younger Chattian at 14030,
+608234000600,1,GEO_REPEATED_SECTION,14480,14560,Albian,Cenomanian,Albian at 14480 repeated at 14560 below intervening younger Cenomanian at 14520,
+608234000600,2,GEO_REPEATED_SECTION,13660,13800,Priabonian,Bartonian,Priabonian at 13660 repeated at 13800 below intervening older Bartonian at 13760,
+608234000600,2,GEO_REPEATED_SECTION,13760,13819,Bartonian,Priabonian,Bartonian at 13760 repeated at 13819 below intervening younger Priabonian at 13800,
+608234001400,3,GEO_REPEATED_SECTION,16199,16440,Serravallian,Langhian,Serravallian at 16199 repeated at 16440 below intervening older Langhian at 16200,
+608234001400,3,GEO_REPEATED_SECTION,16200,16600,Langhian,Serravallian,Langhian at 16200 repeated at 16600 below intervening younger Serravallian at 16440,
+608234001400,3,GEO_REPEATED_SECTION,17120,17160,Danian,Selandian,Danian at 17120 repeated at 17160 below intervening younger Selandian at 17140,
+608234001500,3,GEO_REPEATED_SECTION,16670,16710,Chattian,Rupelian,Chattian at 16670 repeated at 16710 below intervening older Rupelian at 16690,sequence boundary@16608;sequence boundary@16827;sequence boundary@16885;condensed section@16947;sequence boundary@17047
+608234001500,3,GEO_REPEATED_SECTION,16690,16810,Rupelian,Chattian,Rupelian at 16690 repeated at 16810 below intervening younger Chattian at 16710,sequence boundary@16608;sequence boundary@16827;sequence boundary@16885;condensed section@16947;sequence boundary@17047;sequence boundary@17227;condensed section@17267
+608234001500,3,GEO_REPEATED_SECTION,17870,18109,Albian,Aptian,Albian at 17870 repeated at 18109 below intervening older Aptian at 17990,sequence boundary@17469;sequence boundary@17509
+608234001500,3,GEO_REPEATED_SECTION,20390,20490,Hauterivian,Valanginian,Hauterivian at 20390 repeated at 20490 below intervening older Valanginian at 20470,sequence boundary@20389;sequence boundary@20469;sequence boundary@20480;sequence boundary@20690;sequence boundary@20960;sequence boundary@20989
+608234001500,3,GEO_REPEATED_SECTION,20470,20670,Valanginian,Hauterivian,Valanginian at 20470 repeated at 20670 below intervening younger Hauterivian at 20490,sequence boundary@20389;sequence boundary@20469;sequence boundary@20480;sequence boundary@20690;sequence boundary@20960;sequence boundary@20989;sequence boundary@21050
+608234002100,1,GEO_REPEATED_SECTION,18640,18760,Cenomanian,Albian,Cenomanian at 18640 repeated at 18760 below intervening older Albian at 18702,unconformity@18156;unconformity@18609
+608234002100,1,GEO_REPEATED_SECTION,18702,18820,Albian,Cenomanian,Albian at 18702 repeated at 18820 below intervening younger Cenomanian at 18760,unconformity@18609
+608234002000,1,GEO_REPEATED_SECTION,17720,20470,Valanginian,Berriasian,Valanginian at 17720 repeated at 20470 below intervening older Berriasian at 18050,unconformity@17689
+608234002000,1,GEO_REPEATED_SECTION,18050,21320,Berriasian,Valanginian,Berriasian at 18050 repeated at 21320 below intervening younger Valanginian at 20470,unconformity@17689
+608234002400,1,GEO_REPEATED_SECTION,14459,14580,Tithonian,Berriasian,Tithonian at 14459 repeated at 14580 below intervening younger Berriasian at 14460,
+608234002400,1,GEO_REPEATED_SECTION,14880,15840,Tithonian,Berriasian,Tithonian at 14880 repeated at 15840 below intervening younger Berriasian at 15839,
+608234002500,1,GEO_REPEATED_SECTION,18890,20150,Tithonian,Oxfordian,Tithonian at 18890 repeated at 20150 below intervening older Oxfordian at 20120,
+608234002500,2,GEO_REPEATED_SECTION,16700,17059,Cenomanian,EPOCH:Oligocene|Lower,Cenomanian at 16700 repeated at 17059 below intervening younger EPOCH:Oligocene|Lower at 16850,unconformity@16219;unconformity@16428
+608234000500,2,GEO_REPEATED_SECTION,17300,17360,Priabonian,Bartonian,Priabonian at 17300 repeated at 17360 below intervening older Bartonian at 17330,jumbled (mixed) zone@16820;jumbled (mixed) zone@17180
+608224002200,2,GEO_REPEATED_SECTION,2600,2840,Chattian,Rupelian,Chattian at 2600 repeated at 2840 below intervening older Rupelian at 2660,reworked material@2330
+608224002200,2,GEO_REPEATED_SECTION,15350,15470,Barremian,Hauterivian,Barremian at 15350 repeated at 15470 below intervening older Hauterivian at 15400,
+608224001200,4,GEO_REPEATED_SECTION,3240,3510,Serravallian,Langhian,Serravallian at 3240 repeated at 3510 below intervening older Langhian at 3480,
+608224001200,4,GEO_REPEATED_SECTION,3480,3690,Langhian,Serravallian,Langhian at 3480 repeated at 3690 below intervening younger Serravallian at 3510,
+608044001000,1,GEO_REPEATED_SECTION,3920,4489,Gelasian,Zanclean,Gelasian at 3920 repeated at 4489 below intervening older Zanclean at 4460,salt@4491
+608044025100,1,GEO_REPEATED_SECTION,9699,9730,Serravallian,Langhian,Serravallian at 9699 repeated at 9730 below intervening older Langhian at 9700,unconformity@9609
+608044025100,1,GEO_REPEATED_SECTION,9700,10090,Langhian,Serravallian,Langhian at 9700 repeated at 10090 below intervening younger Serravallian at 9730,unconformity@9609
+608044025100,1,GEO_REPEATED_SECTION,10390,10630,Langhian,Burdigalian,Langhian at 10390 repeated at 10630 below intervening older Burdigalian at 10420,
+608044025100,1,GEO_REPEATED_SECTION,10420,10780,Burdigalian,Langhian,Burdigalian at 10420 repeated at 10780 below intervening younger Langhian at 10630,
+608044006700,1,GEO_REPEATED_SECTION,8740,9190,Serravallian,Langhian,Serravallian at 8740 repeated at 9190 below intervening older Langhian at 9189,
+608044006700,1,GEO_REPEATED_SECTION,9189,10689,Langhian,Serravallian,Langhian at 9189 repeated at 10689 below intervening younger Serravallian at 9190,
+608044017100,2,GEO_REPEATED_SECTION,7110,7830,Piacenzian,Zanclean,Piacenzian at 7110 repeated at 7830 below intervening older Zanclean at 7350,
+608044017100,2,GEO_REPEATED_SECTION,7350,7950,Zanclean,Piacenzian,Zanclean at 7350 repeated at 7950 below intervening younger Piacenzian at 7830,
+608044009200,2,GEO_REPEATED_SECTION,11199,11620,Chattian,Rupelian,Chattian at 11199 repeated at 11620 below intervening older Rupelian at 11200,
+608044009200,2,GEO_REPEATED_SECTION,11200,12400,Rupelian,Chattian,Rupelian at 11200 repeated at 12400 below intervening younger Chattian at 11620,
+608044025600,1,GEO_REPEATED_SECTION,7590,7680,Messinian,Tortonian,Messinian at 7590 repeated at 7680 below intervening older Tortonian at 7650,
+608044025600,1,GEO_REPEATED_SECTION,7650,7830,Tortonian,Messinian,Tortonian at 7650 repeated at 7830 below intervening younger Messinian at 7680,
+608044019000,1,GEO_REPEATED_SECTION,9199,9590,Calabrian,Gelasian,Calabrian at 9199 repeated at 9590 below intervening older Gelasian at 9200,
+608044019000,1,GEO_REPEATED_SECTION,9200,9830,Gelasian,Calabrian,Gelasian at 9200 repeated at 9830 below intervening younger Calabrian at 9590,
+608044019000,2,GEO_REPEATED_SECTION,9950,11690,Gelasian,Piacenzian,Gelasian at 9950 repeated at 11690 below intervening older Piacenzian at 11630,
+608044019000,2,GEO_REPEATED_SECTION,11630,12020,Piacenzian,Gelasian,Piacenzian at 11630 repeated at 12020 below intervening younger Gelasian at 11690,
+608044024900,1,GEO_REPEATED_SECTION,10038,10040,Gelasian,Piacenzian,Gelasian at 10038 repeated at 10040 below intervening older Piacenzian at 10039,
+608044024900,1,GEO_REPEATED_SECTION,10039,10069,Piacenzian,Gelasian,Piacenzian at 10039 repeated at 10069 below intervening younger Gelasian at 10040,
+608044025000,1,GEO_REPEATED_SECTION,7939,8420,Calabrian,Gelasian,Calabrian at 7939 repeated at 8420 below intervening older Gelasian at 7940,
+608044025000,1,GEO_REPEATED_SECTION,7940,8540,Gelasian,Calabrian,Gelasian at 7940 repeated at 8540 below intervening younger Calabrian at 8420,
+608044025201,1,GEO_REPEATED_SECTION,7720,8230,Calabrian,Gelasian,Calabrian at 7720 repeated at 8230 below intervening older Gelasian at 8200,maximum flooding surface@7539;maximum flooding surface@8400
+608044025201,1,GEO_REPEATED_SECTION,8200,8320,Gelasian,Calabrian,Gelasian at 8200 repeated at 8320 below intervening younger Calabrian at 8230,maximum flooding surface@8400
+608044027401,1,GEO_REPEATED_SECTION,30949,30980,Maastrichtian,Campanian,Maastrichtian at 30949 repeated at 30980 below intervening older Campanian at 30950,reworked material@30946
+608044027401,2,GEO_REPEATED_SECTION,28590,29749,Thanetian,Selandian,Thanetian at 28590 repeated at 29749 below intervening older Selandian at 28950,out-of-place section@29430
+608044027401,2,GEO_REPEATED_SECTION,28950,29750,Selandian,Thanetian,Selandian at 28950 repeated at 29750 below intervening younger Thanetian at 29749,out-of-place section@29430
+177034086001,1,GEO_REPEATED_SECTION,11220,13080,Langhian,Burdigalian,Langhian at 11220 repeated at 13080 below intervening older Burdigalian at 12180,
+177034086001,1,GEO_REPEATED_SECTION,12180,14010,Burdigalian,Langhian,Burdigalian at 12180 repeated at 14010 below intervening younger Langhian at 13080,
+177034067700,1,GEO_REPEATED_SECTION,10290,13020,Langhian,Burdigalian,Langhian at 10290 repeated at 13020 below intervening older Burdigalian at 12120,
+177034038700,2,GEO_REPEATED_SECTION,10432,12570,Langhian,Burdigalian,Langhian at 10432 repeated at 12570 below intervening older Burdigalian at 11990,
+177034043600,1,GEO_REPEATED_SECTION,10850,11510,Serravallian,Langhian,Serravallian at 10850 repeated at 11510 below intervening older Langhian at 10910,
+177034097300,2,GEO_REPEATED_SECTION,11850,12359,Tortonian,Messinian,Tortonian at 11850 repeated at 12359 below intervening younger Messinian at 12150,
+177034045600,1,GEO_REPEATED_SECTION,11210,13730,Messinian,Tortonian,Messinian at 11210 repeated at 13730 below intervening older Tortonian at 13520,
+177034080500,2,GEO_REPEATED_SECTION,11960,13010,Zanclean,Messinian,Zanclean at 11960 repeated at 13010 below intervening older Messinian at 12830,unconformity@11959;condensed section@12030
+177034080500,2,GEO_REPEATED_SECTION,12830,13430,Messinian,Zanclean,Messinian at 12830 repeated at 13430 below intervening younger Zanclean at 13010,
+177044048300,1,GEO_REPEATED_SECTION,7850,8930,Gelasian,Piacenzian,Gelasian at 7850 repeated at 8930 below intervening older Piacenzian at 8510,unconformity@8840;reworked material@8929;unconformity@9380
+177044099600,2,GEO_REPEATED_SECTION,7280,7760,Gelasian,Piacenzian,Gelasian at 7280 repeated at 7760 below intervening older Piacenzian at 7460,salt weld@7279;salt weld@7459
+177044094300,2,GEO_REPEATED_SECTION,15699,15940,Calabrian,Gelasian,Calabrian at 15699 repeated at 15940 below intervening older Gelasian at 15700,
+177044094300,2,GEO_REPEATED_SECTION,15700,16000,Gelasian,Calabrian,Gelasian at 15700 repeated at 16000 below intervening younger Calabrian at 15940,
+177094131600,1,GEO_REPEATED_SECTION,9930,10769,Piacenzian,Gelasian,Piacenzian at 9930 repeated at 10769 below intervening younger Gelasian at 10500,
+177094150501,1,GEO_REPEATED_SECTION,31050,31260,Chattian,Rupelian,Chattian at 31050 repeated at 31260 below intervening older Rupelian at 31170,
+177094069200,1,GEO_REPEATED_SECTION,5340,6478,Gelasian,Piacenzian,Gelasian at 5340 repeated at 6478 below intervening older Piacenzian at 6090,
+177094069200,1,GEO_REPEATED_SECTION,6090,6479,Piacenzian,Gelasian,Piacenzian at 6090 repeated at 6479 below intervening younger Gelasian at 6478,
+177094069200,1,GEO_REPEATED_SECTION,6690,7440,Piacenzian,Gelasian,Piacenzian at 6690 repeated at 7440 below intervening younger Gelasian at 6720,
+177104164600,1,GEO_REPEATED_SECTION,8179,8809,Gelasian,Calabrian,Gelasian at 8179 repeated at 8809 below intervening younger Calabrian at 8180,
+177104153701,1,GEO_REPEATED_SECTION,7739,8760,Calabrian,Ionian,Calabrian at 7739 repeated at 8760 below intervening younger Ionian at 7740,
+177104155100,1,GEO_REPEATED_SECTION,11500,11800,Piacenzian,Zanclean,Piacenzian at 11500 repeated at 11800 below intervening older Zanclean at 11560,
+177104155100,1,GEO_REPEATED_SECTION,11560,11830,Zanclean,Piacenzian,Zanclean at 11560 repeated at 11830 below intervening younger Piacenzian at 11800,
+177104151801,2,GEO_REPEATED_SECTION,12539,12541,Zanclean,Piacenzian,Zanclean at 12539 repeated at 12541 below intervening younger Piacenzian at 12540,base of salt@12536;reworked material@12870
+177104151801,2,GEO_REPEATED_SECTION,13590,16380,Messinian,Tortonian,Messinian at 13590 repeated at 16380 below intervening older Tortonian at 13890,
+608294000100,2,GEO_REPEATED_SECTION,10610,12560,Aptian,Barremian,Aptian at 10610 repeated at 12560 below intervening older Barremian at 11930,
+608105002000,1,GEO_REPEATED_SECTION,14610,15480,Calabrian,Gelasian,Calabrian at 14610 repeated at 15480 below intervening older Gelasian at 15390,
+608105002000,1,GEO_REPEATED_SECTION,15390,15810,Gelasian,Calabrian,Gelasian at 15390 repeated at 15810 below intervening younger Calabrian at 15480,
+608105005500,3,GEO_REPEATED_SECTION,12040,13540,Messinian,Tortonian,Messinian at 12040 repeated at 13540 below intervening older Tortonian at 13229,
+608105005500,3,GEO_REPEATED_SECTION,13229,13599,Tortonian,Messinian,Tortonian at 13229 repeated at 13599 below intervening younger Messinian at 13540,
+608104013900,1,GEO_REPEATED_SECTION,12690,12720,Piacenzian,Zanclean,Piacenzian at 12690 repeated at 12720 below intervening older Zanclean at 12719,maximum flooding surface@12626;maximum flooding surface@12657;maximum flooding surface@12718
+608104009800,2,GEO_REPEATED_SECTION,15771,16277,Gelasian,Piacenzian,Gelasian at 15771 repeated at 16277 below intervening older Piacenzian at 15800,
+608104004201,3,GEO_REPEATED_SECTION,3800,5090,Ionian,Calabrian,Ionian at 3800 repeated at 5090 below intervening older Calabrian at 5000,
+608104003901,1,GEO_REPEATED_SECTION,7930,8740,Piacenzian,Zanclean,Piacenzian at 7930 repeated at 8740 below intervening older Zanclean at 8590,
+608104010801,3,GEO_REPEATED_SECTION,9720,9899,Piacenzian,Gelasian,Piacenzian at 9720 repeated at 9899 below intervening younger Gelasian at 9750,condensed section@9898
+427064034000,2,GEO_REPEATED_SECTION,10850,12980,Burdigalian,Aquitanian,Burdigalian at 10850 repeated at 12980 below intervening older Aquitanian at 12680,
+427064034000,2,GEO_REPEATED_SECTION,12680,13280,Aquitanian,Burdigalian,Aquitanian at 12680 repeated at 13280 below intervening younger Burdigalian at 12980,
+427064040200,2,GEO_REPEATED_SECTION,11540,14688,Burdigalian,Aquitanian,Burdigalian at 11540 repeated at 14688 below intervening older Aquitanian at 14450,
+427064040200,2,GEO_REPEATED_SECTION,14450,14690,Aquitanian,Burdigalian,Aquitanian at 14450 repeated at 14690 below intervening younger Burdigalian at 14688,
+427064028600,2,GEO_REPEATED_SECTION,8100,8489,Burdigalian,Langhian,Burdigalian at 8100 repeated at 8489 below intervening younger Langhian at 8400,
+427064007200,1,GEO_REPEATED_SECTION,8090,9320,Langhian,Burdigalian,Langhian at 8090 repeated at 9320 below intervening older Burdigalian at 8120,
+427064007200,1,GEO_REPEATED_SECTION,8120,9530,Burdigalian,Langhian,Burdigalian at 8120 repeated at 9530 below intervening younger Langhian at 9320,
+427064035500,1,GEO_REPEATED_SECTION,7140,7380,Langhian,Serravallian,Langhian at 7140 repeated at 7380 below intervening younger Serravallian at 7290,
+427064012200,1,GEO_REPEATED_SECTION,5670,8080,Serravallian,Langhian,Serravallian at 5670 repeated at 8080 below intervening older Langhian at 6990,reworked material@5550
+427064012200,1,GEO_REPEATED_SECTION,6990,8678,Langhian,Serravallian,Langhian at 6990 repeated at 8678 below intervening younger Serravallian at 8080,
+427064037200,1,GEO_REPEATED_SECTION,6590,7070,Langhian,Burdigalian,Langhian at 6590 repeated at 7070 below intervening older Burdigalian at 7040,unconformity@6559
+427064037200,1,GEO_REPEATED_SECTION,7040,8030,Burdigalian,Langhian,Burdigalian at 7040 repeated at 8030 below intervening younger Langhian at 7070,unconformity@6559
+427064026600,2,GEO_REPEATED_SECTION,7440,9030,Langhian,Burdigalian,Langhian at 7440 repeated at 9030 below intervening older Burdigalian at 9029,
+427064019000,1,GEO_REPEATED_SECTION,9600,11560,Langhian,Burdigalian,Langhian at 9600 repeated at 11560 below intervening older Burdigalian at 11330,
+427064019000,1,GEO_REPEATED_SECTION,11330,16920,Burdigalian,Langhian,Burdigalian at 11330 repeated at 16920 below intervening younger Langhian at 11560,
+427064035700,2,GEO_REPEATED_SECTION,10020,10440,Serravallian,Langhian,Serravallian at 10020 repeated at 10440 below intervening older Langhian at 10380,
+427074008600,1,GEO_REPEATED_SECTION,2850,2940,Gelasian,Piacenzian,Gelasian at 2850 repeated at 2940 below intervening older Piacenzian at 2910,
+427074008600,1,GEO_REPEATED_SECTION,2910,2970,Piacenzian,Gelasian,Piacenzian at 2910 repeated at 2970 below intervening younger Gelasian at 2940,
+427074002400,1,GEO_REPEATED_SECTION,3980,4820,Gelasian,Piacenzian,Gelasian at 3980 repeated at 4820 below intervening older Piacenzian at 4040,
+427074001100,1,GEO_REPEATED_SECTION,2200,3250,Ionian,Calabrian,Ionian at 2200 repeated at 3250 below intervening older Calabrian at 2830,
+608074061600,1,GEO_REPEATED_SECTION,5250,5520,Ionian,Calabrian,Ionian at 5250 repeated at 5520 below intervening older Calabrian at 5460,
+608074061600,1,GEO_REPEATED_SECTION,5460,6810,Calabrian,Ionian,Calabrian at 5460 repeated at 6810 below intervening younger Ionian at 5520,
+608074027201,1,GEO_REPEATED_SECTION,14300,14358,Tortonian,Messinian,Tortonian at 14300 repeated at 14358 below intervening younger Messinian at 14357,jumbled (mixed) zone@14389;salt@14510
+608074031300,1,GEO_REPEATED_SECTION,6120,7620,Gelasian,Piacenzian,Gelasian at 6120 repeated at 7620 below intervening older Piacenzian at 7370,salt@8119
+608074080100,1,GEO_REPEATED_SECTION,8010,8730,Zanclean,Piacenzian,Zanclean at 8010 repeated at 8730 below intervening younger Piacenzian at 8500,unconformity@7620;unconformity@8499
+608074080100,2,GEO_REPEATED_SECTION,8340,9628,Zanclean,Burdigalian,Zanclean at 8340 repeated at 9628 below intervening older Burdigalian at 9270,out-of-place section@9210;out-of-place section@9870
+608074061100,2,GEO_REPEATED_SECTION,2300,4820,Ionian,Calabrian,Ionian at 2300 repeated at 4820 below intervening older Calabrian at 3770,
+608074005100,1,GEO_REPEATED_SECTION,4492,8452,Calabrian,Gelasian,Calabrian at 4492 repeated at 8452 below intervening older Gelasian at 7072,
+608074008702,2,GEO_REPEATED_SECTION,4010,5360,Ionian,Messinian,Ionian at 4010 repeated at 5360 below intervening older Messinian at 4370,
+608074027800,1,GEO_REPEATED_SECTION,4110,15419,Gelasian,Calabrian,Gelasian at 4110 repeated at 15419 below intervening younger Calabrian at 14580,salt@4350;out-of-place section@15840
+608074027800,1,GEO_REPEATED_SECTION,16049,16110,Piacenzian,Zanclean,Piacenzian at 16049 repeated at 16110 below intervening older Zanclean at 16050,out-of-place section@15840
+608074027801,1,GEO_REPEATED_SECTION,15300,16140,Piacenzian,Gelasian,Piacenzian at 15300 repeated at 16140 below intervening younger Gelasian at 15660,base of salt@15030;jumbled (mixed) zone@15060;base of salt@15270;out-of-place section@15299;out-of-place section@15659
+608074027801,1,GEO_REPEATED_SECTION,17999,18404,Piacenzian,Zanclean,Piacenzian at 17999 repeated at 18404 below intervening older Zanclean at 18000,
+608074027801,1,GEO_REPEATED_SECTION,18000,19889,Zanclean,Piacenzian,Zanclean at 18000 repeated at 19889 below intervening younger Piacenzian at 18404,
+608074027801,1,GEO_REPEATED_SECTION,21669,22440,Messinian,Zanclean,Messinian at 21669 repeated at 22440 below intervening younger Zanclean at 22230,
+608074023500,1,GEO_REPEATED_SECTION,15480,16590,Gelasian,Piacenzian,Gelasian at 15480 repeated at 16590 below intervening older Piacenzian at 16440,
+608074023500,1,GEO_REPEATED_SECTION,16440,16950,Piacenzian,Gelasian,Piacenzian at 16440 repeated at 16950 below intervening younger Gelasian at 16590,
+608074017800,2,GEO_REPEATED_SECTION,14730,14910,Gelasian,Piacenzian,Gelasian at 14730 repeated at 14910 below intervening older Piacenzian at 14731,reworked material@14729
+608074081200,3,GEO_REPEATED_SECTION,15130,19260,Messinian,Ypresian,Messinian at 15130 repeated at 19260 below intervening older Ypresian at 15670,base of salt@19210
+608074030001,1,GEO_REPEATED_SECTION,22130,22310,Gelasian,Piacenzian,Gelasian at 22130 repeated at 22310 below intervening older Piacenzian at 22250,maximum flooding surface@22459
+608074030001,1,GEO_REPEATED_SECTION,22250,22460,Piacenzian,Gelasian,Piacenzian at 22250 repeated at 22460 below intervening younger Gelasian at 22310,maximum flooding surface@22459;maximum flooding surface@22880
+608074022502,1,GEO_REPEATED_SECTION,19370,19759,Chattian,Tortonian,Chattian at 19370 repeated at 19759 below intervening younger Tortonian at 19700,salt@19280;jumbled (mixed) zone@19610;base of salt@19670
+608074022500,1,GEO_REPEATED_SECTION,13430,13820,Gelasian,Piacenzian,Gelasian at 13430 repeated at 13820 below intervening older Piacenzian at 13520,
+608074022500,1,GEO_REPEATED_SECTION,13520,14090,Piacenzian,Gelasian,Piacenzian at 13520 repeated at 14090 below intervening younger Gelasian at 13820,
+608074028003,1,GEO_REPEATED_SECTION,20510,20629,Tortonian,Messinian,Tortonian at 20510 repeated at 20629 below intervening younger Messinian at 20600,unconformity@20448
+608074028003,1,GEO_REPEATED_SECTION,21170,21290,Langhian,Serravallian,Langhian at 21170 repeated at 21290 below intervening younger Serravallian at 21200,
+608074019100,2,GEO_REPEATED_SECTION,18380,19250,Piacenzian,Zanclean,Piacenzian at 18380 repeated at 19250 below intervening older Zanclean at 19070,
+608074028400,1,GEO_REPEATED_SECTION,20350,21250,Aquitanian,Chattian,Aquitanian at 20350 repeated at 21250 below intervening older Chattian at 21220,reworked material@20769
+608074028400,1,GEO_REPEATED_SECTION,21220,21550,Chattian,Aquitanian,Chattian at 21220 repeated at 21550 below intervening younger Aquitanian at 21250,reworked material@20769
+608074022301,2,GEO_REPEATED_SECTION,7740,10770,Calabrian,Ionian,Calabrian at 7740 repeated at 10770 below intervening younger Ionian at 8280,
+608074023800,1,GEO_REPEATED_SECTION,10050,14080,Calabrian,Ionian,Calabrian at 10050 repeated at 14080 below intervening younger Ionian at 10710,
+608074029300,1,GEO_REPEATED_SECTION,7810,9790,Calabrian,Gelasian,Calabrian at 7810 repeated at 9790 below intervening older Gelasian at 7930,reworked material@7330;maximum flooding surface@9759;maximum flooding surface@10179
+608074029300,1,GEO_REPEATED_SECTION,7930,10060,Gelasian,Calabrian,Gelasian at 7930 repeated at 10060 below intervening younger Calabrian at 9790,maximum flooding surface@9759;maximum flooding surface@10179
+608074030400,1,GEO_REPEATED_SECTION,24030,24389,Piacenzian,Zanclean,Piacenzian at 24030 repeated at 24389 below intervening older Zanclean at 24360,
+608074030400,1,GEO_REPEATED_SECTION,24360,24390,Zanclean,Piacenzian,Zanclean at 24360 repeated at 24390 below intervening younger Piacenzian at 24389,
+608074023100,1,GEO_REPEATED_SECTION,5910,9210,Ionian,Calabrian,Ionian at 5910 repeated at 9210 below intervening older Calabrian at 6600,
+608074023101,2,GEO_REPEATED_SECTION,23670,24270,Piacenzian,Zanclean,Piacenzian at 23670 repeated at 24270 below intervening older Zanclean at 24120,
+608074023101,2,GEO_REPEATED_SECTION,24120,24420,Zanclean,Piacenzian,Zanclean at 24120 repeated at 24420 below intervening younger Piacenzian at 24270,
+608074018800,2,GEO_REPEATED_SECTION,14700,17010,Calabrian,Gelasian,Calabrian at 14700 repeated at 17010 below intervening older Gelasian at 16639,
+608074018800,2,GEO_REPEATED_SECTION,16639,17700,Gelasian,Calabrian,Gelasian at 16639 repeated at 17700 below intervening younger Calabrian at 17010,
+608074028201,1,GEO_REPEATED_SECTION,18419,18509,Calabrian,Gelasian,Calabrian at 18419 repeated at 18509 below intervening older Gelasian at 18420,
+608074028202,1,GEO_REPEATED_SECTION,18720,19619,Gelasian,Calabrian,Gelasian at 18720 repeated at 19619 below intervening younger Calabrian at 19110,
+608074028600,1,GEO_REPEATED_SECTION,7140,7560,Calabrian,Ionian,Calabrian at 7140 repeated at 7560 below intervening younger Ionian at 7320,
+608074020902,2,GEO_REPEATED_SECTION,19530,25379,Gelasian,Calabrian,Gelasian at 19530 repeated at 25379 below intervening younger Calabrian at 22020,
+608074019900,2,GEO_REPEATED_SECTION,16890,18240,Gelasian,Calabrian,Gelasian at 16890 repeated at 18240 below intervening younger Calabrian at 17880,
+608074027900,1,GEO_REPEATED_SECTION,6610,31910,Burdigalian,Rupelian,Burdigalian at 6610 repeated at 31910 below intervening older Rupelian at 27930,out-of-place section@6580;salt@6640;jumbled (mixed) zone@31640;jumbled (mixed) zone@31700
+608074019301,1,GEO_REPEATED_SECTION,19400,21829,Gelasian,Piacenzian,Gelasian at 19400 repeated at 21829 below intervening older Piacenzian at 21050,
+608074019301,1,GEO_REPEATED_SECTION,21050,21830,Piacenzian,Gelasian,Piacenzian at 21050 repeated at 21830 below intervening younger Gelasian at 21829,
+608074065300,1,GEO_REPEATED_SECTION,6660,7050,Selandian,Thanetian,Selandian at 6660 repeated at 7050 below intervening younger Thanetian at 6780,
+608074065300,2,GEO_REPEATED_SECTION,3901,4111,Piacenzian,Zanclean,Piacenzian at 3901 repeated at 4111 below intervening older Zanclean at 4110,
+608074065300,2,GEO_REPEATED_SECTION,4110,4170,Zanclean,Piacenzian,Zanclean at 4110 repeated at 4170 below intervening younger Piacenzian at 4111,
+608074019502,2,GEO_REPEATED_SECTION,16560,16890,Gelasian,Piacenzian,Gelasian at 16560 repeated at 16890 below intervening older Piacenzian at 16860,condensed section@17099;reworked material@17160
+608074019502,2,GEO_REPEATED_SECTION,16860,17010,Piacenzian,Gelasian,Piacenzian at 16860 repeated at 17010 below intervening younger Gelasian at 16890,condensed section@17099;reworked material@17160
+608074019503,2,GEO_REPEATED_SECTION,16490,17000,Piacenzian,Zanclean,Piacenzian at 16490 repeated at 17000 below intervening older Zanclean at 16640,
+608074019503,2,GEO_REPEATED_SECTION,16640,17118,Zanclean,Piacenzian,Zanclean at 16640 repeated at 17118 below intervening younger Piacenzian at 17000,
+608074024500,1,GEO_REPEATED_SECTION,14850,17250,Calabrian,Ionian,Calabrian at 14850 repeated at 17250 below intervening younger Ionian at 17220,reworked material@17670
+608074024700,2,GEO_REPEATED_SECTION,17790,17940,Gelasian,Calabrian,Gelasian at 17790 repeated at 17940 below intervening younger Calabrian at 17802,
+608074018001,1,GEO_REPEATED_SECTION,13590,13680,Gelasian,Calabrian,Gelasian at 13590 repeated at 13680 below intervening younger Calabrian at 13679,
+608074018001,1,GEO_REPEATED_SECTION,14249,14280,Gelasian,Piacenzian,Gelasian at 14249 repeated at 14280 below intervening older Piacenzian at 14250,reworked material@14610
+608074028300,2,GEO_REPEATED_SECTION,30520,31510,Burdigalian,Aquitanian,Burdigalian at 30520 repeated at 31510 below intervening older Aquitanian at 30580,reworked material@30220;reworked material@30490;unconformity@30516;reworked material@30790;reworked material@31420
+608074032300,1,GEO_REPEATED_SECTION,14410,14560,Piacenzian,Zanclean,Piacenzian at 14410 repeated at 14560 below intervening older Zanclean at 14470,
+608074032300,1,GEO_REPEATED_SECTION,14470,14830,Zanclean,Piacenzian,Zanclean at 14470 repeated at 14830 below intervening younger Piacenzian at 14560,
+608074032301,1,GEO_REPEATED_SECTION,26560,26650,Chattian,Rupelian,Chattian at 26560 repeated at 26650 below intervening older Rupelian at 26620,reworked material@26680
+608074032301,1,GEO_REPEATED_SECTION,26620,27530,Rupelian,Chattian,Rupelian at 26620 repeated at 27530 below intervening younger Chattian at 26650,reworked material@26680;reworked material@27470;reworked material@27650
+608074031500,3,GEO_REPEATED_SECTION,29970,30510,Priabonian,Bartonian,Priabonian at 29970 repeated at 30510 below intervening older Bartonian at 30180,reworked material@30930
+608074031500,3,GEO_REPEATED_SECTION,30180,30600,Bartonian,Priabonian,Bartonian at 30180 repeated at 30600 below intervening younger Priabonian at 30510,reworked material@30930
+608074031500,3,GEO_REPEATED_SECTION,34150,34228,Maastrichtian,Campanian,Maastrichtian at 34150 repeated at 34228 below intervening older Campanian at 34200,
+608074031500,3,GEO_REPEATED_SECTION,34200,34229,Campanian,Maastrichtian,Campanian at 34200 repeated at 34229 below intervening younger Maastrichtian at 34228,
+608074030501,1,GEO_REPEATED_SECTION,25620,27219,Rupelian,EPOCH:Oligocene|Upper,Rupelian at 25620 repeated at 27219 below intervening younger EPOCH:Oligocene|Upper at 27190,inclusion in salt@25591;base of salt@25650;jumbled (mixed) zone@27189;reworked material@27380
+608074032600,1,GEO_REPEATED_SECTION,28020,28499,Rupelian,Chattian,Rupelian at 28020 repeated at 28499 below intervening younger Chattian at 28380,salt@28740
+608074032600,1,GEO_REPEATED_SECTION,32570,32930,Thanetian,Selandian,Thanetian at 32570 repeated at 32930 below intervening older Selandian at 32630,unconformity@32116
+608074032600,1,GEO_REPEATED_SECTION,32630,33020,Selandian,Thanetian,Selandian at 32630 repeated at 33020 below intervening younger Thanetian at 32930,
+608074032600,1,GEO_REPEATED_SECTION,32930,33200,Thanetian,Selandian,Thanetian at 32930 repeated at 33200 below intervening older Selandian at 33020,
+608074067800,1,GEO_REPEATED_SECTION,17300,17480,Lutetian,Ypresian,Lutetian at 17300 repeated at 17480 below intervening older Ypresian at 17390,
+608074067800,1,GEO_REPEATED_SECTION,18890,18950,Santonian,Campanian,Santonian at 18890 repeated at 18950 below intervening younger Campanian at 18949,
+608074067800,2,GEO_REPEATED_SECTION,9270,9479,Tortonian,Serravallian,Tortonian at 9270 repeated at 9479 below intervening older Serravallian at 9360,
+608074067800,2,GEO_REPEATED_SECTION,9360,9480,Serravallian,Tortonian,Serravallian at 9360 repeated at 9480 below intervening younger Tortonian at 9479,
+608074031900,1,GEO_REPEATED_SECTION,27450,27840,Bartonian,Lutetian,Bartonian at 27450 repeated at 27840 below intervening older Lutetian at 27600,salt weld@28080
+608074031900,2,GEO_REPEATED_SECTION,24990,25139,Chattian,Rupelian,Chattian at 24990 repeated at 25139 below intervening older Rupelian at 24991,jumbled (mixed) zone@25110
+608114002500,3,GEO_REPEATED_SECTION,9911,10208,Gelasian,Piacenzian,Gelasian at 9911 repeated at 10208 below intervening older Piacenzian at 9912,
+608114002501,4,GEO_REPEATED_SECTION,11549,12598,Piacenzian,Zanclean,Piacenzian at 11549 repeated at 12598 below intervening older Zanclean at 11550,
+608114060201,1,GEO_REPEATED_SECTION,17700,18450,Serravallian,Langhian,Serravallian at 17700 repeated at 18450 below intervening older Langhian at 17970,
+608114060201,1,GEO_REPEATED_SECTION,17970,19060,Langhian,Serravallian,Langhian at 17970 repeated at 19060 below intervening younger Serravallian at 18450,
+608114065101,1,GEO_REPEATED_SECTION,19050,19410,Tortonian,Messinian,Tortonian at 19050 repeated at 19410 below intervening younger Messinian at 19290,salt@18991;jumbled (mixed) zone@18992
+608114062300,1,GEO_REPEATED_SECTION,5850,5879,Piacenzian,Gelasian,Piacenzian at 5850 repeated at 5879 below intervening younger Gelasian at 5878,
+608115003200,2,GEO_REPEATED_SECTION,6449,6506,Piacenzian,Zanclean,Piacenzian at 6449 repeated at 6506 below intervening older Zanclean at 6450,unconformity@6446
+608114004500,1,GEO_REPEATED_SECTION,6340,7540,Calabrian,Gelasian,Calabrian at 6340 repeated at 7540 below intervening older Gelasian at 7030,
+608114004500,1,GEO_REPEATED_SECTION,7030,7630,Gelasian,Calabrian,Gelasian at 7030 repeated at 7630 below intervening younger Calabrian at 7540,
+608114002400,1,GEO_REPEATED_SECTION,12160,13419,Zanclean,Messinian,Zanclean at 12160 repeated at 13419 below intervening older Messinian at 13330,
+608114002400,1,GEO_REPEATED_SECTION,13330,13420,Messinian,Zanclean,Messinian at 13330 repeated at 13420 below intervening younger Zanclean at 13419,
+608114075601,1,GEO_REPEATED_SECTION,26990,27794,Tortonian,Serravallian,Tortonian at 26990 repeated at 27794 below intervening older Serravallian at 27680,unconformity@27793
+608115006300,2,GEO_REPEATED_SECTION,7790,9740,Calabrian,Gelasian,Calabrian at 7790 repeated at 9740 below intervening older Gelasian at 7940,reworked material@7939
+608114001600,3,GEO_REPEATED_SECTION,12750,12930,Zanclean,Piacenzian,Zanclean at 12750 repeated at 12930 below intervening younger Piacenzian at 12780,
+608114022401,1,GEO_REPEATED_SECTION,14580,14818,Gelasian,Piacenzian,Gelasian at 14580 repeated at 14818 below intervening older Piacenzian at 14640,unconformity@14700
+608114022401,1,GEO_REPEATED_SECTION,14640,14819,Piacenzian,Gelasian,Piacenzian at 14640 repeated at 14819 below intervening younger Gelasian at 14818,unconformity@14700
+608114030700,2,GEO_REPEATED_SECTION,16800,21450,Messinian,Zanclean,Messinian at 16800 repeated at 21450 below intervening younger Zanclean at 19920,
+608114022800,1,GEO_REPEATED_SECTION,8990,9340,Calabrian,Ionian,Calabrian at 8990 repeated at 9340 below intervening younger Ionian at 9100,
+608114022801,1,GEO_REPEATED_SECTION,17660,18140,Piacenzian,Zanclean,Piacenzian at 17660 repeated at 18140 below intervening older Zanclean at 17780,unconformity@17330;reworked material@17359;reworked material@17450;reworked material@18199
+608114022801,1,GEO_REPEATED_SECTION,17780,18200,Zanclean,Piacenzian,Zanclean at 17780 repeated at 18200 below intervening younger Piacenzian at 18140,unconformity@17330;reworked material@17359;reworked material@17450;reworked material@18199
+608115008700,1,GEO_REPEATED_SECTION,16369,16430,Piacenzian,Zanclean,Piacenzian at 16369 repeated at 16430 below intervening older Zanclean at 16370,
+608115012300,2,GEO_REPEATED_SECTION,19189,19369,Piacenzian,Zanclean,Piacenzian at 19189 repeated at 19369 below intervening older Zanclean at 19190,reworked material@19250;reworked material@19280;salt@19340
+608114028700,1,GEO_REPEATED_SECTION,14430,14520,Piacenzian,Zanclean,Piacenzian at 14430 repeated at 14520 below intervening older Zanclean at 14519,
+608114028700,1,GEO_REPEATED_SECTION,14519,14580,Zanclean,Piacenzian,Zanclean at 14519 repeated at 14580 below intervening younger Piacenzian at 14520,
+608114037600,2,GEO_REPEATED_SECTION,18620,18890,Messinian,Zanclean,Messinian at 18620 repeated at 18890 below intervening younger Zanclean at 18889,out-of-place section@18137;out-of-place section@18887
+608114043100,1,GEO_REPEATED_SECTION,23380,23860,Serravallian,Langhian,Serravallian at 23380 repeated at 23860 below intervening older Langhian at 23859,
+608114043100,1,GEO_REPEATED_SECTION,23859,24009,Langhian,Serravallian,Langhian at 23859 repeated at 24009 below intervening younger Serravallian at 23860,
+608114027600,1,GEO_REPEATED_SECTION,16960,18190,Messinian,Tortonian,Messinian at 16960 repeated at 18190 below intervening older Tortonian at 17380,
+608114027600,1,GEO_REPEATED_SECTION,17380,18610,Tortonian,Messinian,Tortonian at 17380 repeated at 18610 below intervening younger Messinian at 18190,
+608114045700,1,GEO_REPEATED_SECTION,19410,19950,Messinian,Tortonian,Messinian at 19410 repeated at 19950 below intervening older Tortonian at 19560,
+608114045701,1,GEO_REPEATED_SECTION,19500,20040,Tortonian,Messinian,Tortonian at 19500 repeated at 20040 below intervening younger Messinian at 19770,
+608114051200,1,GEO_REPEATED_SECTION,15720,15928,Gelasian,Piacenzian,Gelasian at 15720 repeated at 15928 below intervening older Piacenzian at 15780,maximum flooding surface@15779;maximum flooding surface@16020
+608114051200,1,GEO_REPEATED_SECTION,15780,15929,Piacenzian,Gelasian,Piacenzian at 15780 repeated at 15929 below intervening younger Gelasian at 15928,maximum flooding surface@15779;maximum flooding surface@16020
+608114051202,1,GEO_REPEATED_SECTION,20950,21030,Serravallian,Langhian,Serravallian at 20950 repeated at 21030 below intervening older Langhian at 21029,maximum flooding surface@20799;salt@20889;maximum flooding surface@20918
+608114048600,1,GEO_REPEATED_SECTION,13200,13290,Calabrian,Gelasian,Calabrian at 13200 repeated at 13290 below intervening older Gelasian at 13260,
+608114048600,1,GEO_REPEATED_SECTION,13260,13559,Gelasian,Calabrian,Gelasian at 13260 repeated at 13559 below intervening younger Calabrian at 13290,reworked material@13830
+608114044301,1,GEO_REPEATED_SECTION,16109,16350,Piacenzian,Zanclean,Piacenzian at 16109 repeated at 16350 below intervening older Zanclean at 16110,
+608114044301,1,GEO_REPEATED_SECTION,16110,16410,Zanclean,Piacenzian,Zanclean at 16110 repeated at 16410 below intervening younger Piacenzian at 16350,
+608114044302,1,GEO_REPEATED_SECTION,15969,16425,Piacenzian,Zanclean,Piacenzian at 15969 repeated at 16425 below intervening older Zanclean at 15970,
+608114044304,1,GEO_REPEATED_SECTION,14950,16550,Piacenzian,Zanclean,Piacenzian at 14950 repeated at 16550 below intervening older Zanclean at 16060,sequence boundary@14949;sequence boundary@16320
+608114044304,1,GEO_REPEATED_SECTION,16060,16640,Zanclean,Piacenzian,Zanclean at 16060 repeated at 16640 below intervening younger Piacenzian at 16550,sequence boundary@15580;sequence boundary@16320
+608114018300,2,GEO_REPEATED_SECTION,14150,14190,Piacenzian,Zanclean,Piacenzian at 14150 repeated at 14190 below intervening older Zanclean at 14189,reworked material@14148;salt@14208
+608114028000,1,GEO_REPEATED_SECTION,6620,7519,Ionian,Calabrian,Ionian at 6620 repeated at 7519 below intervening older Calabrian at 7130,reworked material@6230;unconformity@6619
+608114028000,1,GEO_REPEATED_SECTION,7130,7520,Calabrian,Ionian,Calabrian at 7130 repeated at 7520 below intervening younger Ionian at 7519,
+608114004000,1,GEO_REPEATED_SECTION,9900,10200,Calabrian,Gelasian,Calabrian at 9900 repeated at 10200 below intervening older Gelasian at 9960,
+608114053400,1,GEO_REPEATED_SECTION,21359,21970,Langhian,Serravallian,Langhian at 21359 repeated at 21970 below intervening younger Serravallian at 21360,reworked material@21969
+608115012600,3,GEO_REPEATED_SECTION,10010,11540,Calabrian,Ionian,Calabrian at 10010 repeated at 11540 below intervening younger Ionian at 10640,
+608114035401,1,GEO_REPEATED_SECTION,18810,18840,Gelasian,Piacenzian,Gelasian at 18810 repeated at 18840 below intervening older Piacenzian at 18839,
+608114035401,1,GEO_REPEATED_SECTION,18839,18899,Piacenzian,Gelasian,Piacenzian at 18839 repeated at 18899 below intervening younger Gelasian at 18840,
+608114042400,2,GEO_REPEATED_SECTION,15450,16589,Zanclean,Messinian,Zanclean at 15450 repeated at 16589 below intervening older Messinian at 15480,salt weld@15449;reworked material@17010
+608114069300,1,GEO_REPEATED_SECTION,14610,15360,Zanclean,Messinian,Zanclean at 14610 repeated at 15360 below intervening older Messinian at 14670,reworked material@14580;salt@15030
+608114025800,2,GEO_REPEATED_SECTION,14180,17240,Tortonian,Messinian,Tortonian at 14180 repeated at 17240 below intervening younger Messinian at 15860,base of salt@13688
+608114025800,4,GEO_REPEATED_SECTION,14180,17240,Tortonian,Messinian,Tortonian at 14180 repeated at 17240 below intervening younger Messinian at 15860,base of salt@13688
+608114053300,1,GEO_REPEATED_SECTION,24430,25750,Tortonian,Messinian,Tortonian at 24430 repeated at 25750 below intervening younger Messinian at 24550,maximum flooding surface@25749
+608114070303,1,GEO_REPEATED_SECTION,28030,28540,Tortonian,Serravallian,Tortonian at 28030 repeated at 28540 below intervening older Serravallian at 28510,
+608114070303,1,GEO_REPEATED_SECTION,28510,28957,Serravallian,Tortonian,Serravallian at 28510 repeated at 28957 below intervening younger Tortonian at 28540,
+608114045801,1,GEO_REPEATED_SECTION,22400,23390,Tortonian,Messinian,Tortonian at 22400 repeated at 23390 below intervening younger Messinian at 22850,jumbled (mixed) zone@22190
+608114030000,1,GEO_REPEATED_SECTION,10950,10980,Piacenzian,Zanclean,Piacenzian at 10950 repeated at 10980 below intervening older Zanclean at 10979,
+608114030000,1,GEO_REPEATED_SECTION,10979,11160,Zanclean,Piacenzian,Zanclean at 10979 repeated at 11160 below intervening younger Piacenzian at 10980,
+608114033400,2,GEO_REPEATED_SECTION,12390,12660,Piacenzian,Messinian,Piacenzian at 12390 repeated at 12660 below intervening older Messinian at 12590,
+608114058102,1,GEO_REPEATED_SECTION,29990,30260,Aquitanian,Burdigalian,Aquitanian at 29990 repeated at 30260 below intervening younger Burdigalian at 30020,
+608114020200,2,GEO_REPEATED_SECTION,19030,19090,Gelasian,Piacenzian,Gelasian at 19030 repeated at 19090 below intervening older Piacenzian at 19060,
+608114020200,2,GEO_REPEATED_SECTION,19060,19179,Piacenzian,Gelasian,Piacenzian at 19060 repeated at 19179 below intervening younger Gelasian at 19090,
+608114056101,1,GEO_REPEATED_SECTION,27449,28110,Serravallian,Tortonian,Serravallian at 27449 repeated at 28110 below intervening younger Tortonian at 27450,maximum flooding surface@27447
+608114044002,1,GEO_REPEATED_SECTION,32190,32760,Langhian,Burdigalian,Langhian at 32190 repeated at 32760 below intervening older Burdigalian at 32220,
+608114068400,1,GEO_REPEATED_SECTION,26450,27620,Serravallian,Tortonian,Serravallian at 26450 repeated at 27620 below intervening younger Tortonian at 27170,
+608114068301,2,GEO_REPEATED_SECTION,32129,32700,Burdigalian,Aquitanian,Burdigalian at 32129 repeated at 32700 below intervening older Aquitanian at 32130,reworked material@32580;reworked material@33180
+608114056300,1,GEO_REPEATED_SECTION,23350,23740,Tortonian,Messinian,Tortonian at 23350 repeated at 23740 below intervening younger Messinian at 23539,sequence boundary@23260;jumbled (mixed) zone@23890
+608114051104,1,GEO_REPEATED_SECTION,27990,28080,Langhian,Serravallian,Langhian at 27990 repeated at 28080 below intervening younger Serravallian at 28050,
+608114051102,1,GEO_REPEATED_SECTION,29710,30060,Langhian,Serravallian,Langhian at 29710 repeated at 30060 below intervening younger Serravallian at 29730,maximum flooding surface@29708
+608114024600,1,GEO_REPEATED_SECTION,11489,11550,Gelasian,Piacenzian,Gelasian at 11489 repeated at 11550 below intervening older Piacenzian at 11490,reworked material@11219;reworked material@11309;unconformity@11819
+608114024600,1,GEO_REPEATED_SECTION,24300,24570,Langhian,Burdigalian,Langhian at 24300 repeated at 24570 below intervening older Burdigalian at 24350,reworked material@24580
+608114024600,1,GEO_REPEATED_SECTION,24350,24670,Burdigalian,Langhian,Burdigalian at 24350 repeated at 24670 below intervening younger Langhian at 24570,reworked material@24580;reworked material@25170
+608114024601,1,GEO_REPEATED_SECTION,25220,25460,Burdigalian,Aquitanian,Burdigalian at 25220 repeated at 25460 below intervening older Aquitanian at 25400,
+608114062200,1,GEO_REPEATED_SECTION,24450,24720,Langhian,Serravallian,Langhian at 24450 repeated at 24720 below intervening younger Serravallian at 24690,
+608114062200,1,GEO_REPEATED_SECTION,26860,26978,Chattian,Rupelian,Chattian at 26860 repeated at 26978 below intervening older Rupelian at 26890,
+608114062200,1,GEO_REPEATED_SECTION,26890,26979,Rupelian,Chattian,Rupelian at 26890 repeated at 26979 below intervening younger Chattian at 26978,
+608114024903,1,GEO_REPEATED_SECTION,23310,23729,Tortonian,Serravallian,Tortonian at 23310 repeated at 23729 below intervening older Serravallian at 23430,
+608114024903,1,GEO_REPEATED_SECTION,23430,23730,Serravallian,Tortonian,Serravallian at 23430 repeated at 23730 below intervening younger Tortonian at 23729,
+608114035700,1,GEO_REPEATED_SECTION,24900,25049,Langhian,Burdigalian,Langhian at 24900 repeated at 25049 below intervening older Burdigalian at 24930,
+608114035700,1,GEO_REPEATED_SECTION,24930,25050,Burdigalian,Langhian,Burdigalian at 24930 repeated at 25050 below intervening younger Langhian at 25049,
+608114035701,1,GEO_REPEATED_SECTION,24750,25260,Langhian,Burdigalian,Langhian at 24750 repeated at 25260 below intervening older Burdigalian at 24990,
+608114035701,1,GEO_REPEATED_SECTION,24990,26330,Burdigalian,Langhian,Burdigalian at 24990 repeated at 26330 below intervening younger Langhian at 25260,
+608114035702,1,GEO_REPEATED_SECTION,27080,27799,Burdigalian,Aquitanian,Burdigalian at 27080 repeated at 27799 below intervening older Aquitanian at 27710,reworked material@28280
+608114035702,1,GEO_REPEATED_SECTION,27710,27800,Aquitanian,Burdigalian,Aquitanian at 27710 repeated at 27800 below intervening younger Burdigalian at 27799,reworked material@28280
+608114035702,1,GEO_REPEATED_SECTION,28009,28039,Chattian,Rupelian,Chattian at 28009 repeated at 28039 below intervening older Rupelian at 28010,reworked material@28280
+608114035702,1,GEO_REPEATED_SECTION,28010,28040,Rupelian,Chattian,Rupelian at 28010 repeated at 28040 below intervening younger Chattian at 28039,reworked material@28280
+608114035702,2,GEO_REPEATED_SECTION,26270,26450,Langhian,Priabonian,Langhian at 26270 repeated at 26450 below intervening older Priabonian at 26368,reworked material@26360;reworked material@26630
+608114033800,3,GEO_REPEATED_SECTION,11780,12470,Tortonian,Messinian,Tortonian at 11780 repeated at 12470 below intervening younger Messinian at 12020,
+608114047901,1,GEO_REPEATED_SECTION,24289,24350,Langhian,Serravallian,Langhian at 24289 repeated at 24350 below intervening younger Serravallian at 24290,
+608114051700,2,GEO_REPEATED_SECTION,26709,26800,Cenomanian,Albian,Cenomanian at 26709 repeated at 26800 below intervening older Albian at 26710,
+608114033000,1,GEO_REPEATED_SECTION,24120,24360,Serravallian,Langhian,Serravallian at 24120 repeated at 24360 below intervening older Langhian at 24320,
+608114036100,2,GEO_REPEATED_SECTION,11140,11380,Piacenzian,Zanclean,Piacenzian at 11140 repeated at 11380 below intervening older Zanclean at 11170,
+608114036100,2,GEO_REPEATED_SECTION,11170,11530,Zanclean,Piacenzian,Zanclean at 11170 repeated at 11530 below intervening younger Piacenzian at 11380,jumbled (mixed) zone@11979
+608114046200,1,GEO_REPEATED_SECTION,24650,25428,Langhian,Burdigalian,Langhian at 24650 repeated at 25428 below intervening older Burdigalian at 25280,
+608114046301,1,GEO_REPEATED_SECTION,24610,25060,Langhian,Burdigalian,Langhian at 24610 repeated at 25060 below intervening older Burdigalian at 24910,
+608114046301,1,GEO_REPEATED_SECTION,24910,25090,Burdigalian,Langhian,Burdigalian at 24910 repeated at 25090 below intervening younger Langhian at 25060,
+608114046700,2,GEO_REPEATED_SECTION,19730,20120,Tortonian,Serravallian,Tortonian at 19730 repeated at 20120 below intervening older Serravallian at 19790,base of salt@19491;jumbled (mixed) zone@19492
+608114046700,2,GEO_REPEATED_SECTION,19790,20840,Serravallian,Tortonian,Serravallian at 19790 repeated at 20840 below intervening younger Tortonian at 20120,base of salt@19491;jumbled (mixed) zone@19492
+608114051901,1,GEO_REPEATED_SECTION,29520,29970,Langhian,Serravallian,Langhian at 29520 repeated at 29970 below intervening younger Serravallian at 29550,
+608114051902,1,GEO_REPEATED_SECTION,26820,27390,Serravallian,Langhian,Serravallian at 26820 repeated at 27390 below intervening older Langhian at 27330,salt weld@27329
+608114032000,1,GEO_REPEATED_SECTION,17340,17520,Messinian,Zanclean,Messinian at 17340 repeated at 17520 below intervening younger Zanclean at 17519,
+608114050701,1,GEO_REPEATED_SECTION,26940,27120,Burdigalian,Aquitanian,Burdigalian at 26940 repeated at 27120 below intervening older Aquitanian at 27060,unconformity@26938
+608114050701,2,GEO_REPEATED_SECTION,25230,25350,Langhian,Serravallian,Langhian at 25230 repeated at 25350 below intervening younger Serravallian at 25349,sequence boundary@25199;maximum flooding surface@25228;maximum flooding surface@25559
+608114037300,1,GEO_REPEATED_SECTION,19320,20160,Tortonian,Messinian,Tortonian at 19320 repeated at 20160 below intervening younger Messinian at 19380,base of salt@19261;out-of-place section@19262;reworked material@19590
+608114037302,1,GEO_REPEATED_SECTION,21528,21530,Tortonian,Serravallian,Tortonian at 21528 repeated at 21530 below intervening older Serravallian at 21529,reworked material@21475
+608114037302,1,GEO_REPEATED_SECTION,21529,21920,Serravallian,Tortonian,Serravallian at 21529 repeated at 21920 below intervening younger Tortonian at 21530,reworked material@21475
+608114043300,2,GEO_REPEATED_SECTION,27420,27690,Maastrichtian,Campanian,Maastrichtian at 27420 repeated at 27690 below intervening older Campanian at 27450,reworked material@27149
+608114049700,1,GEO_REPEATED_SECTION,23690,24170,Langhian,Serravallian,Langhian at 23690 repeated at 24170 below intervening younger Serravallian at 24140,out-of-place section@24500
+608114056500,2,GEO_REPEATED_SECTION,23910,24030,Langhian,Burdigalian,Langhian at 23910 repeated at 24030 below intervening older Burdigalian at 24000,
+608114056500,2,GEO_REPEATED_SECTION,24000,24210,Burdigalian,Langhian,Burdigalian at 24000 repeated at 24210 below intervening younger Langhian at 24030,
+608114057902,1,GEO_REPEATED_SECTION,25690,25720,Burdigalian,Langhian,Burdigalian at 25690 repeated at 25720 below intervening younger Langhian at 25719,reworked material@25870
+608114048200,1,GEO_REPEATED_SECTION,21090,21120,Chattian,Tortonian,Chattian at 21090 repeated at 21120 below intervening younger Tortonian at 21109,inclusion in salt@21089;jumbled (mixed) zone@21180;reworked material@21240
+608114048200,1,GEO_REPEATED_SECTION,21109,21209,Tortonian,Chattian,Tortonian at 21109 repeated at 21209 below intervening older Chattian at 21120,inclusion in salt@21089;jumbled (mixed) zone@21180;reworked material@21240
+608114048700,1,GEO_REPEATED_SECTION,26820,26880,Burdigalian,Aquitanian,Burdigalian at 26820 repeated at 26880 below intervening older Aquitanian at 26879,
+608114057500,1,GEO_REPEATED_SECTION,20150,20690,Tortonian,Messinian,Tortonian at 20150 repeated at 20690 below intervening younger Messinian at 20270,
+608114057501,1,GEO_REPEATED_SECTION,20570,21290,Messinian,Tortonian,Messinian at 20570 repeated at 21290 below intervening older Tortonian at 20750,
+608114057501,1,GEO_REPEATED_SECTION,20750,22580,Tortonian,Messinian,Tortonian at 20750 repeated at 22580 below intervening younger Messinian at 21290,
+608114037401,2,GEO_REPEATED_SECTION,15610,17110,Zanclean,Messinian,Zanclean at 15610 repeated at 17110 below intervening older Messinian at 15790,
+608114037402,1,GEO_REPEATED_SECTION,15220,16389,Zanclean,Messinian,Zanclean at 15220 repeated at 16389 below intervening older Messinian at 15880,
+608114037402,2,GEO_REPEATED_SECTION,15760,16390,Zanclean,Messinian,Zanclean at 15760 repeated at 16390 below intervening older Messinian at 15910,
+608114042803,1,GEO_REPEATED_SECTION,14350,14500,Piacenzian,Zanclean,Piacenzian at 14350 repeated at 14500 below intervening older Zanclean at 14410,
+608114042700,1,GEO_REPEATED_SECTION,28900,28990,Burdigalian,Aquitanian,Burdigalian at 28900 repeated at 28990 below intervening older Aquitanian at 28960,
+608114042700,1,GEO_REPEATED_SECTION,28960,29020,Aquitanian,Burdigalian,Aquitanian at 28960 repeated at 29020 below intervening younger Burdigalian at 28990,
+608114042704,1,GEO_REPEATED_SECTION,24960,27210,Langhian,Serravallian,Langhian at 24960 repeated at 27210 below intervening younger Serravallian at 25110,maximum flooding surface@24809
+608114064900,2,GEO_REPEATED_SECTION,22740,24510,Serravallian,Tortonian,Serravallian at 22740 repeated at 24510 below intervening younger Tortonian at 24060,unconformity@24990
+608114068500,2,GEO_REPEATED_SECTION,30540,31680,Aquitanian,Burdigalian,Aquitanian at 30540 repeated at 31680 below intervening younger Burdigalian at 31320,reworked material@30990
+608114056000,1,GEO_REPEATED_SECTION,24420,24510,Langhian,Serravallian,Langhian at 24420 repeated at 24510 below intervening younger Serravallian at 24509,
+608114056001,1,GEO_REPEATED_SECTION,27760,28330,Langhian,Serravallian,Langhian at 27760 repeated at 28330 below intervening younger Serravallian at 28270,
+608114049503,1,GEO_REPEATED_SECTION,22410,22440,Langhian,Serravallian,Langhian at 22410 repeated at 22440 below intervening younger Serravallian at 22439,
+608114051801,1,GEO_REPEATED_SECTION,23170,23440,Langhian,Serravallian,Langhian at 23170 repeated at 23440 below intervening younger Serravallian at 23439,maximum flooding surface@23280
+608114037200,1,GEO_REPEATED_SECTION,20760,20840,Serravallian,Chattian,Serravallian at 20760 repeated at 20840 below intervening older Chattian at 20820,jumbled (mixed) zone@20500;jumbled (mixed) zone@20780
+608114037200,1,GEO_REPEATED_SECTION,20820,20860,Chattian,Serravallian,Chattian at 20820 repeated at 20860 below intervening younger Serravallian at 20840,jumbled (mixed) zone@20500;jumbled (mixed) zone@20780
+608114037200,2,GEO_REPEATED_SECTION,20560,20640,Chattian,Aquitanian,Chattian at 20560 repeated at 20640 below intervening younger Aquitanian at 20620,salt stringer@20200;salt stringer@20680
+608114037200,2,GEO_REPEATED_SECTION,23520,23970,Serravallian,Langhian,Serravallian at 23520 repeated at 23970 below intervening older Langhian at 23641,out-of-place section@23640;reworked material@23790
+608114037200,2,GEO_REPEATED_SECTION,29460,30029,Chattian,Rupelian,Chattian at 29460 repeated at 30029 below intervening older Rupelian at 29640,
+608114037200,2,GEO_REPEATED_SECTION,29640,30030,Rupelian,Chattian,Rupelian at 29640 repeated at 30030 below intervening younger Chattian at 30029,
+608114037200,2,GEO_REPEATED_SECTION,30839,30867,Bartonian,Lutetian,Bartonian at 30839 repeated at 30867 below intervening older Lutetian at 30840,reworked material@31055
+608114037200,2,GEO_REPEATED_SECTION,30869,30899,Bartonian,Lutetian,Bartonian at 30869 repeated at 30899 below intervening older Lutetian at 30870,reworked material@31055
+608114030500,1,GEO_REPEATED_SECTION,8997,8999,Gelasian,Piacenzian,Gelasian at 8997 repeated at 8999 below intervening older Piacenzian at 8998,
+608114030500,1,GEO_REPEATED_SECTION,8998,9000,Piacenzian,Gelasian,Piacenzian at 8998 repeated at 9000 below intervening younger Gelasian at 8999,
+608114063000,1,GEO_REPEATED_SECTION,7519,7610,Ionian,Calabrian,Ionian at 7519 repeated at 7610 below intervening older Calabrian at 7520,
+608114063000,1,GEO_REPEATED_SECTION,7520,7940,Calabrian,Ionian,Calabrian at 7520 repeated at 7940 below intervening younger Ionian at 7610,
+608114009800,1,GEO_REPEATED_SECTION,12420,12690,Zanclean,Messinian,Zanclean at 12420 repeated at 12690 below intervening older Messinian at 12480,
+608114058004,2,GEO_REPEATED_SECTION,19410,19830,Tortonian,Serravallian,Tortonian at 19410 repeated at 19830 below intervening older Serravallian at 19680,sequence boundary@20160
+608114058004,2,GEO_REPEATED_SECTION,19680,20010,Serravallian,Tortonian,Serravallian at 19680 repeated at 20010 below intervening younger Tortonian at 19830,sequence boundary@20160
+608114058006,1,GEO_REPEATED_SECTION,22140,23790,Langhian,Tortonian,Langhian at 22140 repeated at 23790 below intervening younger Tortonian at 22310,
+608114058006,2,GEO_REPEATED_SECTION,20040,20639,Tortonian,Serravallian,Tortonian at 20040 repeated at 20639 below intervening older Serravallian at 20638,reworked material@19590
+608114058006,2,GEO_REPEATED_SECTION,20638,20640,Serravallian,Tortonian,Serravallian at 20638 repeated at 20640 below intervening younger Tortonian at 20639,
+608114059602,1,GEO_REPEATED_SECTION,18500,18680,Serravallian,Tortonian,Serravallian at 18500 repeated at 18680 below intervening younger Tortonian at 18620,reworked material@18439
+608114034901,1,GEO_REPEATED_SECTION,19680,19890,Burdigalian,Aquitanian,Burdigalian at 19680 repeated at 19890 below intervening older Aquitanian at 19860,reworked material@19889
+608114040900,1,GEO_REPEATED_SECTION,16948,16950,Messinian,Tortonian,Messinian at 16948 repeated at 16950 below intervening older Tortonian at 16949,
+608114040900,1,GEO_REPEATED_SECTION,16949,17308,Tortonian,Messinian,Tortonian at 16949 repeated at 17308 below intervening younger Messinian at 16950,
+608114054800,1,GEO_REPEATED_SECTION,9740,14899,Zanclean,Calabrian,Zanclean at 9740 repeated at 14899 below intervening younger Calabrian at 14510,
+608114059300,1,GEO_REPEATED_SECTION,14560,15039,Calabrian,Gelasian,Calabrian at 14560 repeated at 15039 below intervening older Gelasian at 14980,
+608114038100,1,GEO_REPEATED_SECTION,22440,23290,Langhian,Burdigalian,Langhian at 22440 repeated at 23290 below intervening older Burdigalian at 23050,reworked material@23080
+608114038100,1,GEO_REPEATED_SECTION,23050,23440,Burdigalian,Langhian,Burdigalian at 23050 repeated at 23440 below intervening younger Langhian at 23290,reworked material@23080
+608114035900,1,GEO_REPEATED_SECTION,16170,16740,Tortonian,Langhian,Tortonian at 16170 repeated at 16740 below intervening older Langhian at 16319,base of salt@15717;jumbled (mixed) zone@16830
+608114035900,1,GEO_REPEATED_SECTION,20940,21240,Burdigalian,Aquitanian,Burdigalian at 20940 repeated at 21240 below intervening older Aquitanian at 21060,
+608114061100,1,GEO_REPEATED_SECTION,17430,18150,Tortonian,Messinian,Tortonian at 17430 repeated at 18150 below intervening younger Messinian at 17730,
+608114061100,2,GEO_REPEATED_SECTION,17160,17280,Zanclean,Messinian,Zanclean at 17160 repeated at 17280 below intervening older Messinian at 17250,base of salt@16778;reworked material@16927;unconformity@17159
+608114061100,2,GEO_REPEATED_SECTION,17250,17310,Messinian,Zanclean,Messinian at 17250 repeated at 17310 below intervening younger Zanclean at 17280,base of salt@16778;reworked material@16927;unconformity@17159
+608114061100,2,GEO_REPEATED_SECTION,22940,23230,Burdigalian,Chattian,Burdigalian at 22940 repeated at 23230 below intervening older Chattian at 22950,fault@23229
+608114061100,3,GEO_REPEATED_SECTION,21650,22660,Langhian,Burdigalian,Langhian at 21650 repeated at 22660 below intervening older Burdigalian at 22500,
+608114061100,3,GEO_REPEATED_SECTION,22500,23110,Burdigalian,Langhian,Burdigalian at 22500 repeated at 23110 below intervening younger Langhian at 22660,
+608114063502,1,GEO_REPEATED_SECTION,28900,29230,Burdigalian,Aquitanian,Burdigalian at 28900 repeated at 29230 below intervening older Aquitanian at 29080,
+608114063502,2,GEO_REPEATED_SECTION,34770,35099,Selandian,Thanetian,Selandian at 34770 repeated at 35099 below intervening younger Thanetian at 35098,reworked material@34710
+608114063500,2,GEO_REPEATED_SECTION,26380,26800,Zanclean,Piacenzian,Zanclean at 26380 repeated at 26800 below intervening younger Piacenzian at 26470,
+608114073600,2,GEO_REPEATED_SECTION,21700,22263,Tortonian,Serravallian,Tortonian at 21700 repeated at 22263 below intervening older Serravallian at 21780,reworked material@21779
+608114073600,2,GEO_REPEATED_SECTION,22368,22370,Serravallian,Langhian,Serravallian at 22368 repeated at 22370 below intervening older Langhian at 22369,
+608114073600,2,GEO_REPEATED_SECTION,22429,22456,Burdigalian,Aquitanian,Burdigalian at 22429 repeated at 22456 below intervening older Aquitanian at 22455,
+608114038404,1,GEO_REPEATED_SECTION,19900,19989,Aquitanian,Chattian,Aquitanian at 19900 repeated at 19989 below intervening older Chattian at 19960,
+608114038404,1,GEO_REPEATED_SECTION,19960,19990,Chattian,Aquitanian,Chattian at 19960 repeated at 19990 below intervening younger Aquitanian at 19989,
+608114052501,1,GEO_REPEATED_SECTION,23389,23420,Aquitanian,Chattian,Aquitanian at 23389 repeated at 23420 below intervening older Chattian at 23390,reworked material@23150
+608114043600,1,GEO_REPEATED_SECTION,21950,22159,Chattian,Aquitanian,Chattian at 21950 repeated at 22159 below intervening younger Aquitanian at 22130,reworked material@21590
+608114043600,1,GEO_REPEATED_SECTION,25009,25020,Maastrichtian,Campanian,Maastrichtian at 25009 repeated at 25020 below intervening older Campanian at 25010,reworked material@24888
+608114053200,2,GEO_REPEATED_SECTION,27650,27860,Aquitanian,Burdigalian,Aquitanian at 27650 repeated at 27860 below intervening younger Burdigalian at 27770,
+608114052300,1,GEO_REPEATED_SECTION,10520,10640,Calabrian,Gelasian,Calabrian at 10520 repeated at 10640 below intervening older Gelasian at 10610,maximum flooding surface@10449;maximum flooding surface@10639
+608114052300,1,GEO_REPEATED_SECTION,10610,10670,Gelasian,Calabrian,Gelasian at 10610 repeated at 10670 below intervening younger Calabrian at 10640,maximum flooding surface@10449;maximum flooding surface@10639
+608114052300,1,GEO_REPEATED_SECTION,11449,11479,Piacenzian,Zanclean,Piacenzian at 11449 repeated at 11479 below intervening older Zanclean at 11450,condensed section@11839
+608114052300,1,GEO_REPEATED_SECTION,11570,11690,Zanclean,Messinian,Zanclean at 11570 repeated at 11690 below intervening older Messinian at 11600,condensed section@11839
+608114052300,1,GEO_REPEATED_SECTION,11600,11840,Messinian,Zanclean,Messinian at 11600 repeated at 11840 below intervening younger Zanclean at 11690,condensed section@11839
+608114052300,1,GEO_REPEATED_SECTION,12260,12718,Tortonian,Langhian,Tortonian at 12260 repeated at 12718 below intervening older Langhian at 12279,condensed section@11839;maximum flooding surface@12868
+608114052300,1,GEO_REPEATED_SECTION,14070,14100,Chattian,Aquitanian,Chattian at 14070 repeated at 14100 below intervening younger Aquitanian at 14099,condensed section@13949;reworked material@14009
+608114060500,1,GEO_REPEATED_SECTION,26050,26070,Serravallian,Langhian,Serravallian at 26050 repeated at 26070 below intervening older Langhian at 26060,reworked material@26049;jumbled (mixed) zone@26090;salt@26120;base of salt@26479;jumbled (mixed) zone@26480
+608114060500,1,GEO_REPEATED_SECTION,26060,26620,Langhian,Serravallian,Langhian at 26060 repeated at 26620 below intervening younger Serravallian at 26070,reworked material@26049;jumbled (mixed) zone@26090;salt@26120;base of salt@26479;jumbled (mixed) zone@26480
+608114049000,1,GEO_REPEATED_SECTION,21560,21919,Calabrian,Ionian,Calabrian at 21560 repeated at 21919 below intervening younger Ionian at 21620,reworked material@21890
+608114062400,1,GEO_REPEATED_SECTION,25410,26090,Langhian,Serravallian,Langhian at 25410 repeated at 26090 below intervening younger Serravallian at 25530,
+608114062400,1,GEO_REPEATED_SECTION,25530,26150,Serravallian,Langhian,Serravallian at 25530 repeated at 26150 below intervening older Langhian at 26090,
+608114062400,1,GEO_REPEATED_SECTION,26090,26779,Langhian,Serravallian,Langhian at 26090 repeated at 26779 below intervening younger Serravallian at 26150,reworked material@27230
+608114055300,1,GEO_REPEATED_SECTION,32469,32530,Bartonian,Lutetian,Bartonian at 32469 repeated at 32530 below intervening older Lutetian at 32470,
+608114055300,2,GEO_REPEATED_SECTION,29050,29530,Burdigalian,Aquitanian,Burdigalian at 29050 repeated at 29530 below intervening older Aquitanian at 29080,reworked material@29200
+608114055300,2,GEO_REPEATED_SECTION,29080,29650,Aquitanian,Burdigalian,Aquitanian at 29080 repeated at 29650 below intervening younger Burdigalian at 29530,reworked material@29200
+608114055300,2,GEO_REPEATED_SECTION,32920,34120,Lutetian,Ypresian,Lutetian at 32920 repeated at 34120 below intervening older Ypresian at 33400,
+608114055300,2,GEO_REPEATED_SECTION,33400,34240,Ypresian,Lutetian,Ypresian at 33400 repeated at 34240 below intervening younger Lutetian at 34120,
+177174003600,1,GEO_REPEATED_SECTION,12230,12500,Messinian,Tortonian,Messinian at 12230 repeated at 12500 below intervening older Tortonian at 12440,reworked material@11839
+177182000100,3,GEO_REPEATED_SECTION,8630,16940,Zanclean,Messinian,Zanclean at 8630 repeated at 16940 below intervening older Messinian at 13280,
+177184010800,1,GEO_REPEATED_SECTION,14970,16110,Tortonian,Messinian,Tortonian at 14970 repeated at 16110 below intervening younger Messinian at 15690,
+177184009801,1,GEO_REPEATED_SECTION,15710,16759,Tortonian,Messinian,Tortonian at 15710 repeated at 16759 below intervening younger Messinian at 15830,jumbled (mixed) zone@15621
+177184009800,1,GEO_REPEATED_SECTION,4001,6970,Ionian,Calabrian,Ionian at 4001 repeated at 6970 below intervening older Calabrian at 6550,
+177184009800,1,GEO_REPEATED_SECTION,6550,7090,Calabrian,Ionian,Calabrian at 6550 repeated at 7090 below intervening younger Ionian at 6970,
+427084004000,2,GEO_REPEATED_SECTION,10220,10730,Burdigalian,Aquitanian,Burdigalian at 10220 repeated at 10730 below intervening older Aquitanian at 10370,
+427084004000,2,GEO_REPEATED_SECTION,10370,10790,Aquitanian,Burdigalian,Aquitanian at 10370 repeated at 10790 below intervening younger Burdigalian at 10730,
+427084015300,2,GEO_REPEATED_SECTION,6100,6550,Serravallian,Langhian,Serravallian at 6100 repeated at 6550 below intervening older Langhian at 6400,
+427080009200,1,GEO_REPEATED_SECTION,6700,8180,Serravallian,Langhian,Serravallian at 6700 repeated at 8180 below intervening older Langhian at 8150,
+427080009200,1,GEO_REPEATED_SECTION,8150,8240,Langhian,Serravallian,Langhian at 8150 repeated at 8240 below intervening younger Serravallian at 8180,
+427084013000,1,GEO_REPEATED_SECTION,5170,5470,Serravallian,Langhian,Serravallian at 5170 repeated at 5470 below intervening older Langhian at 5200,
+427084013000,1,GEO_REPEATED_SECTION,5200,5800,Langhian,Serravallian,Langhian at 5200 repeated at 5800 below intervening younger Serravallian at 5470,
+427103000800,1,GEO_REPEATED_SECTION,7740,8159,Serravallian,Langhian,Serravallian at 7740 repeated at 8159 below intervening older Langhian at 7860,
+427103000800,1,GEO_REPEATED_SECTION,7860,8160,Langhian,Serravallian,Langhian at 7860 repeated at 8160 below intervening younger Serravallian at 8159,
+427104002600,2,GEO_REPEATED_SECTION,7600,8770,Serravallian,Langhian,Serravallian at 7600 repeated at 8770 below intervening older Langhian at 8680,unconformity@9008
+427104002600,2,GEO_REPEATED_SECTION,8680,8980,Langhian,Serravallian,Langhian at 8680 repeated at 8980 below intervening younger Serravallian at 8770,unconformity@9008
+427084062700,1,GEO_REPEATED_SECTION,10061,13430,Burdigalian,Langhian,Burdigalian at 10061 repeated at 13430 below intervening younger Langhian at 10390,maximum flooding surface@13580
+427084001600,1,GEO_REPEATED_SECTION,12220,12550,Aquitanian,Burdigalian,Aquitanian at 12220 repeated at 12550 below intervening younger Burdigalian at 12520,
+427084061102,1,GEO_REPEATED_SECTION,10480,12010,Langhian,Burdigalian,Langhian at 10480 repeated at 12010 below intervening older Burdigalian at 10780,reworked material@10720;reworked material@10810
+427084061102,1,GEO_REPEATED_SECTION,10780,12160,Burdigalian,Langhian,Burdigalian at 10780 repeated at 12160 below intervening younger Langhian at 12010,reworked material@10720;reworked material@10810
+427084055601,1,GEO_REPEATED_SECTION,11760,11850,Burdigalian,Langhian,Burdigalian at 11760 repeated at 11850 below intervening younger Langhian at 11820,
+427084035400,1,GEO_REPEATED_SECTION,8810,9920,Langhian,Burdigalian,Langhian at 8810 repeated at 9920 below intervening older Burdigalian at 9890,
+427084035400,1,GEO_REPEATED_SECTION,9890,11120,Burdigalian,Langhian,Burdigalian at 9890 repeated at 11120 below intervening younger Langhian at 9920,
+427084036100,2,GEO_REPEATED_SECTION,13780,14440,Langhian,Burdigalian,Langhian at 13780 repeated at 14440 below intervening older Burdigalian at 14380,
+427084056500,1,GEO_REPEATED_SECTION,10260,10920,Langhian,Burdigalian,Langhian at 10260 repeated at 10920 below intervening older Burdigalian at 10860,
+427084056500,1,GEO_REPEATED_SECTION,10860,11010,Burdigalian,Langhian,Burdigalian at 10860 repeated at 11010 below intervening younger Langhian at 10920,
+427084014000,2,GEO_REPEATED_SECTION,10830,11400,Langhian,Burdigalian,Langhian at 10830 repeated at 11400 below intervening older Burdigalian at 11160,
+427084014000,2,GEO_REPEATED_SECTION,11160,11700,Burdigalian,Langhian,Burdigalian at 11160 repeated at 11700 below intervening younger Langhian at 11400,
+427084012600,2,GEO_REPEATED_SECTION,4360,5170,Zanclean,Piacenzian,Zanclean at 4360 repeated at 5170 below intervening younger Piacenzian at 4660,
+427084012600,2,GEO_REPEATED_SECTION,11740,12400,Serravallian,Langhian,Serravallian at 11740 repeated at 12400 below intervening older Langhian at 11920,
+427084062600,1,GEO_REPEATED_SECTION,6090,6178,Piacenzian,Zanclean,Piacenzian at 6090 repeated at 6178 below intervening older Zanclean at 6120,
+427084062600,1,GEO_REPEATED_SECTION,6120,6179,Zanclean,Piacenzian,Zanclean at 6120 repeated at 6179 below intervening younger Piacenzian at 6178,
+427084062600,1,GEO_REPEATED_SECTION,7440,8069,Messinian,Tortonian,Messinian at 7440 repeated at 8069 below intervening older Tortonian at 7830,
+427084062600,1,GEO_REPEATED_SECTION,21419,21479,Bartonian,Lutetian,Bartonian at 21419 repeated at 21479 below intervening older Lutetian at 21420,salt@21150;base of salt@21300;jumbled (mixed) zone@21719
+427084062600,1,GEO_REPEATED_SECTION,22320,22710,Rupelian,Chattian,Rupelian at 22320 repeated at 22710 below intervening younger Chattian at 22650,jumbled (mixed) zone@22079
+427084062600,1,GEO_REPEATED_SECTION,25290,25347,Bartonian,Lutetian,Bartonian at 25290 repeated at 25347 below intervening older Lutetian at 25320,
+427104014700,1,GEO_REPEATED_SECTION,11070,11698,Langhian,Serravallian,Langhian at 11070 repeated at 11698 below intervening younger Serravallian at 11697,
+427104003100,2,GEO_REPEATED_SECTION,4430,4759,Gelasian,Piacenzian,Gelasian at 4430 repeated at 4759 below intervening older Piacenzian at 4640,
+427103000601,2,GEO_REPEATED_SECTION,7370,7429,Gelasian,Piacenzian,Gelasian at 7370 repeated at 7429 below intervening older Piacenzian at 7400,
+427103000601,2,GEO_REPEATED_SECTION,7400,7430,Piacenzian,Gelasian,Piacenzian at 7400 repeated at 7430 below intervening younger Gelasian at 7429,
+427114017900,2,GEO_REPEATED_SECTION,7650,10120,Piacenzian,Zanclean,Piacenzian at 7650 repeated at 10120 below intervening older Zanclean at 7980,
+427114017900,2,GEO_REPEATED_SECTION,7980,10300,Zanclean,Piacenzian,Zanclean at 7980 repeated at 10300 below intervening younger Piacenzian at 10120,
+427114025400,1,GEO_REPEATED_SECTION,4970,6350,Calabrian,Gelasian,Calabrian at 4970 repeated at 6350 below intervening older Gelasian at 6260,
+427114025400,1,GEO_REPEATED_SECTION,6260,6710,Gelasian,Calabrian,Gelasian at 6260 repeated at 6710 below intervening younger Calabrian at 6350,
+427094115802,1,GEO_REPEATED_SECTION,12880,13030,Tortonian,Messinian,Tortonian at 12880 repeated at 13030 below intervening younger Messinian at 12910,
+427094003300,1,GEO_REPEATED_SECTION,3240,8520,Calabrian,Gelasian,Calabrian at 3240 repeated at 8520 below intervening older Gelasian at 4200,
+427094024400,1,GEO_REPEATED_SECTION,7110,8490,Zanclean,Piacenzian,Zanclean at 7110 repeated at 8490 below intervening younger Piacenzian at 7140,unconformity@8489
+427094026300,1,GEO_REPEATED_SECTION,6360,7110,Piacenzian,Zanclean,Piacenzian at 6360 repeated at 7110 below intervening older Zanclean at 6390,
+427094026300,1,GEO_REPEATED_SECTION,6390,7650,Zanclean,Piacenzian,Zanclean at 6390 repeated at 7650 below intervening younger Piacenzian at 7110,
+427094040200,2,GEO_REPEATED_SECTION,6610,7778,Gelasian,Piacenzian,Gelasian at 6610 repeated at 7778 below intervening older Piacenzian at 7120,
+427094038900,2,GEO_REPEATED_SECTION,10920,11368,Gelasian,Piacenzian,Gelasian at 10920 repeated at 11368 below intervening older Piacenzian at 11367,
+427094038900,2,GEO_REPEATED_SECTION,11367,11369,Piacenzian,Gelasian,Piacenzian at 11367 repeated at 11369 below intervening younger Gelasian at 11368,
+427094105200,1,GEO_REPEATED_SECTION,6040,7600,Calabrian,Ionian,Calabrian at 6040 repeated at 7600 below intervening younger Ionian at 6601,
+427094105200,1,GEO_REPEATED_SECTION,13779,13810,Calabrian,Gelasian,Calabrian at 13779 repeated at 13810 below intervening older Gelasian at 13780,
+427094105200,1,GEO_REPEATED_SECTION,13780,14170,Gelasian,Calabrian,Gelasian at 13780 repeated at 14170 below intervening younger Calabrian at 13810,
+427094027170,2,GEO_REPEATED_SECTION,3570,4200,Ionian,Calabrian,Ionian at 3570 repeated at 4200 below intervening older Calabrian at 3750,
+427094027170,2,GEO_REPEATED_SECTION,3750,4500,Calabrian,Ionian,Calabrian at 3750 repeated at 4500 below intervening younger Ionian at 4200,
+427094105600,2,GEO_REPEATED_SECTION,8750,9430,Calabrian,Gelasian,Calabrian at 8750 repeated at 9430 below intervening older Gelasian at 9170,reworked material@9171;reworked material@9460
+427094105600,2,GEO_REPEATED_SECTION,9170,9461,Gelasian,Calabrian,Gelasian at 9170 repeated at 9461 below intervening younger Calabrian at 9430,reworked material@9171;reworked material@9460
+427094105600,2,GEO_REPEATED_SECTION,9430,9520,Calabrian,Gelasian,Calabrian at 9430 repeated at 9520 below intervening older Gelasian at 9461,reworked material@9171;reworked material@9460
+608084004100,1,GEO_REPEATED_SECTION,26386,26569,Chattian,Rupelian,Chattian at 26386 repeated at 26569 below intervening older Rupelian at 26420,reworked material@26540
+608084004100,1,GEO_REPEATED_SECTION,26420,26570,Rupelian,Chattian,Rupelian at 26420 repeated at 26570 below intervening younger Chattian at 26569,reworked material@26540
+608084004100,1,GEO_REPEATED_SECTION,27829,27980,Bartonian,Lutetian,Bartonian at 27829 repeated at 27980 below intervening older Lutetian at 27830,
+608084004100,1,GEO_REPEATED_SECTION,28069,28100,Bartonian,Lutetian,Bartonian at 28069 repeated at 28100 below intervening older Lutetian at 28070,
+608084004100,1,GEO_REPEATED_SECTION,28070,28130,Lutetian,Bartonian,Lutetian at 28070 repeated at 28130 below intervening younger Bartonian at 28100,
+608084004100,1,GEO_REPEATED_SECTION,28620,29160,Thanetian,Ypresian,Thanetian at 28620 repeated at 29160 below intervening younger Ypresian at 28950,
+608084004100,1,GEO_REPEATED_SECTION,29340,29550,Thanetian,Ypresian,Thanetian at 29340 repeated at 29550 below intervening younger Ypresian at 29490,
+608084003400,1,GEO_REPEATED_SECTION,26400,26457,Bartonian,Lutetian,Bartonian at 26400 repeated at 26457 below intervening older Lutetian at 26430,
+608084003400,1,GEO_REPEATED_SECTION,26640,26668,Ypresian,Lutetian,Ypresian at 26640 repeated at 26668 below intervening younger Lutetian at 26667,
+608084003400,1,GEO_REPEATED_SECTION,27360,27455,Ypresian,Thanetian,Ypresian at 27360 repeated at 27455 below intervening older Thanetian at 27425,
+608084003401,1,GEO_REPEATED_SECTION,26480,26510,Lutetian,Bartonian,Lutetian at 26480 repeated at 26510 below intervening younger Bartonian at 26509,
+608084003401,1,GEO_REPEATED_SECTION,26650,26679,Ypresian,Lutetian,Ypresian at 26650 repeated at 26679 below intervening younger Lutetian at 26678,
+608084003404,1,GEO_REPEATED_SECTION,28579,28980,Thanetian,Selandian,Thanetian at 28579 repeated at 28980 below intervening older Selandian at 28580,
+608084003404,1,GEO_REPEATED_SECTION,28580,29250,Selandian,Thanetian,Selandian at 28580 repeated at 29250 below intervening younger Thanetian at 28980,
+608084005400,2,GEO_REPEATED_SECTION,16710,19500,Maastrichtian,Thanetian,Maastrichtian at 16710 repeated at 19500 below intervening younger Thanetian at 19380,
+608084001500,2,GEO_REPEATED_SECTION,29250,30530,Thanetian,Selandian,Thanetian at 29250 repeated at 30530 below intervening older Selandian at 29820,
+608084001500,2,GEO_REPEATED_SECTION,29820,30990,Selandian,Thanetian,Selandian at 29820 repeated at 30990 below intervening younger Thanetian at 30530,
+608084001500,4,GEO_REPEATED_SECTION,27480,27540,Bartonian,Lutetian,Bartonian at 27480 repeated at 27540 below intervening older Lutetian at 27510,
+608084001500,4,GEO_REPEATED_SECTION,27510,27629,Lutetian,Bartonian,Lutetian at 27510 repeated at 27629 below intervening younger Bartonian at 27540,
+608084005701,1,GEO_REPEATED_SECTION,31240,32260,Chattian,Rupelian,Chattian at 31240 repeated at 32260 below intervening older Rupelian at 31360,jumbled (mixed) zone@31239
+608084005701,1,GEO_REPEATED_SECTION,31360,32440,Rupelian,Chattian,Rupelian at 31360 repeated at 32440 below intervening younger Chattian at 32260,jumbled (mixed) zone@31239
+608084004800,1,GEO_REPEATED_SECTION,27610,27670,Lutetian,Bartonian,Lutetian at 27610 repeated at 27670 below intervening younger Bartonian at 27640,unconformity@27576
+608084003500,2,GEO_REPEATED_SECTION,27350,27560,Rupelian,Chattian,Rupelian at 27350 repeated at 27560 below intervening younger Chattian at 27470,jumbled (mixed) zone@26850;jumbled (mixed) zone@27679
+608084001200,1,GEO_REPEATED_SECTION,25240,26349,Aquitanian,Chattian,Aquitanian at 25240 repeated at 26349 below intervening older Chattian at 25294,
+608084001700,1,GEO_REPEATED_SECTION,26050,26464,Rupelian,Chattian,Rupelian at 26050 repeated at 26464 below intervening younger Chattian at 26463,
+608084001700,1,GEO_REPEATED_SECTION,29199,29230,Bartonian,Lutetian,Bartonian at 29199 repeated at 29230 below intervening older Lutetian at 29200,
+608084001101,1,GEO_REPEATED_SECTION,25650,26280,Burdigalian,Aquitanian,Burdigalian at 25650 repeated at 26280 below intervening older Aquitanian at 26040,
+608084001101,1,GEO_REPEATED_SECTION,26040,26630,Aquitanian,Burdigalian,Aquitanian at 26040 repeated at 26630 below intervening younger Burdigalian at 26280,
+608084001101,1,GEO_REPEATED_SECTION,26960,27170,Chattian,Rupelian,Chattian at 26960 repeated at 27170 below intervening older Rupelian at 27080,reworked material@27290
+608084001101,1,GEO_REPEATED_SECTION,27080,27230,Rupelian,Chattian,Rupelian at 27080 repeated at 27230 below intervening younger Chattian at 27170,reworked material@27290
+608084001101,1,GEO_REPEATED_SECTION,29269,29300,Lutetian,Ypresian,Lutetian at 29269 repeated at 29300 below intervening older Ypresian at 29270,unconformity@29055
+608084001101,1,GEO_REPEATED_SECTION,29270,29330,Ypresian,Lutetian,Ypresian at 29270 repeated at 29330 below intervening younger Lutetian at 29300,unconformity@29055
+608084002700,1,GEO_REPEATED_SECTION,28450,29169,Rupelian,Chattian,Rupelian at 28450 repeated at 29169 below intervening younger Chattian at 28570,reworked material@29319
+608084002700,1,GEO_REPEATED_SECTION,31170,31739,Ypresian,Thanetian,Ypresian at 31170 repeated at 31739 below intervening older Thanetian at 31650,
+608084002700,1,GEO_REPEATED_SECTION,31650,31740,Thanetian,Ypresian,Thanetian at 31650 repeated at 31740 below intervening younger Ypresian at 31739,
+608084002700,2,GEO_REPEATED_SECTION,28450,29170,Rupelian,Chattian,Rupelian at 28450 repeated at 29170 below intervening younger Chattian at 28900,reworked material@29288;reworked material@29588
+608084002700,2,GEO_REPEATED_SECTION,30700,30789,Lutetian,Bartonian,Lutetian at 30700 repeated at 30789 below intervening younger Bartonian at 30760,
+608084002700,2,GEO_REPEATED_SECTION,31220,31740,Ypresian,Thanetian,Ypresian at 31220 repeated at 31740 below intervening older Thanetian at 31650,
+608084002701,1,GEO_REPEATED_SECTION,32120,32180,Thanetian,Ypresian,Thanetian at 32120 repeated at 32180 below intervening younger Ypresian at 32150,
+608084002701,1,GEO_REPEATED_SECTION,32150,32480,Ypresian,Thanetian,Ypresian at 32150 repeated at 32480 below intervening older Thanetian at 32180,
+608084002701,1,GEO_REPEATED_SECTION,32180,32540,Thanetian,Ypresian,Thanetian at 32180 repeated at 32540 below intervening younger Ypresian at 32480,
+608084002701,1,GEO_REPEATED_SECTION,33170,33530,Thanetian,Selandian,Thanetian at 33170 repeated at 33530 below intervening older Selandian at 33510,
+608084005000,1,GEO_REPEATED_SECTION,25885,27100,Priabonian,Rupelian,Priabonian at 25885 repeated at 27100 below intervening younger Rupelian at 26860,
+608084005000,1,GEO_REPEATED_SECTION,28000,29895,Ypresian,Thanetian,Ypresian at 28000 repeated at 29895 below intervening older Thanetian at 28570,
+608084005000,2,GEO_REPEATED_SECTION,20329,20650,Serravallian,Langhian,Serravallian at 20329 repeated at 20650 below intervening older Langhian at 20330,jumbled (mixed) zone@20255;jumbled (mixed) zone@20290
+608084005000,2,GEO_REPEATED_SECTION,20330,20740,Langhian,Serravallian,Langhian at 20330 repeated at 20740 below intervening younger Serravallian at 20650,jumbled (mixed) zone@20255;jumbled (mixed) zone@20290
+608084005000,2,GEO_REPEATED_SECTION,28570,28609,Ypresian,Thanetian,Ypresian at 28570 repeated at 28609 below intervening older Thanetian at 28600,
+608084005000,2,GEO_REPEATED_SECTION,28600,29170,Thanetian,Ypresian,Thanetian at 28600 repeated at 29170 below intervening younger Ypresian at 28609,
+608084005000,2,GEO_REPEATED_SECTION,29170,29895,Thanetian,Selandian,Thanetian at 29170 repeated at 29895 below intervening older Selandian at 29770,
+608084005000,2,GEO_REPEATED_SECTION,29770,30490,Selandian,Thanetian,Selandian at 29770 repeated at 30490 below intervening younger Thanetian at 29895,
+608084001900,1,GEO_REPEATED_SECTION,10889,11100,Gelasian,Piacenzian,Gelasian at 10889 repeated at 11100 below intervening older Piacenzian at 10890,
+608084001900,1,GEO_REPEATED_SECTION,10890,11129,Piacenzian,Gelasian,Piacenzian at 10890 repeated at 11129 below intervening younger Gelasian at 11100,
+608084000400,2,GEO_REPEATED_SECTION,9510,9750,Gelasian,Zanclean,Gelasian at 9510 repeated at 9750 below intervening older Zanclean at 9690,reworked material@9570
+608084000400,2,GEO_REPEATED_SECTION,9930,10110,Piacenzian,Zanclean,Piacenzian at 9930 repeated at 10110 below intervening older Zanclean at 10050,reworked material@9570
+608084000400,2,GEO_REPEATED_SECTION,10050,10170,Zanclean,Piacenzian,Zanclean at 10050 repeated at 10170 below intervening younger Piacenzian at 10110,reworked material@9570
+608084000402,1,GEO_REPEATED_SECTION,22560,22800,Langhian,Burdigalian,Langhian at 22560 repeated at 22800 below intervening older Burdigalian at 22740,jumbled (mixed) zone@22323;reworked material@22980
+608084000402,1,GEO_REPEATED_SECTION,28200,28421,Priabonian,Rupelian,Priabonian at 28200 repeated at 28421 below intervening younger Rupelian at 28420,
+608084000402,2,GEO_REPEATED_SECTION,26429,26820,Chattian,Rupelian,Chattian at 26429 repeated at 26820 below intervening older Rupelian at 26430,
+608084001300,3,GEO_REPEATED_SECTION,18808,18820,Ypresian,Lutetian,Ypresian at 18808 repeated at 18820 below intervening younger Lutetian at 18819,jumbled (mixed) zone@18970
+608084004301,1,GEO_REPEATED_SECTION,26900,27140,Chattian,Rupelian,Chattian at 26900 repeated at 27140 below intervening older Rupelian at 26930,
+608084005101,1,GEO_REPEATED_SECTION,23730,24060,Langhian,Serravallian,Langhian at 23730 repeated at 24060 below intervening younger Serravallian at 24059,fault@23300;sequence boundary@24417
+608084005103,1,GEO_REPEATED_SECTION,25910,26390,Aquitanian,Burdigalian,Aquitanian at 25910 repeated at 26390 below intervening younger Burdigalian at 26240,fault@25669
+608084002600,1,GEO_REPEATED_SECTION,25589,25980,Chattian,Rupelian,Chattian at 25589 repeated at 25980 below intervening older Rupelian at 25590,
+608084002600,1,GEO_REPEATED_SECTION,25590,26069,Rupelian,Chattian,Rupelian at 25590 repeated at 26069 below intervening younger Chattian at 25980,
+608084002200,1,GEO_REPEATED_SECTION,28589,28620,Bartonian,Lutetian,Bartonian at 28589 repeated at 28620 below intervening older Lutetian at 28590,
+608084002200,2,GEO_REPEATED_SECTION,24239,24300,Langhian,Burdigalian,Langhian at 24239 repeated at 24300 below intervening older Burdigalian at 24240,unconformity@24569
+608084002200,2,GEO_REPEATED_SECTION,24240,24390,Burdigalian,Langhian,Burdigalian at 24240 repeated at 24390 below intervening younger Langhian at 24300,unconformity@24569
+608084002900,1,GEO_REPEATED_SECTION,11440,11980,Chattian,Rupelian,Chattian at 11440 repeated at 11980 below intervening older Rupelian at 11680,
+608084002900,1,GEO_REPEATED_SECTION,11680,14470,Rupelian,Chattian,Rupelian at 11680 repeated at 14470 below intervening younger Chattian at 11980,
+608084005301,2,GEO_REPEATED_SECTION,28429,28910,Ypresian,Thanetian,Ypresian at 28429 repeated at 28910 below intervening older Thanetian at 28430,
+608084005301,2,GEO_REPEATED_SECTION,28430,29089,Thanetian,Ypresian,Thanetian at 28430 repeated at 29089 below intervening younger Ypresian at 28910,
+608084004701,1,GEO_REPEATED_SECTION,13670,13819,Lutetian,Ypresian,Lutetian at 13670 repeated at 13819 below intervening older Ypresian at 13730,
+608084004701,1,GEO_REPEATED_SECTION,13730,13820,Ypresian,Lutetian,Ypresian at 13730 repeated at 13820 below intervening younger Lutetian at 13819,
+608084004701,2,GEO_REPEATED_SECTION,19270,19610,Zanclean,Messinian,Zanclean at 19270 repeated at 19610 below intervening older Messinian at 19520,base of salt@19194;jumbled (mixed) zone@19195;reworked material@19460;reworked material@19880
+608084003102,1,GEO_REPEATED_SECTION,17599,17627,Chattian,Rupelian,Chattian at 17599 repeated at 17627 below intervening older Rupelian at 17600,jumbled (mixed) zone@17540
+608084003102,1,GEO_REPEATED_SECTION,18049,18110,Maastrichtian,Santonian,Maastrichtian at 18049 repeated at 18110 below intervening older Santonian at 18050,jumbled (mixed) zone@18440
+608084003102,1,GEO_REPEATED_SECTION,18050,18200,Santonian,Maastrichtian,Santonian at 18050 repeated at 18200 below intervening younger Maastrichtian at 18110,jumbled (mixed) zone@18440
+608084003102,1,GEO_REPEATED_SECTION,18200,18378,Santonian,Coniacian,Santonian at 18200 repeated at 18378 below intervening older Coniacian at 18320,jumbled (mixed) zone@18440
+608084002000,1,GEO_REPEATED_SECTION,16849,16880,Piacenzian,Zanclean,Piacenzian at 16849 repeated at 16880 below intervening older Zanclean at 16850,base of salt@16640
+608084002000,1,GEO_REPEATED_SECTION,16850,18170,Zanclean,Piacenzian,Zanclean at 16850 repeated at 18170 below intervening younger Piacenzian at 16880,base of salt@16640
+608084002001,1,GEO_REPEATED_SECTION,17199,17380,Piacenzian,Zanclean,Piacenzian at 17199 repeated at 17380 below intervening older Zanclean at 17200,
+608084002001,1,GEO_REPEATED_SECTION,17200,17980,Zanclean,Piacenzian,Zanclean at 17200 repeated at 17980 below intervening younger Piacenzian at 17380,
+608084002400,1,GEO_REPEATED_SECTION,11110,11198,Coniacian,Turonian,Coniacian at 11110 repeated at 11198 below intervening older Turonian at 11140,
+608084002400,1,GEO_REPEATED_SECTION,11140,11199,Turonian,Coniacian,Turonian at 11140 repeated at 11199 below intervening younger Coniacian at 11198,
+608084005600,1,GEO_REPEATED_SECTION,16559,16710,Piacenzian,Zanclean,Piacenzian at 16559 repeated at 16710 below intervening older Zanclean at 16560,jumbled (mixed) zone@16291;jumbled (mixed) zone@16590
+608084005601,1,GEO_REPEATED_SECTION,16539,16660,Piacenzian,Zanclean,Piacenzian at 16539 repeated at 16660 below intervening older Zanclean at 16540,jumbled (mixed) zone@16331;jumbled (mixed) zone@16630;jumbled (mixed) zone@16970
+608084003300,2,GEO_REPEATED_SECTION,11185,11270,Coniacian,Santonian,Coniacian at 11185 repeated at 11270 below intervening younger Santonian at 11240,
+608084003200,1,GEO_REPEATED_SECTION,20290,21459,Piacenzian,Zanclean,Piacenzian at 20290 repeated at 21459 below intervening older Zanclean at 21370,unconformity@21450
+608084003200,1,GEO_REPEATED_SECTION,21370,21460,Zanclean,Piacenzian,Zanclean at 21370 repeated at 21460 below intervening younger Piacenzian at 21459,unconformity@21450
+608084000600,1,GEO_REPEATED_SECTION,22830,22918,Burdigalian,Aquitanian,Burdigalian at 22830 repeated at 22918 below intervening older Aquitanian at 22890,
+608084000600,1,GEO_REPEATED_SECTION,22890,22919,Aquitanian,Burdigalian,Aquitanian at 22890 repeated at 22919 below intervening younger Burdigalian at 22918,
+608084001802,1,GEO_REPEATED_SECTION,16800,17610,Calabrian,Gelasian,Calabrian at 16800 repeated at 17610 below intervening older Gelasian at 17490,jumbled (mixed) zone@16441
+608084001802,1,GEO_REPEATED_SECTION,17490,18570,Gelasian,Calabrian,Gelasian at 17490 repeated at 18570 below intervening younger Calabrian at 17610,
+608084001802,1,GEO_REPEATED_SECTION,18750,19140,Gelasian,Piacenzian,Gelasian at 18750 repeated at 19140 below intervening older Piacenzian at 19050,
+608084002500,1,GEO_REPEATED_SECTION,10800,10830,Maastrichtian,Campanian,Maastrichtian at 10800 repeated at 10830 below intervening older Campanian at 10829,
+608084002500,1,GEO_REPEATED_SECTION,11760,11850,Albian,Cenomanian,Albian at 11760 repeated at 11850 below intervening younger Cenomanian at 11849,salt@12300
+608084002501,1,GEO_REPEATED_SECTION,17299,17360,Piacenzian,Zanclean,Piacenzian at 17299 repeated at 17360 below intervening older Zanclean at 17300,jumbled (mixed) zone@17689
+608084004200,1,GEO_REPEATED_SECTION,17680,18190,Piacenzian,Gelasian,Piacenzian at 17680 repeated at 18190 below intervening younger Gelasian at 18189,jumbled (mixed) zone@17280;reworked material@17620;reworked material@18670
+608084001400,1,GEO_REPEATED_SECTION,14380,17019,Gelasian,Calabrian,Gelasian at 14380 repeated at 17019 below intervening younger Calabrian at 15100,maximum flooding surface@17048
+608244000900,1,GEO_REPEATED_SECTION,12570,13345,Calabrian,Gelasian,Calabrian at 12570 repeated at 13345 below intervening older Gelasian at 13320,maximum flooding surface@13319;maximum flooding surface@13374
+608244000900,1,GEO_REPEATED_SECTION,13320,13346,Gelasian,Calabrian,Gelasian at 13320 repeated at 13346 below intervening younger Calabrian at 13345,maximum flooding surface@13319;maximum flooding surface@13374
+608244001500,1,GEO_REPEATED_SECTION,15289,15357,Gelasian,Piacenzian,Gelasian at 15289 repeated at 15357 below intervening older Piacenzian at 15290,
+608244001500,1,GEO_REPEATED_SECTION,15290,15358,Piacenzian,Gelasian,Piacenzian at 15290 repeated at 15358 below intervening younger Gelasian at 15357,
+608244001000,1,GEO_REPEATED_SECTION,16740,16770,Langhian,Serravallian,Langhian at 16740 repeated at 16770 below intervening younger Serravallian at 16769,jumbled (mixed) zone@16350;unconformity@16679;maximum flooding surface@16705;maximum flooding surface@16768;sequence boundary@17100;maximum flooding surface@17160
+608244000301,1,GEO_REPEATED_SECTION,16990,17920,Tortonian,Messinian,Tortonian at 16990 repeated at 17920 below intervening younger Messinian at 17890,reworked material@17950;reworked material@18220
+608244000301,3,GEO_REPEATED_SECTION,20109,20320,Langhian,Aquitanian,Langhian at 20109 repeated at 20320 below intervening older Aquitanian at 20110,
+608244000301,3,GEO_REPEATED_SECTION,22530,22609,Thanetian,Danian,Thanetian at 22530 repeated at 22609 below intervening older Danian at 22550,
+608244000301,3,GEO_REPEATED_SECTION,22550,22610,Danian,Thanetian,Danian at 22550 repeated at 22610 below intervening younger Thanetian at 22609,
+608244000600,2,GEO_REPEATED_SECTION,16130,16400,Messinian,Tortonian,Messinian at 16130 repeated at 16400 below intervening older Tortonian at 16249,
+608174126900,1,GEO_REPEATED_SECTION,12130,12430,Tortonian,Messinian,Tortonian at 12130 repeated at 12430 below intervening younger Messinian at 12280,
+608174131000,1,GEO_REPEATED_SECTION,12860,13610,Tortonian,Serravallian,Tortonian at 12860 repeated at 13610 below intervening older Serravallian at 13460,
+608174131000,1,GEO_REPEATED_SECTION,13460,13760,Serravallian,Tortonian,Serravallian at 13460 repeated at 13760 below intervening younger Tortonian at 13610,
+608174145400,1,GEO_REPEATED_SECTION,18639,18668,Selandian,Danian,Selandian at 18639 repeated at 18668 below intervening older Danian at 18640,condensed section@18606
+608174145400,1,GEO_REPEATED_SECTION,18640,18669,Danian,Selandian,Danian at 18640 repeated at 18669 below intervening younger Selandian at 18668,condensed section@18606
+608174145400,1,GEO_REPEATED_SECTION,19130,19180,Turonian,Coniacian,Turonian at 19130 repeated at 19180 below intervening younger Coniacian at 19160,
+608174053900,1,GEO_REPEATED_SECTION,7670,7789,Messinian,Zanclean,Messinian at 7670 repeated at 7789 below intervening younger Zanclean at 7730,
+608174053500,1,GEO_REPEATED_SECTION,10103,10340,Messinian,Tortonian,Messinian at 10103 repeated at 10340 below intervening older Tortonian at 10104,
+608174053500,1,GEO_REPEATED_SECTION,10104,10400,Tortonian,Messinian,Tortonian at 10104 repeated at 10400 below intervening younger Messinian at 10340,
+608174029300,3,GEO_REPEATED_SECTION,4360,6490,Zanclean,Piacenzian,Zanclean at 4360 repeated at 6490 below intervening younger Piacenzian at 5230,reworked material@4359
+608174035200,1,GEO_REPEATED_SECTION,4100,4190,Gelasian,Piacenzian,Gelasian at 4100 repeated at 4190 below intervening older Piacenzian at 4160,
+608174035200,1,GEO_REPEATED_SECTION,4160,4640,Piacenzian,Gelasian,Piacenzian at 4160 repeated at 4640 below intervening younger Gelasian at 4190,
+608174035200,1,GEO_REPEATED_SECTION,4640,5240,Piacenzian,Zanclean,Piacenzian at 4640 repeated at 5240 below intervening older Zanclean at 5150,
+608174002400,1,GEO_REPEATED_SECTION,4810,10270,Piacenzian,Zanclean,Piacenzian at 4810 repeated at 10270 below intervening older Zanclean at 5470,
+608174002400,1,GEO_REPEATED_SECTION,5470,10569,Zanclean,Piacenzian,Zanclean at 5470 repeated at 10569 below intervening younger Piacenzian at 10270,
+608174129600,1,GEO_REPEATED_SECTION,15000,15540,Tortonian,Serravallian,Tortonian at 15000 repeated at 15540 below intervening older Serravallian at 15510,maximum flooding surface@15180
+608174129600,1,GEO_REPEATED_SECTION,15510,16260,Serravallian,Tortonian,Serravallian at 15510 repeated at 16260 below intervening younger Tortonian at 15540,maximum flooding surface@15180;maximum flooding surface@16259;maximum flooding surface@16649
+608174084700,2,GEO_REPEATED_SECTION,10010,11420,Messinian,Tortonian,Messinian at 10010 repeated at 11420 below intervening older Tortonian at 10310,
+608174084700,2,GEO_REPEATED_SECTION,10310,11870,Tortonian,Messinian,Tortonian at 10310 repeated at 11870 below intervening younger Messinian at 11420,
+608174131900,1,GEO_REPEATED_SECTION,9260,9740,Messinian,Tortonian,Messinian at 9260 repeated at 9740 below intervening older Tortonian at 9710,
+608174131900,1,GEO_REPEATED_SECTION,13110,14160,Serravallian,Tortonian,Serravallian at 13110 repeated at 14160 below intervening younger Tortonian at 13740,
+608174000000,1,GEO_REPEATED_SECTION,5130,6690,Gelasian,Piacenzian,Gelasian at 5130 repeated at 6690 below intervening older Piacenzian at 5550,
+608174000000,1,GEO_REPEATED_SECTION,5550,7830,Piacenzian,Gelasian,Piacenzian at 5550 repeated at 7830 below intervening younger Gelasian at 6690,
+608174126100,1,GEO_REPEATED_SECTION,10170,11250,Tortonian,Messinian,Tortonian at 10170 repeated at 11250 below intervening younger Messinian at 10470,
+608174091000,1,GEO_REPEATED_SECTION,13790,14510,Tortonian,Serravallian,Tortonian at 13790 repeated at 14510 below intervening older Serravallian at 14240,
+608174096600,1,GEO_REPEATED_SECTION,5371,8190,Zanclean,Piacenzian,Zanclean at 5371 repeated at 8190 below intervening younger Piacenzian at 5400,
+608174087001,3,GEO_REPEATED_SECTION,10940,11900,Messinian,Tortonian,Messinian at 10940 repeated at 11900 below intervening older Tortonian at 11540,base of salt@10821;reworked material@11899
+608174085602,1,GEO_REPEATED_SECTION,9390,10410,Messinian,Tortonian,Messinian at 9390 repeated at 10410 below intervening older Tortonian at 9476,
+608174101800,1,GEO_REPEATED_SECTION,9300,9480,Messinian,Tortonian,Messinian at 9300 repeated at 9480 below intervening older Tortonian at 9390,
+608174101800,1,GEO_REPEATED_SECTION,9390,9720,Tortonian,Messinian,Tortonian at 9390 repeated at 9720 below intervening younger Messinian at 9480,
+608174124500,1,GEO_REPEATED_SECTION,11640,12418,Tortonian,Messinian,Tortonian at 11640 repeated at 12418 below intervening younger Messinian at 11880,
+608174124500,1,GEO_REPEATED_SECTION,14460,16288,Tortonian,Serravallian,Tortonian at 14460 repeated at 16288 below intervening older Serravallian at 15780,reworked material@14280
+608174124500,1,GEO_REPEATED_SECTION,18690,18719,Serravallian,Langhian,Serravallian at 18690 repeated at 18719 below intervening older Langhian at 18718,
+608174124500,1,GEO_REPEATED_SECTION,18718,18720,Langhian,Serravallian,Langhian at 18718 repeated at 18720 below intervening younger Serravallian at 18719,
+608174125700,1,GEO_REPEATED_SECTION,9960,11340,Tortonian,Messinian,Tortonian at 9960 repeated at 11340 below intervening younger Messinian at 10770,
+608174007100,2,GEO_REPEATED_SECTION,6800,9440,Piacenzian,Gelasian,Piacenzian at 6800 repeated at 9440 below intervening younger Gelasian at 7190,
+608174057600,2,GEO_REPEATED_SECTION,6850,7780,Serravallian,Langhian,Serravallian at 6850 repeated at 7780 below intervening older Langhian at 7690,
+608174050900,3,GEO_REPEATED_SECTION,6790,9960,Messinian,Tortonian,Messinian at 6790 repeated at 9960 below intervening older Tortonian at 9780,salt@7103;base of salt@9779;out-of-place section@9840;out-of-place section@10020
+608174054301,1,GEO_REPEATED_SECTION,11790,13139,Messinian,Tortonian,Messinian at 11790 repeated at 13139 below intervening older Tortonian at 11850,
+608174054301,2,GEO_REPEATED_SECTION,10530,11250,Zanclean,Messinian,Zanclean at 10530 repeated at 11250 below intervening older Messinian at 11010,
+608174054301,2,GEO_REPEATED_SECTION,11010,11790,Messinian,Zanclean,Messinian at 11010 repeated at 11790 below intervening younger Zanclean at 11250,
+608174054302,2,GEO_REPEATED_SECTION,13350,15120,Messinian,Tortonian,Messinian at 13350 repeated at 15120 below intervening older Tortonian at 14130,
+608174054302,4,GEO_REPEATED_SECTION,12930,13290,Zanclean,Messinian,Zanclean at 12930 repeated at 13290 below intervening older Messinian at 13110,
+608174083300,2,GEO_REPEATED_SECTION,6000,6480,Zanclean,Messinian,Zanclean at 6000 repeated at 6480 below intervening older Messinian at 6360,
+608174083300,2,GEO_REPEATED_SECTION,6360,6540,Messinian,Zanclean,Messinian at 6360 repeated at 6540 below intervening younger Zanclean at 6480,
+608174087500,1,GEO_REPEATED_SECTION,10500,11100,Tortonian,Messinian,Tortonian at 10500 repeated at 11100 below intervening younger Messinian at 10590,
+608174000100,1,GEO_REPEATED_SECTION,2790,3465,Ionian,Calabrian,Ionian at 2790 repeated at 3465 below intervening older Calabrian at 3105,
+608174000100,1,GEO_REPEATED_SECTION,3105,5355,Calabrian,Ionian,Calabrian at 3105 repeated at 5355 below intervening younger Ionian at 3465,
+608174132600,1,GEO_REPEATED_SECTION,10023,10080,Tortonian,Messinian,Tortonian at 10023 repeated at 10080 below intervening younger Messinian at 10050,
+608174022400,2,GEO_REPEATED_SECTION,9910,13030,Messinian,Tortonian,Messinian at 9910 repeated at 13030 below intervening older Tortonian at 11350,
+608174138900,1,GEO_REPEATED_SECTION,11800,12007,Tortonian,Messinian,Tortonian at 11800 repeated at 12007 below intervening younger Messinian at 12006,
+608174117200,1,GEO_REPEATED_SECTION,11260,11650,Tortonian,Messinian,Tortonian at 11260 repeated at 11650 below intervening younger Messinian at 11290,
+608174117200,1,GEO_REPEATED_SECTION,17609,17639,Bartonian,Lutetian,Bartonian at 17609 repeated at 17639 below intervening older Lutetian at 17610,
+608174117200,1,GEO_REPEATED_SECTION,17610,17640,Lutetian,Bartonian,Lutetian at 17610 repeated at 17640 below intervening younger Bartonian at 17639,
+608174117200,1,GEO_REPEATED_SECTION,17819,17876,Thanetian,Selandian,Thanetian at 17819 repeated at 17876 below intervening older Selandian at 17820,
+608174117200,1,GEO_REPEATED_SECTION,17820,17877,Selandian,Thanetian,Selandian at 17820 repeated at 17877 below intervening younger Thanetian at 17876,
+608174117200,1,GEO_REPEATED_SECTION,18210,18420,Cenomanian,Albian,Cenomanian at 18210 repeated at 18420 below intervening older Albian at 18270,
+608174117200,1,GEO_REPEATED_SECTION,18270,18750,Albian,Cenomanian,Albian at 18270 repeated at 18750 below intervening younger Cenomanian at 18420,
+608174117200,4,GEO_REPEATED_SECTION,17759,17789,Ypresian,Thanetian,Ypresian at 17759 repeated at 17789 below intervening older Thanetian at 17760,condensed section@17488;unconformity@17516;unconformity@17518;unconformity@17994;condensed section@17995
+608174117200,4,GEO_REPEATED_SECTION,17819,17878,Thanetian,Selandian,Thanetian at 17819 repeated at 17878 below intervening older Selandian at 17820,condensed section@17488;unconformity@17516;unconformity@17518;unconformity@17994;condensed section@17995
+608174117200,4,GEO_REPEATED_SECTION,22680,23140,Tithonian,Kimmeridgian,Tithonian at 22680 repeated at 23140 below intervening older Kimmeridgian at 23120,
+608174036102,2,GEO_REPEATED_SECTION,7230,7470,Gelasian,Piacenzian,Gelasian at 7230 repeated at 7470 below intervening older Piacenzian at 7380,
+608174036102,2,GEO_REPEATED_SECTION,7380,7590,Piacenzian,Gelasian,Piacenzian at 7380 repeated at 7590 below intervening younger Gelasian at 7470,
+608174032901,1,GEO_REPEATED_SECTION,4860,5970,Calabrian,Gelasian,Calabrian at 4860 repeated at 5970 below intervening older Gelasian at 5790,
+608174120300,1,GEO_REPEATED_SECTION,11290,11470,Tortonian,Messinian,Tortonian at 11290 repeated at 11470 below intervening younger Messinian at 11469,
+608174140300,2,GEO_REPEATED_SECTION,21890,22330,Langhian,Burdigalian,Langhian at 21890 repeated at 22330 below intervening older Burdigalian at 22300,
+608174140300,2,GEO_REPEATED_SECTION,23459,23489,Thanetian,Selandian,Thanetian at 23459 repeated at 23489 below intervening older Selandian at 23460,
+608174140300,2,GEO_REPEATED_SECTION,23460,23490,Selandian,Thanetian,Selandian at 23460 repeated at 23490 below intervening younger Thanetian at 23489,
+608174140300,2,GEO_REPEATED_SECTION,23669,23685,Campanian,Santonian,Campanian at 23669 repeated at 23685 below intervening older Santonian at 23670,
+608174140300,2,GEO_REPEATED_SECTION,23670,23715,Santonian,Campanian,Santonian at 23670 repeated at 23715 below intervening younger Campanian at 23685,
+608174140300,2,GEO_REPEATED_SECTION,23804,23833,Albian,Aptian,Albian at 23804 repeated at 23833 below intervening older Aptian at 23805,
+608174140300,2,GEO_REPEATED_SECTION,23805,23834,Aptian,Albian,Aptian at 23805 repeated at 23834 below intervening younger Albian at 23833,
+608174026500,6,GEO_REPEATED_SECTION,10450,12880,Piacenzian,Zanclean,Piacenzian at 10450 repeated at 12880 below intervening older Zanclean at 10780,
+608174026500,6,GEO_REPEATED_SECTION,10780,12910,Zanclean,Piacenzian,Zanclean at 10780 repeated at 12910 below intervening younger Piacenzian at 12880,
+608174058500,1,GEO_REPEATED_SECTION,10020,10410,Zanclean,Piacenzian,Zanclean at 10020 repeated at 10410 below intervening younger Piacenzian at 10050,
+608174129000,1,GEO_REPEATED_SECTION,16200,16860,Serravallian,Langhian,Serravallian at 16200 repeated at 16860 below intervening older Langhian at 16859,
+608174129000,1,GEO_REPEATED_SECTION,16859,16890,Langhian,Serravallian,Langhian at 16859 repeated at 16890 below intervening younger Serravallian at 16860,
+608174116200,1,GEO_REPEATED_SECTION,18910,18936,Langhian,Serravallian,Langhian at 18910 repeated at 18936 below intervening younger Serravallian at 18935,maximum flooding surface@18934
+608174118400,1,GEO_REPEATED_SECTION,11390,11570,Tortonian,Messinian,Tortonian at 11390 repeated at 11570 below intervening younger Messinian at 11420,
+608174118401,1,GEO_REPEATED_SECTION,17850,18700,Serravallian,Langhian,Serravallian at 17850 repeated at 18700 below intervening older Langhian at 18699,unconformity@18698
+608174118401,1,GEO_REPEATED_SECTION,18699,18808,Langhian,Serravallian,Langhian at 18699 repeated at 18808 below intervening younger Serravallian at 18700,unconformity@18698
+608174128000,2,GEO_REPEATED_SECTION,23680,24020,Kimmeridgian,Oxfordian,Kimmeridgian at 23680 repeated at 24020 below intervening older Oxfordian at 23980,
+608174113900,1,GEO_REPEATED_SECTION,7539,7570,Gelasian,Calabrian,Gelasian at 7539 repeated at 7570 below intervening younger Calabrian at 7540,sequence boundary@7420;maximum flooding surface@7477;maximum flooding surface@7569;maximum flooding surface@7629;maximum flooding surface@7839
+608174113900,1,GEO_REPEATED_SECTION,7750,7870,Piacenzian,Zanclean,Piacenzian at 7750 repeated at 7870 below intervening older Zanclean at 7840,sequence boundary@7420;maximum flooding surface@7477;maximum flooding surface@7569;maximum flooding surface@7629;maximum flooding surface@7839
+608174113900,1,GEO_REPEATED_SECTION,7840,8680,Zanclean,Piacenzian,Zanclean at 7840 repeated at 8680 below intervening younger Piacenzian at 7870,sequence boundary@7420;maximum flooding surface@7477;maximum flooding surface@7569;maximum flooding surface@7629;maximum flooding surface@7839;sequence boundary@8500;maximum flooding surface@8560
+608174084600,2,GEO_REPEATED_SECTION,8529,8550,Piacenzian,Zanclean,Piacenzian at 8529 repeated at 8550 below intervening older Zanclean at 8530,
+608174081001,1,GEO_REPEATED_SECTION,14090,16430,Messinian,Tortonian,Messinian at 14090 repeated at 16430 below intervening older Tortonian at 16370,
+608174081001,1,GEO_REPEATED_SECTION,16370,16880,Tortonian,Messinian,Tortonian at 16370 repeated at 16880 below intervening younger Messinian at 16430,
+608174086300,1,GEO_REPEATED_SECTION,15240,16070,Tortonian,Messinian,Tortonian at 15240 repeated at 16070 below intervening younger Messinian at 15650,
+608174094001,1,GEO_REPEATED_SECTION,20030,20850,Serravallian,Burdigalian,Serravallian at 20030 repeated at 20850 below intervening older Burdigalian at 20410,
+608174111601,1,GEO_REPEATED_SECTION,15340,15790,Tortonian,Serravallian,Tortonian at 15340 repeated at 15790 below intervening older Serravallian at 15460,reworked material@14980;reworked material@16180
+608174111601,1,GEO_REPEATED_SECTION,15460,16568,Serravallian,Tortonian,Serravallian at 15460 repeated at 16568 below intervening younger Tortonian at 15790,reworked material@14980;reworked material@16180;unconformity@16567
+608174131800,1,GEO_REPEATED_SECTION,22530,22650,Campanian,Santonian,Campanian at 22530 repeated at 22650 below intervening older Santonian at 22620,
+608174131800,1,GEO_REPEATED_SECTION,24360,25410,Albian,Aptian,Albian at 24360 repeated at 25410 below intervening older Aptian at 25290,reworked material@24359
+608174131800,1,GEO_REPEATED_SECTION,25290,25439,Aptian,Albian,Aptian at 25290 repeated at 25439 below intervening younger Albian at 25410,
+608174131800,2,GEO_REPEATED_SECTION,22620,22950,Santonian,Coniacian,Santonian at 22620 repeated at 22950 below intervening older Coniacian at 22650,
+608174094900,1,GEO_REPEATED_SECTION,6449,6477,Gelasian,Piacenzian,Gelasian at 6449 repeated at 6477 below intervening older Piacenzian at 6450,reworked material@6900
+608174057100,1,GEO_REPEATED_SECTION,11350,11590,Zanclean,Messinian,Zanclean at 11350 repeated at 11590 below intervening older Messinian at 11380,
+608174057100,1,GEO_REPEATED_SECTION,11380,12160,Messinian,Zanclean,Messinian at 11380 repeated at 12160 below intervening younger Zanclean at 11590,
+608174136802,1,GEO_REPEATED_SECTION,23460,24510,Albian,Cenomanian,Albian at 23460 repeated at 24510 below intervening younger Cenomanian at 23970,
+608174136802,1,GEO_REPEATED_SECTION,24570,24840,Albian,Aptian,Albian at 24570 repeated at 24840 below intervening older Aptian at 24720,
+608174136802,1,GEO_REPEATED_SECTION,26940,27060,Valanginian,Hauterivian,Valanginian at 26940 repeated at 27060 below intervening younger Hauterivian at 26970,
+608174053600,2,GEO_REPEATED_SECTION,10140,11100,Zanclean,Messinian,Zanclean at 10140 repeated at 11100 below intervening older Messinian at 10920,
+608174053600,2,GEO_REPEATED_SECTION,10920,13020,Messinian,Zanclean,Messinian at 10920 repeated at 13020 below intervening younger Zanclean at 11100,
+608174130700,1,GEO_REPEATED_SECTION,12420,12790,Tortonian,Messinian,Tortonian at 12420 repeated at 12790 below intervening younger Messinian at 12450,
+608174128500,1,GEO_REPEATED_SECTION,11389,11420,Messinian,Tortonian,Messinian at 11389 repeated at 11420 below intervening older Tortonian at 11390,
+608174128500,1,GEO_REPEATED_SECTION,11390,11480,Tortonian,Messinian,Tortonian at 11390 repeated at 11480 below intervening younger Messinian at 11420,
+608174123300,1,GEO_REPEATED_SECTION,10540,10630,Piacenzian,Zanclean,Piacenzian at 10540 repeated at 10630 below intervening older Zanclean at 10629,
+608174122000,1,GEO_REPEATED_SECTION,11819,11849,Zanclean,Messinian,Zanclean at 11819 repeated at 11849 below intervening older Messinian at 11820,
+608174141700,1,GEO_REPEATED_SECTION,20924,20938,Campanian,Santonian,Campanian at 20924 repeated at 20938 below intervening older Santonian at 20925,
+608174141700,1,GEO_REPEATED_SECTION,21810,21930,Albian,Aptian,Albian at 21810 repeated at 21930 below intervening older Aptian at 21929,
+608174141700,1,GEO_REPEATED_SECTION,21929,22095,Aptian,Albian,Aptian at 21929 repeated at 22095 below intervening younger Albian at 21930,
+608174122100,1,GEO_REPEATED_SECTION,22679,23370,Langhian,Serravallian,Langhian at 22679 repeated at 23370 below intervening younger Serravallian at 22680,jumbled (mixed) zone@22521;reworked material@23500
+608174121401,1,GEO_REPEATED_SECTION,23229,25040,Serravallian,Langhian,Serravallian at 23229 repeated at 25040 below intervening older Langhian at 23230,
+608174121401,1,GEO_REPEATED_SECTION,23230,25670,Langhian,Serravallian,Langhian at 23230 repeated at 25670 below intervening younger Serravallian at 25040,
+608174107900,1,GEO_REPEATED_SECTION,8009,8130,Piacenzian,Zanclean,Piacenzian at 8009 repeated at 8130 below intervening older Zanclean at 8010,
+608174107900,1,GEO_REPEATED_SECTION,8010,8160,Zanclean,Piacenzian,Zanclean at 8010 repeated at 8160 below intervening younger Piacenzian at 8130,
+608174107902,1,GEO_REPEATED_SECTION,24060,24240,Langhian,Serravallian,Langhian at 24060 repeated at 24240 below intervening younger Serravallian at 24150,reworked material@24690
+608174089400,1,GEO_REPEATED_SECTION,7551,7750,Zanclean,Piacenzian,Zanclean at 7551 repeated at 7750 below intervening younger Piacenzian at 7749,
+608174089400,5,GEO_REPEATED_SECTION,8868,14060,Tortonian,Serravallian,Tortonian at 8868 repeated at 14060 below intervening older Serravallian at 8869,salt@8870;base of salt@14040
+608174102600,2,GEO_REPEATED_SECTION,9630,10380,Piacenzian,Zanclean,Piacenzian at 9630 repeated at 10380 below intervening older Zanclean at 10260,
+608174102600,2,GEO_REPEATED_SECTION,10260,10830,Zanclean,Piacenzian,Zanclean at 10260 repeated at 10830 below intervening younger Piacenzian at 10380,
+608174103701,2,GEO_REPEATED_SECTION,20940,22950,Serravallian,Langhian,Serravallian at 20940 repeated at 22950 below intervening older Langhian at 22830,
+608174103701,2,GEO_REPEATED_SECTION,22830,23739,Langhian,Serravallian,Langhian at 22830 repeated at 23739 below intervening younger Serravallian at 22950,
+608174105802,1,GEO_REPEATED_SECTION,24840,25528,Chattian,Langhian,Chattian at 24840 repeated at 25528 below intervening younger Langhian at 25230,out-of-place section@24838;out-of-place section@25527;out-of-place section@25559
+608174112002,1,GEO_REPEATED_SECTION,23999,24030,Serravallian,Langhian,Serravallian at 23999 repeated at 24030 below intervening older Langhian at 24000,out-of-place section@23760;reworked material@23790;reworked material@23940
+608174109701,1,GEO_REPEATED_SECTION,18720,18930,Serravallian,Langhian,Serravallian at 18720 repeated at 18930 below intervening older Langhian at 18870,
+608174026200,2,GEO_REPEATED_SECTION,8939,8969,Gelasian,Piacenzian,Gelasian at 8939 repeated at 8969 below intervening older Piacenzian at 8940,
+608174058700,3,GEO_REPEATED_SECTION,15780,16530,Messinian,Tortonian,Messinian at 15780 repeated at 16530 below intervening older Tortonian at 16050,
+608174139500,1,GEO_REPEATED_SECTION,25870,26320,Serravallian,Tortonian,Serravallian at 25870 repeated at 26320 below intervening younger Tortonian at 26170,reworked material@26200
+608174088200,2,GEO_REPEATED_SECTION,13660,14680,Messinian,Tortonian,Messinian at 13660 repeated at 14680 below intervening older Tortonian at 14140,
+608174088700,1,GEO_REPEATED_SECTION,10500,10800,Piacenzian,Zanclean,Piacenzian at 10500 repeated at 10800 below intervening older Zanclean at 10740,
+608174088700,1,GEO_REPEATED_SECTION,10740,12120,Zanclean,Piacenzian,Zanclean at 10740 repeated at 12120 below intervening younger Piacenzian at 10800,
+608174092100,2,GEO_REPEATED_SECTION,10550,11930,Piacenzian,Zanclean,Piacenzian at 10550 repeated at 11930 below intervening older Zanclean at 11630,
+608174092100,2,GEO_REPEATED_SECTION,11630,12230,Zanclean,Piacenzian,Zanclean at 11630 repeated at 12230 below intervening younger Piacenzian at 11930,
+608174112102,1,GEO_REPEATED_SECTION,20100,20608,Serravallian,Langhian,Serravallian at 20100 repeated at 20608 below intervening older Langhian at 20380,
+608174088400,1,GEO_REPEATED_SECTION,15780,15900,Serravallian,Tortonian,Serravallian at 15780 repeated at 15900 below intervening younger Tortonian at 15899,
+608174127002,1,GEO_REPEATED_SECTION,19300,21920,Serravallian,Langhian,Serravallian at 19300 repeated at 21920 below intervening older Langhian at 19840,reworked material@19570
+608174099300,1,GEO_REPEATED_SECTION,16230,17160,Serravallian,Gelasian,Serravallian at 16230 repeated at 17160 below intervening younger Gelasian at 16860,
+608174113800,1,GEO_REPEATED_SECTION,21780,22260,Serravallian,Langhian,Serravallian at 21780 repeated at 22260 below intervening older Langhian at 22020,reworked material@22620
+608174112200,1,GEO_REPEATED_SECTION,21150,21420,Langhian,Serravallian,Langhian at 21150 repeated at 21420 below intervening younger Serravallian at 21180,reworked material@21360;reworked material@21450
+608174098600,1,GEO_REPEATED_SECTION,17820,18930,Tortonian,Serravallian,Tortonian at 17820 repeated at 18930 below intervening older Serravallian at 18138,
+608174098600,1,GEO_REPEATED_SECTION,18138,19110,Serravallian,Tortonian,Serravallian at 18138 repeated at 19110 below intervening younger Tortonian at 18930,
+608174101100,1,GEO_REPEATED_SECTION,21460,22660,Serravallian,Langhian,Serravallian at 21460 repeated at 22660 below intervening older Langhian at 22540,
+608174101100,1,GEO_REPEATED_SECTION,22540,23010,Langhian,Serravallian,Langhian at 22540 repeated at 23010 below intervening younger Serravallian at 22660,
+608174131501,1,GEO_REPEATED_SECTION,21150,21960,Tortonian,Serravallian,Tortonian at 21150 repeated at 21960 below intervening older Serravallian at 21930,
+608174131502,1,GEO_REPEATED_SECTION,21720,22110,Tortonian,Serravallian,Tortonian at 21720 repeated at 22110 below intervening older Serravallian at 21870,
+608174131502,1,GEO_REPEATED_SECTION,21870,22380,Serravallian,Tortonian,Serravallian at 21870 repeated at 22380 below intervening younger Tortonian at 22110,
+608174099001,1,GEO_REPEATED_SECTION,13990,15400,Tortonian,Messinian,Tortonian at 13990 repeated at 15400 below intervening younger Messinian at 14200,maximum flooding surface@15009
+608174099002,1,GEO_REPEATED_SECTION,14621,15370,Tortonian,Messinian,Tortonian at 14621 repeated at 15370 below intervening younger Messinian at 14770,
+608174129800,1,GEO_REPEATED_SECTION,32910,33550,Tortonian,Serravallian,Tortonian at 32910 repeated at 33550 below intervening older Serravallian at 33430,reworked material@33429;reworked material@33909
+608174129800,1,GEO_REPEATED_SECTION,33550,34330,Tortonian,Serravallian,Tortonian at 33550 repeated at 34330 below intervening older Serravallian at 33910,reworked material@33429;reworked material@33909
+608174130200,1,GEO_REPEATED_SECTION,22850,26420,Serravallian,Langhian,Serravallian at 22850 repeated at 26420 below intervening older Langhian at 25430,
+608174130200,1,GEO_REPEATED_SECTION,25430,26450,Langhian,Serravallian,Langhian at 25430 repeated at 26450 below intervening younger Serravallian at 26420,
+608174020700,2,GEO_REPEATED_SECTION,7460,7550,Calabrian,Gelasian,Calabrian at 7460 repeated at 7550 below intervening older Gelasian at 7509,
+608174101901,1,GEO_REPEATED_SECTION,18140,18770,Langhian,Serravallian,Langhian at 18140 repeated at 18770 below intervening younger Serravallian at 18670,salt@17931;base of salt@18139
+608174112801,1,GEO_REPEATED_SECTION,26981,28220,Langhian,Serravallian,Langhian at 26981 repeated at 28220 below intervening younger Serravallian at 28130,
+608174112801,2,GEO_REPEATED_SECTION,27379,27500,Langhian,Burdigalian,Langhian at 27379 repeated at 27500 below intervening older Burdigalian at 27380,
+608174112801,2,GEO_REPEATED_SECTION,27380,27980,Burdigalian,Langhian,Burdigalian at 27380 repeated at 27980 below intervening younger Langhian at 27500,
+608174126402,1,GEO_REPEATED_SECTION,24362,24760,Tortonian,Langhian,Tortonian at 24362 repeated at 24760 below intervening older Langhian at 24670,base of salt@24361
+608174087800,2,GEO_REPEATED_SECTION,12880,15990,Messinian,Tortonian,Messinian at 12880 repeated at 15990 below intervening older Tortonian at 14680,
+608174087800,2,GEO_REPEATED_SECTION,14680,16080,Tortonian,Messinian,Tortonian at 14680 repeated at 16080 below intervening younger Messinian at 15990,
+608174087807,1,GEO_REPEATED_SECTION,16521,17600,Tortonian,Messinian,Tortonian at 16521 repeated at 17600 below intervening younger Messinian at 17360,
+608174082001,2,GEO_REPEATED_SECTION,14670,15269,Tortonian,Messinian,Tortonian at 14670 repeated at 15269 below intervening younger Messinian at 14940,
+608174082003,2,GEO_REPEATED_SECTION,21430,21640,Serravallian,Tortonian,Serravallian at 21430 repeated at 21640 below intervening younger Tortonian at 21460,
+608174115303,1,GEO_REPEATED_SECTION,16320,17940,Tortonian,Messinian,Tortonian at 16320 repeated at 17940 below intervening younger Messinian at 16410,
+608174082401,1,GEO_REPEATED_SECTION,16720,17380,Messinian,Tortonian,Messinian at 16720 repeated at 17380 below intervening older Tortonian at 16900,
+608174082401,1,GEO_REPEATED_SECTION,16900,17890,Tortonian,Messinian,Tortonian at 16900 repeated at 17890 below intervening younger Messinian at 17380,
+608174131401,2,GEO_REPEATED_SECTION,32370,32670,Burdigalian,Aquitanian,Burdigalian at 32370 repeated at 32670 below intervening older Aquitanian at 32640,
+608174128700,1,GEO_REPEATED_SECTION,24230,25010,Serravallian,Tortonian,Serravallian at 24230 repeated at 25010 below intervening younger Tortonian at 24260,out-of-place section@23990;out-of-place section@25280
+608174128702,1,GEO_REPEATED_SECTION,30870,31400,Burdigalian,Langhian,Burdigalian at 30870 repeated at 31400 below intervening younger Langhian at 31380,reworked material@30660;reworked material@30869
+608174125200,1,GEO_REPEATED_SECTION,24340,25330,Serravallian,Langhian,Serravallian at 24340 repeated at 25330 below intervening older Langhian at 25180,
+608174125200,1,GEO_REPEATED_SECTION,25180,26410,Langhian,Serravallian,Langhian at 25180 repeated at 26410 below intervening younger Serravallian at 25330,
+608174125200,1,GEO_REPEATED_SECTION,31330,31970,Burdigalian,Langhian,Burdigalian at 31330 repeated at 31970 below intervening younger Langhian at 31470,out-of-place section@31360
+608174114900,1,GEO_REPEATED_SECTION,15370,16000,Messinian,Tortonian,Messinian at 15370 repeated at 16000 below intervening older Tortonian at 15670,base of salt@15129;out-of-place section@15130
+608174114900,1,GEO_REPEATED_SECTION,15670,16090,Tortonian,Messinian,Tortonian at 15670 repeated at 16090 below intervening younger Messinian at 16000,
+608174114900,1,GEO_REPEATED_SECTION,21240,21839,Serravallian,Messinian,Serravallian at 21240 repeated at 21839 below intervening younger Messinian at 21838,
+608174114900,1,GEO_REPEATED_SECTION,26970,28320,Langhian,Burdigalian,Langhian at 26970 repeated at 28320 below intervening older Burdigalian at 28080,reworked material@28200
+608174114900,1,GEO_REPEATED_SECTION,28080,29340,Burdigalian,Langhian,Burdigalian at 28080 repeated at 29340 below intervening younger Langhian at 28320,reworked material@28200
+608174118801,1,GEO_REPEATED_SECTION,23840,26790,Langhian,Serravallian,Langhian at 23840 repeated at 26790 below intervening younger Serravallian at 24790,
+608174037900,3,GEO_REPEATED_SECTION,8640,9810,Calabrian,Ionian,Calabrian at 8640 repeated at 9810 below intervening younger Ionian at 9360,
+608174115401,1,GEO_REPEATED_SECTION,14539,14569,Tortonian,Messinian,Tortonian at 14539 repeated at 14569 below intervening younger Messinian at 14540,maximum flooding surface@14538
+608174146500,3,GEO_REPEATED_SECTION,35249,35310,Burdigalian,Aquitanian,Burdigalian at 35249 repeated at 35310 below intervening older Aquitanian at 35250,
+608174126700,1,GEO_REPEATED_SECTION,28259,28289,Aquitanian,Chattian,Aquitanian at 28259 repeated at 28289 below intervening older Chattian at 28260,unconformity@28559
+608174116500,1,GEO_REPEATED_SECTION,12700,12759,Piacenzian,Gelasian,Piacenzian at 12700 repeated at 12759 below intervening younger Gelasian at 12730,
+608174116501,1,GEO_REPEATED_SECTION,28170,30480,Langhian,Burdigalian,Langhian at 28170 repeated at 30480 below intervening older Burdigalian at 29160,
+608174116501,1,GEO_REPEATED_SECTION,29160,30960,Burdigalian,Langhian,Burdigalian at 29160 repeated at 30960 below intervening younger Langhian at 30480,
+608174118500,1,GEO_REPEATED_SECTION,10398,10999,Calabrian,Gelasian,Calabrian at 10398 repeated at 10999 below intervening older Gelasian at 10400,out-of-place section@10399
+608174118500,1,GEO_REPEATED_SECTION,10400,11000,Gelasian,Calabrian,Gelasian at 10400 repeated at 11000 below intervening younger Calabrian at 10999,out-of-place section@10399
+608174085700,3,GEO_REPEATED_SECTION,14330,14600,Zanclean,Piacenzian,Zanclean at 14330 repeated at 14600 below intervening younger Piacenzian at 14350,jumbled (mixed) zone@14030
+427034003200,2,GEO_REPEATED_SECTION,12390,12480,Burdigalian,Aquitanian,Burdigalian at 12390 repeated at 12480 below intervening older Aquitanian at 12450,
+427034018700,3,GEO_REPEATED_SECTION,11630,12620,Aquitanian,Burdigalian,Aquitanian at 11630 repeated at 12620 below intervening younger Burdigalian at 12230,
+427034007700,2,GEO_REPEATED_SECTION,6630,6930,Burdigalian,Serravallian,Burdigalian at 6630 repeated at 6930 below intervening younger Serravallian at 6840,
+608154002900,1,GEO_REPEATED_SECTION,7010,7430,Maastrichtian,Campanian,Maastrichtian at 7010 repeated at 7430 below intervening older Campanian at 7130,
+608154007000,2,GEO_REPEATED_SECTION,6380,6529,Danian,Thanetian,Danian at 6380 repeated at 6529 below intervening younger Thanetian at 6528,
+608154007000,2,GEO_REPEATED_SECTION,17360,17780,Berriasian,Tithonian,Berriasian at 17360 repeated at 17780 below intervening older Tithonian at 17510,
+608154007000,2,GEO_REPEATED_SECTION,17510,17960,Tithonian,Berriasian,Tithonian at 17510 repeated at 17960 below intervening younger Berriasian at 17780,
+608154007000,2,GEO_REPEATED_SECTION,17990,18440,Tithonian,Berriasian,Tithonian at 17990 repeated at 18440 below intervening younger Berriasian at 18260,
+608154007000,2,GEO_REPEATED_SECTION,21370,22290,Tithonian,Oxfordian,Tithonian at 21370 repeated at 22290 below intervening older Oxfordian at 22230,reworked material@22350;salt@22498
+608154007000,2,GEO_REPEATED_SECTION,22230,22380,Oxfordian,Tithonian,Oxfordian at 22230 repeated at 22380 below intervening younger Tithonian at 22290,reworked material@22350;salt@22498
+608154001700,2,GEO_REPEATED_SECTION,3610,3939,Chattian,Aquitanian,Chattian at 3610 repeated at 3939 below intervening younger Aquitanian at 3760,reworked material@3609
+177254072601,1,GEO_REPEATED_SECTION,18639,18669,Bartonian,Lutetian,Bartonian at 18639 repeated at 18669 below intervening older Lutetian at 18640,reworked material@18610
+177254084402,1,GEO_REPEATED_SECTION,11902,12500,Tortonian,Serravallian,Tortonian at 11902 repeated at 12500 below intervening older Serravallian at 12470,sequence boundary@12410;maximum flooding surface@12469
+177254084402,1,GEO_REPEATED_SECTION,12470,13430,Serravallian,Tortonian,Serravallian at 12470 repeated at 13430 below intervening younger Tortonian at 12500,sequence boundary@12410;maximum flooding surface@12469;sequence boundary@13280;maximum flooding surface@13400
+177242000700,1,GEO_REPEATED_SECTION,11030,11360,Danian,Ypresian,Danian at 11030 repeated at 11360 below intervening younger Ypresian at 11300,
+177244081300,1,GEO_REPEATED_SECTION,11850,11910,Langhian,Serravallian,Langhian at 11850 repeated at 11910 below intervening younger Serravallian at 11909,unconformity@11849
+177244084701,1,GEO_REPEATED_SECTION,9820,10540,Tortonian,Serravallian,Tortonian at 9820 repeated at 10540 below intervening older Serravallian at 10390,
+177244084701,1,GEO_REPEATED_SECTION,10390,11740,Serravallian,Tortonian,Serravallian at 10390 repeated at 11740 below intervening younger Tortonian at 10540,
+177244084701,1,GEO_REPEATED_SECTION,13600,14019,Langhian,Priabonian,Langhian at 13600 repeated at 14019 below intervening older Priabonian at 13710,
+177244084701,1,GEO_REPEATED_SECTION,14019,14050,Langhian,Burdigalian,Langhian at 14019 repeated at 14050 below intervening older Burdigalian at 14020,
+177244084701,2,GEO_REPEATED_SECTION,13420,14020,Langhian,Burdigalian,Langhian at 13420 repeated at 14020 below intervening older Burdigalian at 13720,
+177244084701,2,GEO_REPEATED_SECTION,13720,14289,Burdigalian,Langhian,Burdigalian at 13720 repeated at 14289 below intervening younger Langhian at 14020,
+177244070600,1,GEO_REPEATED_SECTION,8360,8600,Serravallian,Langhian,Serravallian at 8360 repeated at 8600 below intervening older Langhian at 8570,unconformity@8358
+177244070600,1,GEO_REPEATED_SECTION,8570,8867,Langhian,Serravallian,Langhian at 8570 repeated at 8867 below intervening younger Serravallian at 8600,unconformity@8358
+177244082200,2,GEO_REPEATED_SECTION,7890,8159,Tortonian,Serravallian,Tortonian at 7890 repeated at 8159 below intervening older Serravallian at 7920,reworked material@8520
+177244043100,2,GEO_REPEATED_SECTION,2170,2259,Piacenzian,Zanclean,Piacenzian at 2170 repeated at 2259 below intervening older Zanclean at 2200,
+177244043100,2,GEO_REPEATED_SECTION,2200,2260,Zanclean,Piacenzian,Zanclean at 2200 repeated at 2260 below intervening younger Piacenzian at 2259,
+177244040800,2,GEO_REPEATED_SECTION,8874,8896,Maastrichtian,Campanian,Maastrichtian at 8874 repeated at 8896 below intervening older Campanian at 8875,
+177244005800,1,GEO_REPEATED_SECTION,5116,5556,Messinian,Tortonian,Messinian at 5116 repeated at 5556 below intervening older Tortonian at 5512,
+177244005200,1,GEO_REPEATED_SECTION,13889,14070,Maastrichtian,Campanian,Maastrichtian at 13889 repeated at 14070 below intervening older Campanian at 13890,reworked material@13569;reworked material@13650;reworked material@14540
+177244005200,1,GEO_REPEATED_SECTION,14300,14368,Santonian,Coniacian,Santonian at 14300 repeated at 14368 below intervening older Coniacian at 14367,reworked material@14540
+177244097600,1,GEO_REPEATED_SECTION,11770,12610,Tortonian,Serravallian,Tortonian at 11770 repeated at 12610 below intervening older Serravallian at 12580,
+177244097600,1,GEO_REPEATED_SECTION,12580,12730,Serravallian,Tortonian,Serravallian at 12580 repeated at 12730 below intervening younger Tortonian at 12610,
+177244085700,2,GEO_REPEATED_SECTION,11570,11720,Tortonian,Serravallian,Tortonian at 11570 repeated at 11720 below intervening older Serravallian at 11690,
+177244005900,1,GEO_REPEATED_SECTION,13041,13227,Tortonian,Serravallian,Tortonian at 13041 repeated at 13227 below intervening older Serravallian at 13103,
+177244077701,1,GEO_REPEATED_SECTION,13050,13590,Serravallian,Langhian,Serravallian at 13050 repeated at 13590 below intervening older Langhian at 13230,
+177244097001,1,GEO_REPEATED_SECTION,18240,18270,Ypresian,Bartonian,Ypresian at 18240 repeated at 18270 below intervening younger Bartonian at 18269,jumbled (mixed) zone@18418
+177240000500,1,GEO_REPEATED_SECTION,7290,7559,Tortonian,Messinian,Tortonian at 7290 repeated at 7559 below intervening younger Messinian at 7410,
+427024002270,1,GEO_REPEATED_SECTION,5400,5550,Langhian,Burdigalian,Langhian at 5400 repeated at 5550 below intervening older Burdigalian at 5520,
+427024002270,1,GEO_REPEATED_SECTION,5520,6210,Burdigalian,Langhian,Burdigalian at 5520 repeated at 6210 below intervening younger Langhian at 5550,
+427024002600,1,GEO_REPEATED_SECTION,7980,8340,Burdigalian,Aquitanian,Burdigalian at 7980 repeated at 8340 below intervening older Aquitanian at 8130,
+427024002600,1,GEO_REPEATED_SECTION,8130,8570,Aquitanian,Burdigalian,Aquitanian at 8130 repeated at 8570 below intervening younger Burdigalian at 8340,
+427024000400,2,GEO_REPEATED_SECTION,7380,8130,Burdigalian,Aquitanian,Burdigalian at 7380 repeated at 8130 below intervening older Aquitanian at 7470,
+427024000400,2,GEO_REPEATED_SECTION,7470,8190,Aquitanian,Burdigalian,Aquitanian at 7470 repeated at 8190 below intervening younger Burdigalian at 8130,
+427024008970,2,GEO_REPEATED_SECTION,6500,6948,Burdigalian,Aquitanian,Burdigalian at 6500 repeated at 6948 below intervening older Aquitanian at 6620,
+427024008970,2,GEO_REPEATED_SECTION,6620,6949,Aquitanian,Burdigalian,Aquitanian at 6620 repeated at 6949 below intervening younger Burdigalian at 6948,
+427124004200,1,GEO_REPEATED_SECTION,5640,6150,Langhian,Serravallian,Langhian at 5640 repeated at 6150 below intervening younger Serravallian at 5859,
+608354000100,3,GEO_REPEATED_SECTION,6810,7380,Santonian,Coniacian,Santonian at 6810 repeated at 7380 below intervening older Coniacian at 7170,
+608354000100,5,GEO_REPEATED_SECTION,13440,13650,Tithonian,Berriasian,Tithonian at 13440 repeated at 13650 below intervening younger Berriasian at 13630,
+608354000100,7,GEO_REPEATED_SECTION,13440,13650,Tithonian,Berriasian,Tithonian at 13440 repeated at 13650 below intervening younger Berriasian at 13630,
+608024000300,1,GEO_REPEATED_SECTION,4080,4530,Messinian,Tortonian,Messinian at 4080 repeated at 4530 below intervening older Tortonian at 4380,
+608024000300,1,GEO_REPEATED_SECTION,4380,6030,Tortonian,Messinian,Tortonian at 4380 repeated at 6030 below intervening younger Messinian at 4530,
+608024000400,1,GEO_REPEATED_SECTION,6659,6720,Langhian,Burdigalian,Langhian at 6659 repeated at 6720 below intervening older Burdigalian at 6660,maximum flooding surface@6719
+608024000400,1,GEO_REPEATED_SECTION,6660,6929,Burdigalian,Langhian,Burdigalian at 6660 repeated at 6929 below intervening younger Langhian at 6720,maximum flooding surface@6719
+608024000400,1,GEO_REPEATED_SECTION,11150,13840,Chattian,Rupelian,Chattian at 11150 repeated at 13840 below intervening older Rupelian at 11500,reworked material@11499;maximum flooding surface@13839
+608024000100,1,GEO_REPEATED_SECTION,6680,6800,Serravallian,Tortonian,Serravallian at 6680 repeated at 6800 below intervening younger Tortonian at 6770,
+608024000100,1,GEO_REPEATED_SECTION,8990,11660,Chattian,Rupelian,Chattian at 8990 repeated at 11660 below intervening older Rupelian at 9500,
+427014004800,1,GEO_REPEATED_SECTION,7500,7650,Burdigalian,Aquitanian,Burdigalian at 7500 repeated at 7650 below intervening older Aquitanian at 7530,
+427014004800,1,GEO_REPEATED_SECTION,7530,7680,Aquitanian,Burdigalian,Aquitanian at 7530 repeated at 7680 below intervening younger Burdigalian at 7650,
+427014000200,1,GEO_REPEATED_SECTION,8800,9370,Chattian,Burdigalian,Chattian at 8800 repeated at 9370 below intervening younger Burdigalian at 9160,reworked material@8799
+427014004100,1,GEO_REPEATED_SECTION,4970,6470,Burdigalian,Langhian,Burdigalian at 4970 repeated at 6470 below intervening younger Langhian at 6070,
+427144000300,1,GEO_REPEATED_SECTION,6900,7170,Serravallian,Langhian,Serravallian at 6900 repeated at 7170 below intervening older Langhian at 6990,
+427144000300,1,GEO_REPEATED_SECTION,6990,7260,Langhian,Serravallian,Langhian at 6990 repeated at 7260 below intervening younger Serravallian at 7170,
+608094000200,1,GEO_REPEATED_SECTION,20580,20727,Langhian,Serravallian,Langhian at 20580 repeated at 20727 below intervening younger Serravallian at 20726,
+608094000200,1,GEO_REPEATED_SECTION,23280,23370,Chattian,Aquitanian,Chattian at 23280 repeated at 23370 below intervening younger Aquitanian at 23310,
+608094000300,1,GEO_REPEATED_SECTION,23650,23800,Chattian,Aquitanian,Chattian at 23650 repeated at 23800 below intervening younger Aquitanian at 23710,
+608094000300,1,GEO_REPEATED_SECTION,26050,26110,Bartonian,Lutetian,Bartonian at 26050 repeated at 26110 below intervening older Lutetian at 26080,
+608094000300,1,GEO_REPEATED_SECTION,26260,26467,Ypresian,Lutetian,Ypresian at 26260 repeated at 26467 below intervening younger Lutetian at 26320,
+177074085500,2,GEO_REPEATED_SECTION,12680,13770,Tortonian,Messinian,Tortonian at 12680 repeated at 13770 below intervening younger Messinian at 13710,
+177084079600,1,GEO_REPEATED_SECTION,7250,9140,Piacenzian,Gelasian,Piacenzian at 7250 repeated at 9140 below intervening younger Gelasian at 7700,
+177084043500,1,GEO_REPEATED_SECTION,5750,8210,Piacenzian,Gelasian,Piacenzian at 5750 repeated at 8210 below intervening younger Gelasian at 6940,
+177084039500,1,GEO_REPEATED_SECTION,1480,4060,Calabrian,Ionian,Calabrian at 1480 repeated at 4060 below intervening younger Ionian at 2530,
+177084092400,1,GEO_REPEATED_SECTION,13440,13828,Piacenzian,Gelasian,Piacenzian at 13440 repeated at 13828 below intervening younger Gelasian at 13800,
+177074088101,1,GEO_REPEATED_SECTION,12460,13090,Langhian,Burdigalian,Langhian at 12460 repeated at 13090 below intervening older Burdigalian at 12700,maximum flooding surface@12458;sequence boundary@13210;maximum flooding surface@13480
+177074088101,1,GEO_REPEATED_SECTION,12700,16060,Burdigalian,Langhian,Burdigalian at 12700 repeated at 16060 below intervening younger Langhian at 13090,maximum flooding surface@12458;sequence boundary@16420
+177074088800,1,GEO_REPEATED_SECTION,10200,11338,Serravallian,Langhian,Serravallian at 10200 repeated at 11338 below intervening older Langhian at 10770,
+177074088800,1,GEO_REPEATED_SECTION,10770,11339,Langhian,Serravallian,Langhian at 10770 repeated at 11339 below intervening younger Serravallian at 11338,
+177074086600,1,GEO_REPEATED_SECTION,14940,20010,Burdigalian,Langhian,Burdigalian at 14940 repeated at 20010 below intervening younger Langhian at 16590,
+177074086800,1,GEO_REPEATED_SECTION,14990,15830,Langhian,Rupelian,Langhian at 14990 repeated at 15830 below intervening older Rupelian at 15710,
+177074086801,1,GEO_REPEATED_SECTION,17301,19520,Langhian,Burdigalian,Langhian at 17301 repeated at 19520 below intervening older Burdigalian at 17750,salt@20000
+177074086801,1,GEO_REPEATED_SECTION,17750,22160,Burdigalian,Langhian,Burdigalian at 17750 repeated at 22160 below intervening younger Langhian at 19520,
+177074090900,1,GEO_REPEATED_SECTION,17010,19110,Langhian,Burdigalian,Langhian at 17010 repeated at 19110 below intervening older Burdigalian at 17070,
+177074090900,1,GEO_REPEATED_SECTION,17070,19680,Burdigalian,Langhian,Burdigalian at 17070 repeated at 19680 below intervening younger Langhian at 19110,unconformity@19796
+177074090900,1,GEO_REPEATED_SECTION,19680,19797,Burdigalian,Aquitanian,Burdigalian at 19680 repeated at 19797 below intervening older Aquitanian at 19710,unconformity@19796
+177074090900,1,GEO_REPEATED_SECTION,19710,19798,Aquitanian,Burdigalian,Aquitanian at 19710 repeated at 19798 below intervening younger Burdigalian at 19797,unconformity@19796
+177074090900,1,GEO_REPEATED_SECTION,21810,22200,Chattian,Rupelian,Chattian at 21810 repeated at 22200 below intervening older Rupelian at 21930,
+177220000300,2,GEO_REPEATED_SECTION,3220,4762,Calabrian,Gelasian,Calabrian at 3220 repeated at 4762 below intervening older Gelasian at 3660,
+177220000300,2,GEO_REPEATED_SECTION,3660,5029,Gelasian,Calabrian,Gelasian at 3660 repeated at 5029 below intervening younger Calabrian at 4762,
+177114028400,1,GEO_REPEATED_SECTION,6210,7950,Zanclean,Messinian,Zanclean at 6210 repeated at 7950 below intervening older Messinian at 6750,
+177114028400,1,GEO_REPEATED_SECTION,6750,8220,Messinian,Zanclean,Messinian at 6750 repeated at 8220 below intervening younger Zanclean at 7950,
+177114097600,3,GEO_REPEATED_SECTION,14640,14850,Messinian,Tortonian,Messinian at 14640 repeated at 14850 below intervening older Tortonian at 14790,
+177114126600,2,GEO_REPEATED_SECTION,14840,15229,Messinian,Tortonian,Messinian at 14840 repeated at 15229 below intervening older Tortonian at 15140,unconformity@15110
+177114126600,2,GEO_REPEATED_SECTION,15140,15230,Tortonian,Messinian,Tortonian at 15140 repeated at 15230 below intervening younger Messinian at 15229,unconformity@15110
+177124040600,2,GEO_REPEATED_SECTION,11180,11270,Gelasian,Piacenzian,Gelasian at 11180 repeated at 11270 below intervening older Piacenzian at 11240,
+177124040600,2,GEO_REPEATED_SECTION,11240,11418,Piacenzian,Gelasian,Piacenzian at 11240 repeated at 11418 below intervening younger Gelasian at 11270,
+177124069200,1,GEO_REPEATED_SECTION,2330,2993,Ionian,Calabrian,Ionian at 2330 repeated at 2993 below intervening older Calabrian at 2960,
+177124049600,1,GEO_REPEATED_SECTION,5979,7029,Calabrian,Gelasian,Calabrian at 5979 repeated at 7029 below intervening older Gelasian at 5980,
+177124049600,2,GEO_REPEATED_SECTION,7710,11570,Piacenzian,Zanclean,Piacenzian at 7710 repeated at 11570 below intervening older Zanclean at 7740,salt@7850
+177124049600,2,GEO_REPEATED_SECTION,7740,11750,Zanclean,Piacenzian,Zanclean at 7740 repeated at 11750 below intervening younger Piacenzian at 11570,salt@7850
+177124068301,1,GEO_REPEATED_SECTION,14190,14430,Zanclean,Messinian,Zanclean at 14190 repeated at 14430 below intervening older Messinian at 14400,
+177124068301,1,GEO_REPEATED_SECTION,14400,14520,Messinian,Zanclean,Messinian at 14400 repeated at 14520 below intervening younger Zanclean at 14430,
+177124032600,2,GEO_REPEATED_SECTION,10040,14030,Piacenzian,Zanclean,Piacenzian at 10040 repeated at 14030 below intervening older Zanclean at 11750,
+177154097070,1,GEO_REPEATED_SECTION,12590,13190,Tortonian,Messinian,Tortonian at 12590 repeated at 13190 below intervening younger Messinian at 13040,
+177154070000,2,GEO_REPEATED_SECTION,19110,20160,Tortonian,Messinian,Tortonian at 19110 repeated at 20160 below intervening younger Messinian at 19350,
+177154124400,1,GEO_REPEATED_SECTION,22330,23920,Langhian,Burdigalian,Langhian at 22330 repeated at 23920 below intervening older Burdigalian at 23590,
+177154124400,1,GEO_REPEATED_SECTION,23590,24760,Burdigalian,Langhian,Burdigalian at 23590 repeated at 24760 below intervening younger Langhian at 23920,
+177154123200,1,GEO_REPEATED_SECTION,14710,15700,Tortonian,Messinian,Tortonian at 14710 repeated at 15700 below intervening younger Messinian at 15370,maximum flooding surface@14709;maximum flooding surface@15520
+177154002000,1,GEO_REPEATED_SECTION,8200,9256,Gelasian,Piacenzian,Gelasian at 8200 repeated at 9256 below intervening older Piacenzian at 8744,
+177154002000,1,GEO_REPEATED_SECTION,8744,9415,Piacenzian,Gelasian,Piacenzian at 8744 repeated at 9415 below intervening younger Gelasian at 9256,
+177164035601,1,GEO_REPEATED_SECTION,9090,11430,Zanclean,Piacenzian,Zanclean at 9090 repeated at 11430 below intervening younger Piacenzian at 10110,
+177164019700,3,GEO_REPEATED_SECTION,13240,13600,Messinian,Tortonian,Messinian at 13240 repeated at 13600 below intervening older Tortonian at 13450,
+177164019770,1,GEO_REPEATED_SECTION,9780,12520,Zanclean,Serravallian,Zanclean at 9780 repeated at 12520 below intervening older Serravallian at 11730,salt@9870
+177164017300,1,GEO_REPEATED_SECTION,9330,10980,Piacenzian,Zanclean,Piacenzian at 9330 repeated at 10980 below intervening older Zanclean at 9510,
+177164017300,1,GEO_REPEATED_SECTION,9510,11280,Zanclean,Piacenzian,Zanclean at 9510 repeated at 11280 below intervening younger Piacenzian at 10980,
+177164015400,2,GEO_REPEATED_SECTION,7859,7949,Zanclean,Piacenzian,Zanclean at 7859 repeated at 7949 below intervening younger Piacenzian at 7890,unconformity@7860;fault@7920
+177164028000,3,GEO_REPEATED_SECTION,7940,8510,Calabrian,Gelasian,Calabrian at 7940 repeated at 8510 below intervening older Gelasian at 8240,
+177164028000,3,GEO_REPEATED_SECTION,8240,8570,Gelasian,Calabrian,Gelasian at 8240 repeated at 8570 below intervening younger Calabrian at 8510,
+608164015700,1,GEO_REPEATED_SECTION,7070,7760,Messinian,Tortonian,Messinian at 7070 repeated at 7760 below intervening older Tortonian at 7280,
+608164026400,1,GEO_REPEATED_SECTION,8630,9700,Tortonian,Serravallian,Tortonian at 8630 repeated at 9700 below intervening older Serravallian at 9470,
+608164026400,1,GEO_REPEATED_SECTION,9470,10520,Serravallian,Tortonian,Serravallian at 9470 repeated at 10520 below intervening younger Tortonian at 9700,
+608164023300,2,GEO_REPEATED_SECTION,8070,8130,Messinian,Tortonian,Messinian at 8070 repeated at 8130 below intervening older Tortonian at 8100,
+608164023300,2,GEO_REPEATED_SECTION,8100,8160,Tortonian,Messinian,Tortonian at 8100 repeated at 8160 below intervening younger Messinian at 8130,
+608164028901,1,GEO_REPEATED_SECTION,12770,12800,Selandian,Thanetian,Selandian at 12770 repeated at 12800 below intervening younger Thanetian at 12799,
+608164031500,2,GEO_REPEATED_SECTION,19340,19940,Serravallian,Tortonian,Serravallian at 19340 repeated at 19940 below intervening younger Tortonian at 19700,
+608164007800,1,GEO_REPEATED_SECTION,4240,4360,Messinian,Zanclean,Messinian at 4240 repeated at 4360 below intervening younger Zanclean at 4359,
+608164011400,3,GEO_REPEATED_SECTION,9480,9690,Serravallian,Langhian,Serravallian at 9480 repeated at 9690 below intervening older Langhian at 9660,
+608164038000,1,GEO_REPEATED_SECTION,6960,8340,Messinian,Tortonian,Messinian at 6960 repeated at 8340 below intervening older Tortonian at 8010,
+608164041700,2,GEO_REPEATED_SECTION,5880,6120,Zanclean,Messinian,Zanclean at 5880 repeated at 6120 below intervening older Messinian at 6060,
+608164041700,2,GEO_REPEATED_SECTION,6060,6300,Messinian,Zanclean,Messinian at 6060 repeated at 6300 below intervening younger Zanclean at 6120,
+608164010100,1,GEO_REPEATED_SECTION,2890,4118,Piacenzian,Zanclean,Piacenzian at 2890 repeated at 4118 below intervening older Zanclean at 3100,condensed section@2885
+608164010100,1,GEO_REPEATED_SECTION,3100,4119,Zanclean,Piacenzian,Zanclean at 3100 repeated at 4119 below intervening younger Piacenzian at 4118,condensed section@2885
+608164010100,1,GEO_REPEATED_SECTION,13210,13328,Tortonian,Serravallian,Tortonian at 13210 repeated at 13328 below intervening older Serravallian at 13300,
+608164010100,1,GEO_REPEATED_SECTION,13300,13329,Serravallian,Tortonian,Serravallian at 13300 repeated at 13329 below intervening younger Tortonian at 13328,
+608164002300,1,GEO_REPEATED_SECTION,8750,9440,Messinian,Tortonian,Messinian at 8750 repeated at 9440 below intervening older Tortonian at 9200,
+608164037600,1,GEO_REPEATED_SECTION,8530,8590,Messinian,Tortonian,Messinian at 8530 repeated at 8590 below intervening older Tortonian at 8560,
+608164037600,1,GEO_REPEATED_SECTION,8560,8619,Tortonian,Messinian,Tortonian at 8560 repeated at 8619 below intervening younger Messinian at 8590,
+608164037600,1,GEO_REPEATED_SECTION,10270,10720,Tortonian,Zanclean,Tortonian at 10270 repeated at 10720 below intervening younger Zanclean at 10540,
+608164025201,2,GEO_REPEATED_SECTION,25770,25920,Serravallian,Tortonian,Serravallian at 25770 repeated at 25920 below intervening younger Tortonian at 25800,reworked material@25379;reworked material@25650
+608164021300,1,GEO_REPEATED_SECTION,14860,16180,Tortonian,Serravallian,Tortonian at 14860 repeated at 16180 below intervening older Serravallian at 16000,
+608164021300,1,GEO_REPEATED_SECTION,16000,16990,Serravallian,Tortonian,Serravallian at 16000 repeated at 16990 below intervening younger Tortonian at 16180,
+608164013600,1,GEO_REPEATED_SECTION,3610,3700,Gelasian,Piacenzian,Gelasian at 3610 repeated at 3700 below intervening older Piacenzian at 3670,
+608164013600,1,GEO_REPEATED_SECTION,3670,3970,Piacenzian,Gelasian,Piacenzian at 3670 repeated at 3970 below intervening younger Gelasian at 3700,
+608164013600,1,GEO_REPEATED_SECTION,3700,4210,Gelasian,Piacenzian,Gelasian at 3700 repeated at 4210 below intervening older Piacenzian at 3970,
+608164013601,1,GEO_REPEATED_SECTION,5201,5760,Zanclean,Piacenzian,Zanclean at 5201 repeated at 5760 below intervening younger Piacenzian at 5202,
+608164041401,1,GEO_REPEATED_SECTION,14040,14220,Tortonian,Serravallian,Tortonian at 14040 repeated at 14220 below intervening older Serravallian at 14190,jumbled (mixed) zone@13589
+608164041401,1,GEO_REPEATED_SECTION,14190,14640,Serravallian,Tortonian,Serravallian at 14190 repeated at 14640 below intervening younger Tortonian at 14220,
+608164034000,2,GEO_REPEATED_SECTION,11640,12570,Tortonian,Serravallian,Tortonian at 11640 repeated at 12570 below intervening older Serravallian at 11820,reworked material@12569
+177054051800,2,GEO_REPEATED_SECTION,11620,11740,Langhian,Burdigalian,Langhian at 11620 repeated at 11740 below intervening older Burdigalian at 11710,
+177054051800,2,GEO_REPEATED_SECTION,11710,14320,Burdigalian,Langhian,Burdigalian at 11710 repeated at 14320 below intervening younger Langhian at 11740,
+177054031300,2,GEO_REPEATED_SECTION,12170,13090,Langhian,Burdigalian,Langhian at 12170 repeated at 13090 below intervening older Burdigalian at 12330,
+177054032300,1,GEO_REPEATED_SECTION,12100,12400,Langhian,Burdigalian,Langhian at 12100 repeated at 12400 below intervening older Burdigalian at 12190,
+177054089500,1,GEO_REPEATED_SECTION,10080,10890,Serravallian,Langhian,Serravallian at 10080 repeated at 10890 below intervening older Langhian at 10650,
+177054089500,1,GEO_REPEATED_SECTION,10650,12470,Langhian,Serravallian,Langhian at 10650 repeated at 12470 below intervening younger Serravallian at 10890,
+177054089500,1,GEO_REPEATED_SECTION,12470,13390,Langhian,Burdigalian,Langhian at 12470 repeated at 13390 below intervening older Burdigalian at 12810,
+177054089500,1,GEO_REPEATED_SECTION,12810,15008,Burdigalian,Langhian,Burdigalian at 12810 repeated at 15008 below intervening younger Langhian at 13390,
+177054075200,1,GEO_REPEATED_SECTION,10750,13030,Serravallian,Langhian,Serravallian at 10750 repeated at 13030 below intervening older Langhian at 10930,
+177054129100,1,GEO_REPEATED_SECTION,5880,7170,Zanclean,Gelasian,Zanclean at 5880 repeated at 7170 below intervening younger Gelasian at 6360,
+177054000300,2,GEO_REPEATED_SECTION,3757,5680,Calabrian,Gelasian,Calabrian at 3757 repeated at 5680 below intervening older Gelasian at 5650,
+177064057200,1,GEO_REPEATED_SECTION,9350,10280,Gelasian,EPOCH:Miocene|,Gelasian at 9350 repeated at 10280 below intervening older EPOCH:Miocene| at 9770,
+177064071000,1,GEO_REPEATED_SECTION,9620,14120,Zanclean,Chattian,Zanclean at 9620 repeated at 14120 below intervening older Chattian at 11270,salt@9650
+177004122700,1,GEO_REPEATED_SECTION,10860,11250,Aquitanian,Burdigalian,Aquitanian at 10860 repeated at 11250 below intervening younger Burdigalian at 11010,
+177004086600,1,GEO_REPEATED_SECTION,9540,10050,Aquitanian,Burdigalian,Aquitanian at 9540 repeated at 10050 below intervening younger Burdigalian at 9780,
+177004115700,1,GEO_REPEATED_SECTION,13701,13880,Aquitanian,Burdigalian,Aquitanian at 13701 repeated at 13880 below intervening younger Burdigalian at 13820,
+177004118700,1,GEO_REPEATED_SECTION,10660,11410,Aquitanian,Burdigalian,Aquitanian at 10660 repeated at 11410 below intervening younger Burdigalian at 10870,
+177004127400,1,GEO_REPEATED_SECTION,16320,17790,Aquitanian,Burdigalian,Aquitanian at 16320 repeated at 17790 below intervening younger Burdigalian at 16830,
+177004126100,1,GEO_REPEATED_SECTION,7730,8420,Serravallian,Langhian,Serravallian at 7730 repeated at 8420 below intervening older Langhian at 8419,
+177004126100,1,GEO_REPEATED_SECTION,8419,8870,Langhian,Serravallian,Langhian at 8419 repeated at 8870 below intervening younger Serravallian at 8420,
+177004125900,1,GEO_REPEATED_SECTION,8438,8440,Serravallian,Langhian,Serravallian at 8438 repeated at 8440 below intervening older Langhian at 8439,
+177004125900,1,GEO_REPEATED_SECTION,8439,8470,Langhian,Serravallian,Langhian at 8439 repeated at 8470 below intervening younger Serravallian at 8440,
+177004124400,1,GEO_REPEATED_SECTION,7690,7810,Serravallian,Langhian,Serravallian at 7690 repeated at 7810 below intervening older Langhian at 7750,
+177004124400,1,GEO_REPEATED_SECTION,7750,8530,Langhian,Serravallian,Langhian at 7750 repeated at 8530 below intervening younger Serravallian at 7810,
+177004025300,1,GEO_REPEATED_SECTION,6980,8359,Messinian,Tortonian,Messinian at 6980 repeated at 8359 below intervening older Tortonian at 8300,
+177004025300,1,GEO_REPEATED_SECTION,8300,8360,Tortonian,Messinian,Tortonian at 8300 repeated at 8360 below intervening younger Messinian at 8359,
+177004073200,1,GEO_REPEATED_SECTION,16410,17400,Langhian,Burdigalian,Langhian at 16410 repeated at 17400 below intervening older Burdigalian at 17010,
+177004061900,2,GEO_REPEATED_SECTION,11560,12430,Tortonian,Serravallian,Tortonian at 11560 repeated at 12430 below intervening older Serravallian at 12320,
+177004061900,2,GEO_REPEATED_SECTION,12320,12820,Serravallian,Tortonian,Serravallian at 12320 repeated at 12820 below intervening younger Tortonian at 12430,
+177004042100,2,GEO_REPEATED_SECTION,7010,7730,Zanclean,Piacenzian,Zanclean at 7010 repeated at 7730 below intervening younger Piacenzian at 7729,
+177014000400,2,GEO_REPEATED_SECTION,8840,9440,Messinian,Tortonian,Messinian at 8840 repeated at 9440 below intervening older Tortonian at 9260,
+177024097800,2,GEO_REPEATED_SECTION,5450,5840,Piacenzian,Zanclean,Piacenzian at 5450 repeated at 5840 below intervening older Zanclean at 5570,
+177024097800,2,GEO_REPEATED_SECTION,5570,5960,Zanclean,Piacenzian,Zanclean at 5570 repeated at 5960 below intervening younger Piacenzian at 5840,
+177024027900,1,GEO_REPEATED_SECTION,5020,7720,Gelasian,Piacenzian,Gelasian at 5020 repeated at 7720 below intervening older Piacenzian at 6850,
+177024134301,1,GEO_REPEATED_SECTION,10820,14540,Messinian,Burdigalian,Messinian at 10820 repeated at 14540 below intervening older Burdigalian at 11570,
+177024108600,1,GEO_REPEATED_SECTION,6610,7390,Gelasian,Piacenzian,Gelasian at 6610 repeated at 7390 below intervening older Piacenzian at 7360,condensed section@7359
+177024009400,1,GEO_REPEATED_SECTION,802,1526,Ionian,Calabrian,Ionian at 802 repeated at 1526 below intervening older Calabrian at 1402,
+177024091100,1,GEO_REPEATED_SECTION,1880,2060,Ionian,Calabrian,Ionian at 1880 repeated at 2060 below intervening older Calabrian at 2059,
+177024091100,1,GEO_REPEATED_SECTION,2059,3050,Calabrian,Ionian,Calabrian at 2059 repeated at 3050 below intervening younger Ionian at 2060,
+177194048370,1,GEO_REPEATED_SECTION,9050,10310,Messinian,Tortonian,Messinian at 9050 repeated at 10310 below intervening older Tortonian at 10189,
+177194048370,1,GEO_REPEATED_SECTION,10189,13190,Tortonian,Messinian,Tortonian at 10189 repeated at 13190 below intervening younger Messinian at 10310,
+177194052900,1,GEO_REPEATED_SECTION,3280,3580,Calabrian,Gelasian,Calabrian at 3280 repeated at 3580 below intervening older Gelasian at 3579,
+177194052900,1,GEO_REPEATED_SECTION,3579,3700,Gelasian,Calabrian,Gelasian at 3579 repeated at 3700 below intervening younger Calabrian at 3580,
+177192002400,1,GEO_REPEATED_SECTION,5185,7820,Piacenzian,Gelasian,Piacenzian at 5185 repeated at 7820 below intervening younger Gelasian at 6813,
+177202000800,1,GEO_REPEATED_SECTION,7340,8150,Zanclean,Piacenzian,Zanclean at 7340 repeated at 8150 below intervening younger Piacenzian at 7490,
+177204013402,1,GEO_REPEATED_SECTION,15050,16130,Zanclean,Messinian,Zanclean at 15050 repeated at 16130 below intervening older Messinian at 16100,
+177204013470,1,GEO_REPEATED_SECTION,10970,11960,Piacenzian,Zanclean,Piacenzian at 10970 repeated at 11960 below intervening older Zanclean at 11750,
+177204013470,1,GEO_REPEATED_SECTION,11750,12830,Zanclean,Piacenzian,Zanclean at 11750 repeated at 12830 below intervening younger Piacenzian at 11960,
+177204010200,2,GEO_REPEATED_SECTION,5550,5820,Calabrian,Ionian,Calabrian at 5550 repeated at 5820 below intervening younger Ionian at 5819,
+608124014700,1,GEO_REPEATED_SECTION,29450,29989,Burdigalian,Chattian,Burdigalian at 29450 repeated at 29989 below intervening older Chattian at 29930,
+608124002001,2,GEO_REPEATED_SECTION,21300,21540,Serravallian,Tortonian,Serravallian at 21300 repeated at 21540 below intervening younger Tortonian at 21390,reworked material@21539
+608124002005,2,GEO_REPEATED_SECTION,16771,16830,Calabrian,Gelasian,Calabrian at 16771 repeated at 16830 below intervening older Gelasian at 16829,
+608124002005,2,GEO_REPEATED_SECTION,16829,17519,Gelasian,Calabrian,Gelasian at 16829 repeated at 17519 below intervening younger Calabrian at 16830,
+608124006000,1,GEO_REPEATED_SECTION,15120,17130,Calabrian,Gelasian,Calabrian at 15120 repeated at 17130 below intervening older Gelasian at 16620,
+608124007900,1,GEO_REPEATED_SECTION,27330,27540,Chattian,Rupelian,Chattian at 27330 repeated at 27540 below intervening older Rupelian at 27350,
+608124007900,1,GEO_REPEATED_SECTION,27540,27598,Chattian,Aquitanian,Chattian at 27540 repeated at 27598 below intervening younger Aquitanian at 27570,
+608124010101,1,GEO_REPEATED_SECTION,26060,26850,Chattian,Rupelian,Chattian at 26060 repeated at 26850 below intervening older Rupelian at 26580,jumbled (mixed) zone@26013;reworked material@26579;reworked material@27290
+608124010101,1,GEO_REPEATED_SECTION,27500,27740,Burdigalian,Aquitanian,Burdigalian at 27500 repeated at 27740 below intervening older Aquitanian at 27530,reworked material@27290
+608124010101,1,GEO_REPEATED_SECTION,31010,32059,Selandian,Thanetian,Selandian at 31010 repeated at 32059 below intervening younger Thanetian at 31240,
+608124010900,1,GEO_REPEATED_SECTION,28930,29420,Ypresian,Thanetian,Ypresian at 28930 repeated at 29420 below intervening older Thanetian at 28980,
+608124003402,1,GEO_REPEATED_SECTION,26700,26850,Aquitanian,Burdigalian,Aquitanian at 26700 repeated at 26850 below intervening younger Burdigalian at 26760,
+608124003402,1,GEO_REPEATED_SECTION,26760,26970,Burdigalian,Aquitanian,Burdigalian at 26760 repeated at 26970 below intervening older Aquitanian at 26850,
+608124003402,1,GEO_REPEATED_SECTION,26850,27120,Aquitanian,Burdigalian,Aquitanian at 26850 repeated at 27120 below intervening younger Burdigalian at 26970,
+608124003402,1,GEO_REPEATED_SECTION,28470,28560,Thanetian,Ypresian,Thanetian at 28470 repeated at 28560 below intervening younger Ypresian at 28559,salt@28140
+608124003402,1,GEO_REPEATED_SECTION,28559,28620,Ypresian,Thanetian,Ypresian at 28559 repeated at 28620 below intervening older Thanetian at 28560,salt@28140
+608124009300,1,GEO_REPEATED_SECTION,29899,29930,Bartonian,Lutetian,Bartonian at 29899 repeated at 29930 below intervening older Lutetian at 29900,
+608124009101,1,GEO_REPEATED_SECTION,26955,27345,Burdigalian,Aquitanian,Burdigalian at 26955 repeated at 27345 below intervening older Aquitanian at 27344,reworked material@26625;reworked material@27495
+608124009101,1,GEO_REPEATED_SECTION,31759,31790,Thanetian,Selandian,Thanetian at 31759 repeated at 31790 below intervening older Selandian at 31760,
+608124009101,1,GEO_REPEATED_SECTION,31760,31880,Selandian,Thanetian,Selandian at 31760 repeated at 31880 below intervening younger Thanetian at 31790,
+608124009101,1,GEO_REPEATED_SECTION,32030,33720,Selandian,Danian,Selandian at 32030 repeated at 33720 below intervening older Danian at 33600,
+608124007801,1,GEO_REPEATED_SECTION,22320,23795,Chattian,Priabonian,Chattian at 22320 repeated at 23795 below intervening older Priabonian at 23400,jumbled (mixed) zone@23910
+608124007801,1,GEO_REPEATED_SECTION,24480,25650,Burdigalian,Aquitanian,Burdigalian at 24480 repeated at 25650 below intervening older Aquitanian at 24690,fault@24779;jumbled (mixed) zone@24780
+608124007600,1,GEO_REPEATED_SECTION,29000,29420,Ypresian,Thanetian,Ypresian at 29000 repeated at 29420 below intervening older Thanetian at 29180,
+608124007600,2,GEO_REPEATED_SECTION,25850,27350,Burdigalian,Aquitanian,Burdigalian at 25850 repeated at 27350 below intervening older Aquitanian at 27230,reworked material@25430
+608124007600,2,GEO_REPEATED_SECTION,27230,27410,Aquitanian,Burdigalian,Aquitanian at 27230 repeated at 27410 below intervening younger Burdigalian at 27350,
+608124004900,1,GEO_REPEATED_SECTION,11680,11799,Zanclean,Messinian,Zanclean at 11680 repeated at 11799 below intervening older Messinian at 11770,
+608124004900,1,GEO_REPEATED_SECTION,11770,11800,Messinian,Zanclean,Messinian at 11770 repeated at 11800 below intervening younger Zanclean at 11799,
+608124009800,1,GEO_REPEATED_SECTION,25790,25940,Burdigalian,Aquitanian,Burdigalian at 25790 repeated at 25940 below intervening older Aquitanian at 25910,
+608124001600,2,GEO_REPEATED_SECTION,17090,17120,Calabrian,Gelasian,Calabrian at 17090 repeated at 17120 below intervening older Gelasian at 17119,
+608124001600,2,GEO_REPEATED_SECTION,17119,17150,Gelasian,Calabrian,Gelasian at 17119 repeated at 17150 below intervening younger Calabrian at 17120,
+608124008300,1,GEO_REPEATED_SECTION,23099,23130,Langhian,Serravallian,Langhian at 23099 repeated at 23130 below intervening younger Serravallian at 23100,
+608124008300,1,GEO_REPEATED_SECTION,24860,24980,Chattian,Rupelian,Chattian at 24860 repeated at 24980 below intervening older Rupelian at 24920,
+608124008300,1,GEO_REPEATED_SECTION,24920,25109,Rupelian,Chattian,Rupelian at 24920 repeated at 25109 below intervening younger Chattian at 24980,
+608124008300,1,GEO_REPEATED_SECTION,25650,25710,Bartonian,Priabonian,Bartonian at 25650 repeated at 25710 below intervening younger Priabonian at 25680,
+608124010001,2,GEO_REPEATED_SECTION,27400,27940,Burdigalian,Aquitanian,Burdigalian at 27400 repeated at 27940 below intervening older Aquitanian at 27820,
+608124010001,2,GEO_REPEATED_SECTION,27820,28090,Aquitanian,Burdigalian,Aquitanian at 27820 repeated at 28090 below intervening younger Burdigalian at 27940,reworked material@28480
+608124010001,2,GEO_REPEATED_SECTION,31080,31350,Ypresian,Thanetian,Ypresian at 31080 repeated at 31350 below intervening older Thanetian at 31260,maximum flooding surface@30899;fault@31110;maximum flooding surface@31349;maximum flooding surface@31438
+608124010001,2,GEO_REPEATED_SECTION,31260,31439,Thanetian,Ypresian,Thanetian at 31260 repeated at 31439 below intervening younger Ypresian at 31350,maximum flooding surface@30899;fault@31110;maximum flooding surface@31349;maximum flooding surface@31438
+608124014200,1,GEO_REPEATED_SECTION,27160,27337,Chattian,Rupelian,Chattian at 27160 repeated at 27337 below intervening older Rupelian at 27250,reworked material@27190
+608124014200,1,GEO_REPEATED_SECTION,27340,27820,Rupelian,Priabonian,Rupelian at 27340 repeated at 27820 below intervening older Priabonian at 27805,reworked material@27190
+608124014200,1,GEO_REPEATED_SECTION,32890,33010,Campanian,Maastrichtian,Campanian at 32890 repeated at 33010 below intervening younger Maastrichtian at 32920,salt@32740;reworked material@32799
+608124003600,1,GEO_REPEATED_SECTION,23870,23928,Chattian,Rupelian,Chattian at 23870 repeated at 23928 below intervening older Rupelian at 23900,
+608124003600,1,GEO_REPEATED_SECTION,23900,23929,Rupelian,Chattian,Rupelian at 23900 repeated at 23929 below intervening younger Chattian at 23928,
+608124002500,1,GEO_REPEATED_SECTION,25109,25200,Serravallian,Langhian,Serravallian at 25109 repeated at 25200 below intervening older Langhian at 25110,jumbled (mixed) zone@24930
+608124002500,1,GEO_REPEATED_SECTION,25110,25619,Langhian,Serravallian,Langhian at 25110 repeated at 25619 below intervening younger Serravallian at 25200,jumbled (mixed) zone@24930
+608124002500,1,GEO_REPEATED_SECTION,31199,31230,Ypresian,Lutetian,Ypresian at 31199 repeated at 31230 below intervening younger Lutetian at 31200,
+608124000900,3,GEO_REPEATED_SECTION,24610,24850,Langhian,Serravallian,Langhian at 24610 repeated at 24850 below intervening younger Serravallian at 24849,condensed section@24847;unconformity@24848
+608124015001,1,GEO_REPEATED_SECTION,29800,29890,Ypresian,Lutetian,Ypresian at 29800 repeated at 29890 below intervening younger Lutetian at 29860,
+608124015001,3,GEO_REPEATED_SECTION,27790,28059,Aquitanian,Chattian,Aquitanian at 27790 repeated at 28059 below intervening older Chattian at 28000,condensed section@28479
+608124015001,3,GEO_REPEATED_SECTION,28000,28060,Chattian,Aquitanian,Chattian at 28000 repeated at 28060 below intervening younger Aquitanian at 28059,condensed section@28479
+608124011900,1,GEO_REPEATED_SECTION,20210,21270,Tortonian,Zanclean,Tortonian at 20210 repeated at 21270 below intervening younger Zanclean at 21150,base of salt@20031;jumbled (mixed) zone@20032;reworked material@20690;reworked material@21670
+608124012001,1,GEO_REPEATED_SECTION,15179,24870,Rupelian,Chattian,Rupelian at 15179 repeated at 24870 below intervening younger Chattian at 24869,jumbled (mixed) zone@24810;base of salt@24872;reworked material@25019;reworked material@25109
+608124000500,3,GEO_REPEATED_SECTION,18650,19790,Messinian,Tortonian,Messinian at 18650 repeated at 19790 below intervening older Tortonian at 19310,reworked material@18200;reworked material@18410;reworked material@18590;reworked material@20000
+608124000500,3,GEO_REPEATED_SECTION,19310,19820,Tortonian,Messinian,Tortonian at 19310 repeated at 19820 below intervening younger Messinian at 19790,reworked material@19250;reworked material@20000
+608124008101,1,GEO_REPEATED_SECTION,18059,18420,Gelasian,Zanclean,Gelasian at 18059 repeated at 18420 below intervening older Zanclean at 18060,out-of-place section@18210
+608124008102,1,GEO_REPEATED_SECTION,24121,24210,Langhian,Serravallian,Langhian at 24121 repeated at 24210 below intervening younger Serravallian at 24209,
+608124008400,1,GEO_REPEATED_SECTION,10190,10250,Calabrian,Gelasian,Calabrian at 10190 repeated at 10250 below intervening older Gelasian at 10210,jumbled (mixed) zone@10130;salt@10270
+608124003202,1,GEO_REPEATED_SECTION,27700,28543,Ypresian,Selandian,Ypresian at 27700 repeated at 28543 below intervening older Selandian at 28343,maximum flooding surface@27220;maximum flooding surface@27400;maximum flooding surface@27549;unconformity@27608;maximum flooding surface@27638;maximum flooding surface@28662
+608124001000,1,GEO_REPEATED_SECTION,20930,20960,Serravallian,Tortonian,Serravallian at 20930 repeated at 20960 below intervening younger Tortonian at 20959,
+608124001000,1,GEO_REPEATED_SECTION,25190,25235,Bartonian,Lutetian,Bartonian at 25190 repeated at 25235 below intervening older Lutetian at 25220,
+608124001000,1,GEO_REPEATED_SECTION,25220,25250,Lutetian,Bartonian,Lutetian at 25220 repeated at 25250 below intervening younger Bartonian at 25235,
+608124004600,1,GEO_REPEATED_SECTION,16890,17430,Calabrian,Gelasian,Calabrian at 16890 repeated at 17430 below intervening older Gelasian at 17310,
+608124004600,1,GEO_REPEATED_SECTION,17310,17550,Gelasian,Calabrian,Gelasian at 17310 repeated at 17550 below intervening younger Calabrian at 17430,reworked material@17939
+608124004601,1,GEO_REPEATED_SECTION,24860,25070,Ypresian,Thanetian,Ypresian at 24860 repeated at 25070 below intervening older Thanetian at 24920,
+608124002400,2,GEO_REPEATED_SECTION,23340,23858,Langhian,Serravallian,Langhian at 23340 repeated at 23858 below intervening younger Serravallian at 23540,
+608124008000,2,GEO_REPEATED_SECTION,11020,11137,Ypresian,Lutetian,Ypresian at 11020 repeated at 11137 below intervening younger Lutetian at 11110,salt@11619
+608124002900,1,GEO_REPEATED_SECTION,25380,25440,Chattian,Aquitanian,Chattian at 25380 repeated at 25440 below intervening younger Aquitanian at 25439,
+608124002900,3,GEO_REPEATED_SECTION,23430,23850,Langhian,Burdigalian,Langhian at 23430 repeated at 23850 below intervening older Burdigalian at 23538,
+608124002900,3,GEO_REPEATED_SECTION,27569,27590,Ypresian,Thanetian,Ypresian at 27569 repeated at 27590 below intervening older Thanetian at 27570,
+608124003100,1,GEO_REPEATED_SECTION,25259,25290,Chattian,Rupelian,Chattian at 25259 repeated at 25290 below intervening older Rupelian at 25260,maximum flooding surface@25257;maximum flooding surface@25409
+608124003100,1,GEO_REPEATED_SECTION,25260,25410,Rupelian,Chattian,Rupelian at 25260 repeated at 25410 below intervening younger Chattian at 25290,maximum flooding surface@25257;maximum flooding surface@25409
+608124003100,2,GEO_REPEATED_SECTION,26310,26370,Bartonian,Lutetian,Bartonian at 26310 repeated at 26370 below intervening older Lutetian at 26340,
+608124003101,1,GEO_REPEATED_SECTION,25189,25220,Chattian,Rupelian,Chattian at 25189 repeated at 25220 below intervening older Rupelian at 25190,maximum flooding surface@25187;maximum flooding surface@25340
+608124003101,1,GEO_REPEATED_SECTION,25190,25520,Rupelian,Chattian,Rupelian at 25190 repeated at 25520 below intervening younger Chattian at 25220,maximum flooding surface@25187;maximum flooding surface@25340;maximum flooding surface@25820
+608124001400,1,GEO_REPEATED_SECTION,14928,15530,Calabrian,Ionian,Calabrian at 14928 repeated at 15530 below intervening younger Ionian at 14990,
+608124001400,1,GEO_REPEATED_SECTION,26749,26840,Priabonian,Bartonian,Priabonian at 26749 repeated at 26840 below intervening older Bartonian at 26750,reworked material@26299
+608124001400,1,GEO_REPEATED_SECTION,26960,27020,Bartonian,Lutetian,Bartonian at 26960 repeated at 27020 below intervening older Lutetian at 26990,reworked material@27459
+608124001400,1,GEO_REPEATED_SECTION,26990,27050,Lutetian,Bartonian,Lutetian at 26990 repeated at 27050 below intervening younger Bartonian at 27020,reworked material@27459
+608124001700,1,GEO_REPEATED_SECTION,26450,26600,Bartonian,Lutetian,Bartonian at 26450 repeated at 26600 below intervening older Lutetian at 26510,
+608124001700,2,GEO_REPEATED_SECTION,22150,22720,Serravallian,Tortonian,Serravallian at 22150 repeated at 22720 below intervening younger Tortonian at 22330,
+608124001700,2,GEO_REPEATED_SECTION,24939,25000,Chattian,Rupelian,Chattian at 24939 repeated at 25000 below intervening older Rupelian at 24940,
+608124001301,1,GEO_REPEATED_SECTION,20790,21870,Tortonian,Messinian,Tortonian at 20790 repeated at 21870 below intervening younger Messinian at 21150,
+608124002600,1,GEO_REPEATED_SECTION,19319,19350,Piacenzian,Zanclean,Piacenzian at 19319 repeated at 19350 below intervening older Zanclean at 19320,condensed section@19227
+608124002600,1,GEO_REPEATED_SECTION,19320,19500,Zanclean,Piacenzian,Zanclean at 19320 repeated at 19500 below intervening younger Piacenzian at 19350,condensed section@19227
+608124002600,1,GEO_REPEATED_SECTION,22440,22740,Serravallian,Langhian,Serravallian at 22440 repeated at 22740 below intervening older Langhian at 22590,
+608124002600,1,GEO_REPEATED_SECTION,22590,22920,Langhian,Serravallian,Langhian at 22590 repeated at 22920 below intervening younger Serravallian at 22740,
+608124013100,1,GEO_REPEATED_SECTION,16539,16618,Calabrian,Gelasian,Calabrian at 16539 repeated at 16618 below intervening older Gelasian at 16540,jumbled (mixed) zone@16411
+608124013100,1,GEO_REPEATED_SECTION,16540,16619,Gelasian,Calabrian,Gelasian at 16540 repeated at 16619 below intervening younger Calabrian at 16618,jumbled (mixed) zone@16411
+608124013100,1,GEO_REPEATED_SECTION,17648,18740,Piacenzian,Zanclean,Piacenzian at 17648 repeated at 18740 below intervening older Zanclean at 17930,
+608124013100,1,GEO_REPEATED_SECTION,17930,19040,Zanclean,Piacenzian,Zanclean at 17930 repeated at 19040 below intervening younger Piacenzian at 18740,
+608124013100,1,GEO_REPEATED_SECTION,19370,19640,Messinian,Zanclean,Messinian at 19370 repeated at 19640 below intervening younger Zanclean at 19520,
+608124004800,2,GEO_REPEATED_SECTION,26140,26640,Ypresian,Thanetian,Ypresian at 26140 repeated at 26640 below intervening older Thanetian at 26460,
+608124004800,2,GEO_REPEATED_SECTION,26460,26920,Thanetian,Ypresian,Thanetian at 26460 repeated at 26920 below intervening younger Ypresian at 26640,
+608124004800,4,GEO_REPEATED_SECTION,13650,13859,Cenomanian,Albian,Cenomanian at 13650 repeated at 13859 below intervening older Albian at 13830,salt@14175
+608124004800,4,GEO_REPEATED_SECTION,13830,13860,Albian,Cenomanian,Albian at 13830 repeated at 13860 below intervening younger Cenomanian at 13859,salt@14175
+608124004800,4,GEO_REPEATED_SECTION,22540,22930,Burdigalian,Aquitanian,Burdigalian at 22540 repeated at 22930 below intervening older Aquitanian at 22929,
+608124004800,4,GEO_REPEATED_SECTION,23080,23200,Chattian,Aquitanian,Chattian at 23080 repeated at 23200 below intervening younger Aquitanian at 23170,
+608124008501,1,GEO_REPEATED_SECTION,27769,27910,Ypresian,Thanetian,Ypresian at 27769 repeated at 27910 below intervening older Thanetian at 27770,
