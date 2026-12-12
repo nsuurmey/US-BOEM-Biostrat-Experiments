@@ -27,6 +27,9 @@ import json, glob, math, os, sys
 from pathlib import Path
 import pandas as pd
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from depth_rules import pick_table, reversed_spans, last_pick_md, age_at, eco_at
+
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "out/atlas"
 DATA = OUT / "data"
@@ -121,6 +124,15 @@ age["bin"] = [bin_of(m) if d else None for m, d in zip(age.mid_ma, dated)]
 # ---------------------------------------------------------------- flags
 FLAG_FILES = sorted(glob.glob(str(ROOT / "out/qa/flags/*.csv")))
 fl = pd.concat([pd.read_csv(f, dtype=str, keep_default_na=False) for f in FLAG_FILES], ignore_index=True)
+# Optional: BOEM Sands Atlas 2023 (data/atlas_2023/) and its cross-check outputs (out/qa/sand_age/).
+SANDS_DIR = ROOT / "data/atlas_2023"
+SAND_CHK = ROOT / "out/qa/sand_age/sand_age_check.csv"
+SAND_XCHK = ROOT / "out/qa/sand_age/XCHK_SAND_AGE.csv"
+SANDS_LOADED = (SANDS_DIR / "sands.csv").exists()
+if SANDS_LOADED:
+    if not (SAND_CHK.exists() and SAND_XCHK.exists()):
+        sys.exit("STOP: data/atlas_2023/ exists but out/qa/sand_age/ outputs are missing; run out/qa/sand_age/sand_vs_paleo.py first.")
+    fl = pd.concat([fl, pd.read_csv(SAND_XCHK, dtype=str, keep_default_na=False)], ignore_index=True)
 fl = fl.fillna("")  # files without corroborated_by give NaN after concat
 fl["group"] = fl.code.str.split("_").str[0]
 flag_rows_in = len(fl)
@@ -156,6 +168,8 @@ FLAG_TEXT = {
     "AMBIG_AGE_ORDER_UNCERTAIN": "Age order unclear (low-confidence or ambiguous age string)",
     "AMBIG_SAMPLE_BOUNDARY_ODD": "Sample boundary marker in an odd position",
     "AMBIG_ZERO_SAMPLE_RANGE": "No sample range recorded (HIGH = LOW = 0); pick not checked against it",
+    "XCHK_SAND_AGE_CONFLICT": "BOEM Sands Atlas chronozone disagrees with the paleo age above the sand top (cross-check, not an error)",
+    "XCHK_SAND_AGE_CONVENTION": "Sands Atlas says Pliocene, paleo pick is Gelasian (Pleistocene in ICS): chart convention (cross-check)",
 }
 
 # ---------------------------------------------------------------- per report
@@ -294,57 +308,22 @@ if IHL_LOADED:
         iv_by_api12.setdefault(api12, []).append((cat, top, base, g))
     age_flag_counts, no_eco = {}, 0
     n_age_ok = 0
-    def pick_table(R):
-        """dated stage picks of a report, one per MD (AT over IN, DEF over POS, narrower span), DATA_PICK_* rows dropped."""
-        bad = {int(f[1]) for f in R["flags"] if f[0] in ("DATA_PICK_BELOW_TD", "DATA_PICK_OUTSIDE_SAMPLED") and f[1] not in ("", None)}
-        best = {}
-        for line, md, tvd, dp, atin, ai, *_ in R["picks"]:
-            if ai is None or not dated[ai] or not md or md <= 0 or md in bad:
-                continue
-            span = float(age.ics_base_ma[ai] - age.ics_top_ma[ai])
-            kk = (0 if atin == "AT" else 1, 0 if dp == "DEF" else 1, span, line)
-            if md not in best or kk < best[md][0]:
-                best[md] = (kk, ai, line, dp)
-        return [(md, v[1], v[2], v[3]) for md, v in sorted(best.items())]
     ihl_rows_out = 0
     for (a12, r_id), R in reports.items():
         R["ihl"] = []
         R["bh"] = bh_by_api12.get(a12) if a12 in iv_by_api12 else None
         if a12 not in iv_by_api12:
             continue
-        pk = pick_table(R)
-        rev = [(int(f[1]), int(f[2])) for f in R["flags"] if f[0] in ("GEO_AGE_REVERSAL", "GEO_REPEATED_SECTION") and f[1] and f[2]]
-        last_md = max([x[1] for x in R["picks"] if x[1]] or [0])
+        pk = pick_table(R, dated, age.ics_base_ma, age.ics_top_ma)
+        rev = reversed_spans(R)
+        last_md = last_pick_md(R)
         for cat, top, base, g in sorted(iv_by_api12[a12], key=lambda x: (x[1] if x[1] is not None else 0, x[0])):
-            flags, ai, pick_md = [], None, None
-            if not pk:
-                flags.append("NO_DATED_PICKS")
-            else:
-                above = [x for x in pk if top is not None and x[0] <= top]
-                if not above:
-                    flags.append("ABOVE_FIRST_PICK")
-                else:
-                    md0, ai0, line0, dp0 = above[-1]
-                    if any(a <= md0 < b for a, b in rev):
-                        flags.append("AGE_ORDER_REVERSED")
-                    else:
-                        ai, pick_md = ai0, md0
-                        if md0 == pk[-1][0] and top > md0:
-                            flags.append("BELOW_LAST_PICK")
-            if top is not None and top > last_md:
-                flags.append("BELOW_LAST_SAMPLE")
+            ai, pick_md, flags = age_at(pk, rev, top, last_md)
             if g["n"] > 1:
                 flags.append("MULTI_ROW_INTERVAL")
             if ai is not None:
                 n_age_ok += 1
-            ez = ""
-            for e in R["eco"]:
-                if e[1] is not None and top is not None and e[1] <= top < e[2]:
-                    ez = e[0]; break
-            if ez == "":
-                for e in R["eco"]:
-                    if e[1] is not None and top is not None and e[1] <= top <= e[2]:
-                        ez = e[0]; break
+            ez = eco_at(R["eco"], top)
             if ez == "":
                 no_eco += 1
             for f_ in flags:
@@ -353,6 +332,90 @@ if IHL_LOADED:
                              g["lines"], pick_md])
             ihl_rows_out += 1
     ihl_stats.update({"age_flag_counts": age_flag_counts, "no_eco": no_eco, "n_age_ok": n_age_ok, "report_intervals_written": ihl_rows_out})
+
+
+# ---------------------------------------------------------------- Sands Atlas 2023 (optional input)
+SANDS_CAVEAT = ("BOEM Sands Atlas 2023 update. A sand has depth only at its discovery well (the cross-reference has no depth); other wellbores are listed without depth. "
+                "SS (subsea) is assumed to be feet, positive down, and is converted to MD with the report's own RKB and TVD/MD pairs. "
+                "Volume units are not confirmed and none are shown. Coordinates are NAD27. PIC codes are shown raw.")
+SD_TYPES = {"O": "Oil", "G": "Gas", "B": "Oil and gas"}
+sands_stats = {"loaded": SANDS_LOADED}
+SAND_COLS = ["field", "sand", "sand_name", "chronozone", "play_name", "play_type", "sd_type", "is_discovery", "top_md", "thk", "por", "perm", "sw",
+             "orig_boe", "cum_boe", "res_boe", "pic", "oper_res", "n_rows", "age", "age_flag", "eco", "xchk", "src_rows", "pick_md", "depth_flag", "flag"]
+if SANDS_LOADED:
+    sys.path.insert(0, str(ROOT / "out/sands"))
+    import sands_lib as sl
+    SD = sl.load_sands()
+    sd_df, xr_raw, xr_g, pl_df, cz_df = SD["sands"], SD["xref_raw"], SD["xref"], SD["plays"], SD["chronozones"]
+    chk = pd.read_csv(SAND_CHK, dtype=str, keep_default_na=False)
+    chk_by = {(r["sand_name"], r["api12"], r["report_id"]): r for r in chk.to_dict("records")}
+    # play descriptions come from plays.csv only (join on PLAY code, then on play number)
+    pd_num = dict(zip(pl_df.PLAY_NUMBER, pl_df.PLAY_NAME_DESCRIPTION)); pd_code = dict(zip(pl_df.PLAY, pl_df.PLAY_NAME_DESCRIPTION))
+    play_desc = {}
+    for r in sd_df.drop_duplicates("PLAY_NAME").to_dict("records"):
+        if r["PLAY_NAME"]:
+            play_desc[r["PLAY_NAME"]] = pd_code.get(r["PLAY_NAME"]) or pd_num.get(r["PLAY_NUM"]) or ""
+    sd_recs = sd_df.to_dict("records")
+    sd_by_key = {(r["BOEM_FIELD"], r["SAND"]): r for r in sd_recs}
+    assert len(sd_by_key) == len(sd_recs), "(BOEM_FIELD, SAND) is not unique in sands.csv"
+    entries = {}     # api12 -> {(field, sand): {"sd": sands row | None, "x": grouped xref row | None}}
+    for r in xr_g[xr_g.api12.isin(api12_in_dump)].to_dict("records"):
+        entries.setdefault(r["api12"], {})[(r["BOEM_FIELD"], r["SAND"])] = {"sd": sd_by_key.get((r["BOEM_FIELD"], r["SAND"])), "x": r}
+    n_xref_wellbores = len(entries)
+    for r in sd_recs:
+        if r["WELLAPI"] in api12_in_dump:
+            entries.setdefault(r["WELLAPI"], {}).setdefault((r["BOEM_FIELD"], r["SAND"]), {"sd": r, "x": None})["sd"] = r
+    N = sl.num
+    def rnd(v, k=3):
+        return None if v is None else (int(v) if float(v).is_integer() else round(v, k))
+    n_sand_rows = n_disc_rows = n_md = n_age_ok_s = n_age_mismatch = 0
+    s_flag_counts = {}
+    for (a12, r_id), R in reports.items():
+        R["sands"] = []
+        ent = entries.get(a12)
+        if not ent:
+            continue
+        pk = pick_table(R, dated, age.ics_base_ma, age.ics_top_ma)
+        rev, last_md = reversed_spans(R), last_pick_md(R)
+        rows = []
+        for (fld, snd), e in ent.items():
+            r, x = e["sd"], e["x"]
+            is_disc = bool(r is not None and r["WELLAPI"] == a12)
+            top = ai = pick_md = None; dflag = aflag = ez = xc = ""
+            if is_disc:
+                c = chk_by.get((r["SAND_NAME"], a12, r_id))
+                if c is None:
+                    sys.exit(f"STOP: sand_age_check.csv has no row for {r['SAND_NAME']} {a12} report {r_id}; rerun sand_vs_paleo.py")
+                top, dflag, xc = N(c["sand_md"]), c["depth_flag"], c["class"]
+                if top is not None:
+                    ai, pick_md, af = age_at(pk, rev, top, last_md)
+                    aflag, ez = ";".join(af), eco_at(R["eco"], top)
+                    n_md += 1
+                    n_age_ok_s += ai is not None
+                    n_age_mismatch += (age.age_string[ai] if ai is not None else "") != c["pick_age"]
+                    for f_ in af:
+                        s_flag_counts[f_] = s_flag_counts.get(f_, 0) + 1
+                n_disc_rows += 1
+            if x is not None and x["flag"]:
+                s_flag_counts[x["flag"]] = s_flag_counts.get(x["flag"], 0) + 1
+            g = (lambda k: r[k]) if r is not None else (lambda k: "")
+            rows.append([fld, snd, g("SAND_NAME"), g("CHRONOZONE"), g("PLAY_NAME"), g("PLAY_TYPE"), g("SD_TYPE"), is_disc, rnd(top, 1),
+                         rnd(N(g("THK")), 2), rnd(N(g("POROSITY"))), rnd(N(g("PERMEABILITY")), 1), rnd(N(g("SW"))),
+                         rnd(N(g("ORIGINAL BOE")), 1), rnd(N(g("CUM BOE")), 1), rnd(N(g("BOE RESERVES")), 1),
+                         x["pic_set"] if x else "", x["oper_res_set"] if x else "", int(x["n_rows"]) if x else 0,
+                         nn(ai), aflag, ez, xc, x["src_rows"] if x else "", nn(pick_md), dflag, x["flag"] if x else ""])
+        rows.sort(key=lambda t: (t[8] is None, t[8] or 0, t[0], t[1]))
+        R["sands"] = rows
+        n_sand_rows += len(rows)
+    sands_stats.update({"report_rows": n_sand_rows, "discovery_report_rows": n_disc_rows, "with_md": n_md, "age_ok": n_age_ok_s,
+                        "age_mismatch": n_age_mismatch, "flag_counts": s_flag_counts, "xref_wellbores": n_xref_wellbores,
+                        "discovery_sands": int(sd_df.WELLAPI.isin(api12_in_dump).sum()),
+                        "depth_flags": {k: int(v) for k, v in chk.depth_flag.replace("", "ok").value_counts().items()},
+                        "xref_rows_in": int(xr_raw.WELL_API.isin(api12_in_dump).sum()),
+                        "xref_rows_out": int((~xr_raw.WELL_API.isin(api12_in_dump)).sum()),
+                        "xref_groups_in": int(xr_g.api12.isin(api12_in_dump).sum()),
+                        "xref_dup_rows_in": int(xr_g[xr_g.api12.isin(api12_in_dump)].n_rows.sub(1).sum()),
+                        "xref_not_in_sands": int((xr_g.api12.isin(api12_in_dump) & (xr_g.flag != "")).sum())})
 
 # ---------------------------------------------------------------- per well
 ops = sorted(h.operator.dropna().unique())
@@ -373,7 +436,8 @@ for api10, g in h.sort_values(["api12", "report_id"]).groupby("api10", sort=True
     nflag = {"DATA": 0, "GEO": 0, "AMBIG": 0}
     for x in reps:
         for fr in x["flags"]:
-            nflag[fr[0].split("_")[0]] += 1
+            grp = fr[0].split("_")[0]
+            nflag[grp] = nflag.get(grp, 0) + 1     # XCHK and any future prefix count here without crashing
     props = {
         "a": api10,
         "n": g.well_name.mode().iloc[0],
@@ -397,6 +461,15 @@ for api10, g in h.sort_values(["api12", "report_id"]).groupby("api10", sort=True
                 seen12[x["api12"]] = x["ihl"]
         props["hi"] = sum(len(v) for v in seen12.values())
         props["ht"] = "".join(sorted({c for v in seen12.values() for iv_ in v for c in ("B" if len(iv_[3].split(",")) > 1 else iv_[3]) if c in "OGBC"}))
+    if SANDS_LOADED:
+        props["fx"] = nflag.get("XCHK", 0)
+        seen12 = {}
+        for x in reps:
+            if x["sands"] and x["api12"] not in seen12:
+                seen12[x["api12"]] = x["sands"]
+        props["sn"] = sum(len(v) for v in seen12.values())
+        pts_ = sorted({t[5] for v in seen12.values() for t in v if t[5]})
+        props["sp"] = ("|" + "|".join(pts_) + "|") if pts_ else ""
     lon, lat = float(g.surface_lon.iloc[0]), float(g.surface_lat.iloc[0])
     features.append({"type": "Feature", "geometry": {"type": "Point", "coordinates": [round(lon, 6), round(lat, 6)]},
                      "properties": props})
@@ -465,6 +538,23 @@ if IHL_LOADED:
     meta["keys"]["ht"] = "IHL hydrocarbon types present (O oil, G gas, C condensate, B = IHL 'both', or more than one product code on the interval; the oil and gas filters count B under both)"
 else:
     meta["ihl"] = {"loaded": False}
+if SANDS_LOADED:
+    ptypes = sorted({r for r in sd_df.PLAY_TYPE if r})
+    meta["sands"] = {"loaded": True, "caveat": SANDS_CAVEAT, "colors": IHL_COLORS, "sd_types": SD_TYPES, "cols": SAND_COLS,
+                     "source": "BOEM Gulf of America Gas and Oil Sands Atlas, 2023 update (data/atlas_2023/)",
+                     "play_types": ptypes, "plays": play_desc,
+                     "play_type_plays": {t: sorted({r["PLAY_NAME"] for r in sd_recs if r["PLAY_TYPE"] == t}) for t in ptypes},
+                     "chrono": {c: [d, k] for c, d, k in zip(cz_df.code, cz_df.description, cz_df.kind)},
+                     "xchk_classes": {"AGREE_SERIES": "same epoch and series", "AGREE_EPOCH": "same epoch, different series",
+                                      "CONVENTION_GELASIAN": "paleo Gelasian vs atlas Pliocene (chart convention)",
+                                      "NEAR_PICK": "sand top within 200 ft of a pick whose epoch matches", "CONFLICT": "chronozone and paleo age disagree",
+                                      "NOT_TESTABLE": "no depth, no pick above, or a group chronozone"},
+                     "counts": sands_stats, "wells_with_sands": sum(1 for f in features if f["properties"]["sn"] > 0)}
+    meta["keys"]["sn"] = "Sands Atlas sands listed on the well's bores in the dump (discovery or cross-reference)"
+    meta["keys"]["sp"] = "Sands Atlas play types present, '|'-delimited"
+    meta["keys"]["fx"] = "XCHK (cross-check) flag rows"
+else:
+    meta["sands"] = {"loaded": False}
 dump(meta, DATA / "meta.json")
 
 # ---------------------------------------------------------------- report
@@ -534,6 +624,30 @@ if IHL_LOADED:
     fails += ihl_fail
 else:
     lines += ["", "## IHL hydrocarbon intervals", "", "IHL not loaded (`data/ihl_bbg3/` missing)."]
+if SANDS_LOADED:
+    S2 = sands_stats
+    sc = [("Discovery sands whose WELLAPI is in the dump", S2["discovery_sands"], 4852),
+          ("Xref wellbores (API12) in the dump", S2["xref_wellbores"], 4887),
+          ("Xref rows: in dump + not in dump = total", S2["xref_rows_in"] + S2["xref_rows_out"], len(xr_raw)),
+          ("Xref rows in dump = grouped rows + duplicate rows", S2["xref_groups_in"] + S2["xref_dup_rows_in"], S2["xref_rows_in"]),
+          ("Discovery sand x report rows in check file = in atlas", S2["discovery_report_rows"], int(chk.api12.isin(api12_in_dump).sum())),
+          ("Atlas age at sand top vs sand_age_check.csv pick (mismatches)", S2["age_mismatch"], 0)]
+    sfail = 0
+    lines += ["", "## BOEM Sands Atlas 2023", "",
+              "Input: `data/atlas_2023/*.csv` via `out/sands/sands_lib.py`; discovery-well depth and cross-check class from `out/qa/sand_age/sand_age_check.csv` "
+              "(`sand_vs_paleo.py`); age and ecozone at the sand top from `out/atlas/depth_rules.py`. " + SANDS_CAVEAT, "",
+              "| Check | Built | Expected | Status |", "|---|---|---|---|"]
+    for name, got, exp in sc:
+        ok_ = got == exp; sfail += not ok_
+        lines.append(f"| {name} | {got:,} | {exp:,} | {'PASS' if ok_ else 'FAIL'} |")
+    fails += sfail
+    lines += ["", f"- Sand rows written to report tabs: {S2['report_rows']:,} (a sand repeats on every report tab of its wellbore); discovery rows {S2['discovery_report_rows']:,}, "
+              f"of which {S2['with_md']:,} have a converted MD and {S2['age_ok']:,} an age at the top. Map points with sands: {meta['sands']['wells_with_sands']:,} wells.",
+              f"- Flags (an interval can carry several): " + ", ".join(f"{k} {v:,}" for k, v in sorted(S2["flag_counts"].items())) + ".",
+              f"- Xref rows whose (BOEM_FIELD, SAND) is not in the sands table: {S2['xref_not_in_sands']:,} grouped rows in the dump (listed, with flag SAND_NOT_IN_SANDS_TABLE and no sand attributes).",
+              f"- Play types: {len(ptypes)}; descriptions come from plays.csv (play level), none invented."]
+else:
+    lines += ["", "## BOEM Sands Atlas 2023", "", "Sands atlas not loaded (`data/atlas_2023/` missing)."]
 lines += ["", "## Files", "",
           f"- `data/wells.geojson`: {size(DATA / 'wells.geojson'):.1f} MB",
           f"- `data/ages.json`: {size(DATA / 'ages.json'):.2f} MB",
