@@ -1,6 +1,6 @@
 # Atlas build report
 
-Built 2026-12-12 07:29 by `out/atlas/build.py`.
+Built 2026-12-12 09:36 by `out/atlas/build.py`.
 
 ## Counts vs answer key (`out/ref/explorer_stats.json` unless noted)
 
@@ -16,7 +16,7 @@ Built 2026-12-12 07:29 by `out/atlas/build.py`.
 | Wells with more than one surface coordinate (lat/lon to 6 decimals) | 3 | 3 | PASS |
 | Zero-sample reports | 3,872 | 3,872 | PASS |
 | Ecozone intervals written | 28,321 | 28,321 | PASS |
-| Flag rows written | 27,340 | 27,340 | PASS |
+| Flag rows written | 27,826 | 27,826 | PASS |
 
 Zero-sample reports: 3,872 is the CLAUDE.md figure. Ecozone and flag rows are checked against their source files.
 
@@ -64,6 +64,8 @@ Zero-sample reports: 3,872 is the CLAUDE.md figure. Ecozone and flag rows are ch
 | GEO_MIXED_SECTION | 90 |
 | GEO_REPEATED_SECTION | 1,146 |
 | GEO_SALT_OR_STRUCTURE_CONTEXT | 5,980 |
+| XCHK_SAND_AGE_CONFLICT | 209 |
+| XCHK_SAND_AGE_CONVENTION | 277 |
 
 ## IHL hydrocarbon intervals
 
@@ -101,9 +103,27 @@ Palette (light, surface #ffffff, categorical): 4 slots
 
 The amber contrast WARN (2.05:1 on white) is covered by the legend, tooltips and table, which always name the type; pay intervals are outlined, perforations solid.
 
+## BOEM Sands Atlas 2023
+
+Input: `data/atlas_2023/*.csv` via `out/sands/sands_lib.py`; discovery-well depth and cross-check class from `out/qa/sand_age/sand_age_check.csv` (`sand_vs_paleo.py`); age and ecozone at the sand top from `out/atlas/depth_rules.py`. BOEM Sands Atlas 2023 update. A sand has depth only at its discovery well (the cross-reference has no depth); other wellbores are listed without depth. SS (subsea) is assumed to be feet, positive down, and is converted to MD with the report's own RKB and TVD/MD pairs. Volume units are not confirmed and none are shown. Coordinates are NAD27. PIC codes are shown raw.
+
+| Check | Built | Expected | Status |
+|---|---|---|---|
+| Discovery sands whose WELLAPI is in the dump | 4,852 | 4,852 | PASS |
+| Xref wellbores (API12) in the dump | 4,887 | 4,887 | PASS |
+| Xref rows: in dump + not in dump = total | 69,800 | 69,800 | PASS |
+| Xref rows in dump = grouped rows + duplicate rows | 11,865 | 11,865 | PASS |
+| Discovery sand x report rows in check file = in atlas | 5,704 | 5,704 | PASS |
+| Atlas age at sand top vs sand_age_check.csv pick (mismatches) | 0 | 0 | PASS |
+
+- Sand rows written to report tabs: 13,479 (a sand repeats on every report tab of its wellbore); discovery rows 5,704, of which 4,166 have a converted MD and 3,871 an age at the top. Map points with sands: 5,469 wells.
+- Flags (an interval can carry several): ABOVE_FIRST_PICK 221, AGE_ORDER_REVERSED 17, BELOW_LAST_PICK 1,018, BELOW_LAST_SAMPLE 240, NO_DATED_PICKS 57, SAND_NOT_IN_SANDS_TABLE 177.
+- Xref rows whose (BOEM_FIELD, SAND) is not in the sands table: 154 grouped rows in the dump (listed, with flag SAND_NOT_IN_SANDS_TABLE and no sand attributes).
+- Play types: 11; descriptions come from plays.csv (play level), none invented.
+
 ## Files
 
-- `data/wells.geojson`: 3.1 MB
+- `data/wells.geojson`: 3.4 MB
 - `data/ages.json`: 0.13 MB
-- `data/detail/*.json`: 100 shards, 27.5 MB total, largest 0.43 MB
+- `data/detail/*.json`: 100 shards, 30.1 MB total, largest 0.45 MB
 - PALEO AGE strings missing from age_map: 0

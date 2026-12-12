@@ -12,7 +12,7 @@
   --surface-0: #f5f3ee; --surface-1: #ffffff; --line: #dedad2; --line-soft: #ebe8e1;
   --text-primary: #191919; --text-secondary: #666666; --text-muted: #8a8a8a;
   --bin-none: #b5b5b5;  /* age colours come from data/meta.json (official ICS chart colours) */
-  --data: #dc3c3d; --geo: #6a4ce2; --ambig: #c98a00;
+  --data: #dc3c3d; --geo: #6a4ce2; --ambig: #c98a00; --xchk: #0b7285;
   --series-1: #257de0; --series-2: #f47230; --series-3: #00b894; --series-4: #f2a600;
   --series-5: #ee7fac; --series-6: #008a17; --series-7: #6a4ce2; --series-8: #ec4647;
   --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
@@ -104,7 +104,11 @@ p.lead { font-size: 14.5px; margin: 6px 0 12px; }
 a { color: #1b64be; }
 .hcm { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; border: 1.5px solid; }
 .hc-cav { font-size: 12px; color: var(--text-secondary); background: #f7f1df; border-radius: 6px; padding: 6px 9px; margin: 4px 0 8px; }
-table.hc td, table.hc th { font-size: 11.5px; }
+table.hc td, table.hc th, table.sd td, table.sd th { font-size: 11.5px; }
+.sdm { display: inline-block; width: 6px; height: 11px; margin-right: 4px; vertical-align: -2px; border: 1.5px dashed; background-image: repeating-linear-gradient(45deg, currentColor 0 1.5px, transparent 1.5px 4px); }
+.disc { font: 10px var(--mono); color: #fff; background: var(--xchk); border-radius: 3px; padding: 0 4px; margin-left: 4px; }
+.xc { font: 10px var(--mono); border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; white-space: nowrap; display: inline-block; }
+.xc.bad { border-color: var(--xchk); color: var(--xchk); font-weight: 700; }
 table.hc .vol { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .flagchip { font: 10px var(--mono); background: var(--line-soft); border-radius: 3px; padding: 0 4px; margin-right: 3px; white-space: nowrap; display: inline-block; }
 #err { display: none; position: fixed; inset: 52px 0 0 0; background: var(--surface-0); padding: 40px; z-index: 50; }
@@ -130,6 +134,8 @@ table.hc .vol { white-space: nowrap; font-variant-numeric: tabular-nums; }
       <button class="chip" data-f="zero" aria-pressed="false"><span class="sw" style="background:var(--ambig)"></span>No sample range recorded</button>
       <button class="chip" data-f="ihl" aria-pressed="false"><span class="sw" style="background:#008a17"></span>Has IHL hydrocarbons</button>
       <select class="chip" id="ihltype" aria-label="IHL hydrocarbon type"><option value="">any type</option><option value="oil">oil</option><option value="gas">gas</option></select>
+      <button class="chip" data-f="sands" aria-pressed="false"><span class="sw" style="background:var(--xchk)"></span>Has atlas sands</button>
+      <select class="chip" id="playtype" aria-label="Sands atlas play type"><option value="">any play type</option></select>
       <select class="chip" id="area" aria-label="Area"><option value="">All areas</option></select>
       <span id="count">–</span>
     </div>
@@ -157,13 +163,23 @@ const ecoLabel = z => z === "" || z == null ? null : (IHLM() && IHLM().eco_label
 const IHL_FLAGTEXT = { ABOVE_FIRST_PICK: "above the first dated pick: no age", BELOW_LAST_PICK: "below the last dated pick: age carried from it",
   AGE_ORDER_REVERSED: "in a reversed or repeated segment: no age", NO_DATED_PICKS: "report has no dated pick: no age",
   BELOW_LAST_SAMPLE: "interval top is deeper than the deepest paleo row (pick) in this report; this is not the header HIGH/LOW SAMPLE range", MULTI_ROW_INTERVAL: "several IHL rows share this interval" };
+const SM = () => (META && META.sands && META.sands.loaded) ? META.sands : null;
+const sandObj = a => Object.fromEntries(SM().cols.map((c, j) => [c, a[j]]));
+const sdColor = t => (SM() && SM().colors[t]) || "#8a8a8a";
+const sdName = t => (SM() && SM().sd_types[t]) || "type not stated";
+const czText = c => { if (!c) return null; const z = SM().chrono[c]; return z ? z[0] : "not in the chronozone table"; };
+const SAND_FLAGTEXT = { ...IHL_FLAGTEXT, BELOW_LAST_SAMPLE: "sand top is deeper than the deepest paleo row (pick) in this report; this is not the header HIGH/LOW SAMPLE range",
+  NO_TVD_PAIRS: "fewer than 2 TVD/MD pairs in this report: no depth", DEPTH_OUT_OF_RANGE: "sand TVD is more than 500 ft outside this report's TVD range: no depth",
+  MD_EXTRAPOLATED: "sand top is within 500 ft outside the report's TVD range: MD extrapolated", SS_BELOW_TD: "SS is deeper than the wellbore's TD in the header: no depth",
+  SAND_NOT_IN_SANDS_TABLE: "cross-reference lists this field and sand, but the sands table has no such row" };
 const GRP = { DATA: { v: "--data", label: "Possible data errors", short: "D", sub: "may be recording errors" },
               GEO:  { v: "--geo",  label: "Geological observations", short: "G", sub: "not errors – read as geology" },
-              AMBIG:{ v: "--ambig",label: "Ambiguous", short: "A", sub: "could be either" } };
+              AMBIG:{ v: "--ambig",label: "Ambiguous", short: "A", sub: "could be either" },
+              XCHK: { v: "--xchk", label: "Cross-checks with BOEM sands atlas", short: "X", sub: "observations, not errors", chart: false } };
 
 let META, AGES, WELLS, FEATS, map;
 const shardCache = {};
-const state = { geo: false, data: false, zero: false, ihl: false, ihlType: "", area: "", binsOff: new Set(), well: null, rep: 0 };
+const state = { geo: false, data: false, zero: false, ihl: false, ihlType: "", sands: false, playType: "", area: "", binsOff: new Set(), well: null, rep: 0 };
 
 async function getJSON(u) { const r = await fetch(u); if (!r.ok) throw new Error(u + " " + r.status); return r.json(); }
 
@@ -181,6 +197,7 @@ async function init() {
     p._s = [p.a, p.w12, p.n, p.ar + " " + p.b, p.l, META.operators[p.o] || ""].join(" | ").toLowerCase(); });
   const areas = [...new Set(FEATS.map(f => f.properties.ar))].sort();
   $("#area").insertAdjacentHTML("beforeend", areas.map(a => `<option>${esc(a)}</option>`).join(""));
+  if (SM()) $("#playtype").insertAdjacentHTML("beforeend", SM().play_types.map(t => `<option value="${esc(t)}">${esc(t)} (${SM().play_type_plays[t].length} play${SM().play_type_plays[t].length > 1 ? "s" : ""})</option>`).join(""));
   buildMap();
   bindUI();
   route();
@@ -238,6 +255,8 @@ function filterPass(p) {
   if (state.ihl && !(p.hi > 0)) return false;
   if (state.ihl && state.ihlType === "oil" && !/[OB]/.test(p.ht || "")) return false;
   if (state.ihl && state.ihlType === "gas" && !/[GB]/.test(p.ht || "")) return false;
+  if (state.sands && !(p.sn > 0)) return false;
+  if (state.sands && state.playType && !(p.sp || "").includes("|" + state.playType + "|")) return false;
   if (state.binsOff.has(p.s)) return false;
   return true;
 }
@@ -250,6 +269,8 @@ function applyFilter() {
   if (state.ihl) f.push([">", ["get", "hi"], 0]);
   if (state.ihl && state.ihlType === "oil") f.push(["any", ["in", "O", ["get", "ht"]], ["in", "B", ["get", "ht"]]]);
   if (state.ihl && state.ihlType === "gas") f.push(["any", ["in", "G", ["get", "ht"]], ["in", "B", ["get", "ht"]]]);
+  if (state.sands) f.push([">", ["get", "sn"], 0]);
+  if (state.sands && state.playType) f.push(["in", "|" + state.playType + "|", ["get", "sp"]]);
   if (state.binsOff.size) f.push(["!", ["in", ["get", "s"], ["literal", [...state.binsOff]]]]);
   if (map && map.getLayer("wells")) map.setFilter("wells", f.length > 1 ? f : null);
   const counts = {}; let shown = 0;
@@ -261,6 +282,7 @@ function applyFilter() {
   }
   $("#count").textContent = `${shown.toLocaleString("en-US")} of ${FEATS.length.toLocaleString("en-US")} wells shown`;
   if (!IHLM()) { const c = document.querySelector('.chip[data-f="ihl"]'); if (c) c.style.display = "none"; $("#ihltype").style.display = "none"; }
+  if (!SM()) { const c = document.querySelector('.chip[data-f="sands"]'); if (c) c.style.display = "none"; $("#playtype").style.display = "none"; }
   renderLegend(counts);
 }
 function renderLegend(counts) {
@@ -295,6 +317,9 @@ function bindUI() {
     const k = b.dataset.f; state[k] = !state[k]; b.setAttribute("aria-pressed", state[k]); applyFilter(); }));
   $("#ihltype").addEventListener("change", e => { state.ihlType = e.target.value;
     if (state.ihlType) { state.ihl = true; document.querySelector('.chip[data-f="ihl"]').setAttribute("aria-pressed", "true"); }
+    applyFilter(); });
+  $("#playtype").addEventListener("change", e => { state.playType = e.target.value;
+    if (state.playType) { state.sands = true; document.querySelector('.chip[data-f="sands"]').setAttribute("aria-pressed", "true"); }
     applyFilter(); });
   $("#area").addEventListener("change", e => { state.area = e.target.value; applyFilter();
     if (state.area) { const fs = FEATS.filter(f => f.properties.ar === state.area); fitTo(fs); } });
@@ -363,6 +388,7 @@ function renderOverview() {
       <div><span class="lbl">Distinct age strings</span><b>${fmtN(AGES.rows.length)}</b></div>
     </div>
     ${IHLM() ? `<p class="prose" style="font-size:13px"><b>${fmtN(IHLM().wells_with_ihl)} wells</b> have hydrocarbon intervals from BOEM's Indicated Hydrocarbon List (use the “Has IHL hydrocarbons” chip). ${esc(IHLM().caveat)}</p>` : ""}
+    ${SM() ? `<p class="prose" style="font-size:13px"><b>${fmtN(SM().wells_with_sands)} wells</b> have reservoir sands from the BOEM Sands Atlas 2023 (use the “Has atlas sands” chip and play type selector). Depth is only known at each sand's discovery well; see <a href="#expect">What to expect</a>.</p>` : ""}
     <h3>How to read it</h3>
     <div class="prose"><ul>
       <li><b>Colour</b> is the series of the oldest dated pick in the well, in the official ICS chart colours. Click the legend to hide a series.</li>
@@ -453,13 +479,16 @@ function reportHTML(R, p, W) {
       <span><svg width="12" height="12"><circle cx="6" cy="6" r="4" fill="#fff" stroke="#191919" stroke-width="1.5"/></svg>POS pick</span>
       <span><svg width="22" height="6"><line x1="1" y1="3" x2="21" y2="3" stroke="#191919" stroke-width="2"/></svg>age span</span>
       ${(R.ihl || []).length ? `<span><svg width="14" height="12"><rect x="3" y="1" width="8" height="10" fill="#008a17" stroke="#008a17" stroke-width="1.6"/></svg>IHL perforations (solid)</span><span><svg width="14" height="12"><rect x="3" y="1" width="8" height="10" fill="#fff" stroke="#008a17" stroke-width="1.6"/></svg>IHL pay (outlined)</span><span style="color:var(--text-secondary)">colour = type: ${Object.entries(IHLM().types).map(([k, v]) => `<span class="hcm" style="border-color:${ihlColor(k)};background:${ihlColor(k)};margin-left:4px"></span>${esc(v.toLowerCase())}`).join(" ")}</span>` : ""}
-      ${Object.entries(GRP).map(([k, g]) => `<span><span class="issues"><span class="tag" style="background:${css(g.v)}">${g.short}</span></span>${g.label.toLowerCase()}</span>`).join("")}
+      ${(R.sands || []).some(a => a[8] != null) ? `<span><svg width="14" height="12"><rect x="4" y="1" width="6" height="10" fill="url(#hatkey)" stroke="#555" stroke-width="1.2" stroke-dasharray="2 1"/></svg>atlas sand (narrow, hatched; colour = oil, gas or both)</span>` : ""}
+      ${Object.entries(GRP).filter(([, g]) => g.chart !== false).map(([k, g]) => `<span><span class="issues"><span class="tag" style="background:${css(g.v)}">${g.short}</span></span>${g.label.toLowerCase()}</span>`).join("")}
     </div>
     <p style="font-size:12px;color:var(--text-secondary);margin:6px 2px">${plotted} of ${R.picks.length} rows plotted: only stage picks with ICS ages from age_map.csv go on the age axis. Markers, lithology, formations and boundaries are in the table below. Left strip = ecozone code (no code table exists). Depth = MD in ft.</p>
     <h3>Issues</h3>
     ${issuesHTML(R)}
     <h3>Hydrocarbons (IHL)</h3>
     ${hcHTML(R, p, W)}
+    <h3>Reservoir sands (BOEM Sands Atlas 2023)</h3>
+    ${sandsHTML(R, p, W)}
     <h3>Report header</h3>
     ${facts}
     <h3>Picks (${R.picks.length})</h3>
@@ -497,14 +526,42 @@ function hcHTML(R, p, W) {
     <p style="font-size:11.5px;color:var(--text-secondary)">Sorted by top MD. Volumes are shown as reported, with no unit conversion (the IHL introduction does not state units). Where several records share one interval, volumes are summed over the rows (separate completion or production records, as listed). Age = the dated pick directly above the interval top in this report, carried downward; ecozone = the interval covering the top.</p>`;
 }
 
+function sandsHTML(R, p, W) {
+  const S = SM();
+  if (!S) return `<p class="ns">Sands atlas not loaded (data/atlas_2023/ was missing when the atlas was built).</p>`;
+  const rows = (R.sands || []).map(sandObj), cav = `<div class="hc-cav">${esc(S.caveat)}</div>`;
+  if (!rows.length) return cav + `<p class="ns" style="margin:4px 0">${p.sn > 0 ? "No sands listed for this bore (other bores of this well have some)." : "No sands listed for this well."}</p>`;
+  const v = x => x == null || x === "" ? "–" : x;
+  const ageCell = o => { if (!o.is_discovery) return '<span class="ns">depth not in atlas for this well</span>';
+    const a = o.age != null ? age(o.age) : null;
+    if (a) return `${esc(a.stage || a.epoch)} <span class="kind">${esc(a.epoch || "")}</span><br><span class="kind">${a.base_ma}–${a.top_ma} Ma · pick at ${fmtN(o.pick_md)} ft</span>`;
+    const f = (o.age_flag || "").split(";").find(x => ["ABOVE_FIRST_PICK", "AGE_ORDER_REVERSED", "NO_DATED_PICKS"].includes(x)) || o.depth_flag;
+    return `<span class="ns">${esc(f ? SAND_FLAGTEXT[f] || f : "no age")}</span>`; };
+  const body = rows.map(o => { const c = sdColor(o.sd_type);
+    const fl = [o.depth_flag, ...(o.age_flag || "").split(";"), o.flag].filter(Boolean).map(x => `<span class="flagchip" title="${esc(SAND_FLAGTEXT[x] || "")}">${esc(x)}</span>`).join("");
+    const pl = o.play_name ? `${esc(o.play_name)}<br><span class="kind" title="${esc(S.plays[o.play_name] || "")}">${esc(S.plays[o.play_name] || "")}</span>` : '<span class="ns">–</span>';
+    const xc = o.xchk ? `<span class="xc ${o.xchk === "CONFLICT" ? "bad" : ""}" title="${esc(S.xchk_classes[o.xchk] || "")}">${esc(o.xchk)}</span>` : '<span class="ns">–</span>';
+    return `<tr data-top="${o.top_md ?? ""}"><td><span class="sdm" style="color:${c};border-color:${c}"></span>${esc(o.field)} ${esc(o.sand)}${o.is_discovery ? '<span class="disc" title="discovery well of this sand">discovery</span>' : ""}<br><span class="kind">${esc(o.sand_name || "not in sands table")} · ${esc(sdName(o.sd_type))}</span></td>
+      <td>${o.chronozone ? `${esc(o.chronozone)}<br><span class="kind">${esc(czText(o.chronozone))}</span>` : '<span class="ns">–</span>'}</td>
+      <td>${pl}</td>
+      <td class="num">${o.top_md != null ? fmtN(o.top_md) : '<span class="ns">–</span>'}<br><span class="kind">thk ${v(o.thk)}</span></td>
+      <td class="num">${v(o.por)} / ${v(o.perm)} / ${v(o.sw)}</td>
+      <td class="num"><span class="vol">orig ${fmtN(o.orig_boe) ?? "–"}<br>cum ${fmtN(o.cum_boe) ?? "–"}<br>res ${fmtN(o.res_boe) ?? "–"}</span></td>
+      <td>${ageCell(o)}</td><td>${o.is_discovery && o.top_md != null ? (o.eco === "" ? '<span class="ns">none</span>' : `${esc(o.eco)} ${esc(ecoLabel(o.eco) || "")}`) : '<span class="ns">–</span>'}</td>
+      <td>${xc}</td><td><span class="kind">${esc(o.pic || "–")}</span><br><span class="kind">${o.n_rows ? o.n_rows + " row" + (o.n_rows > 1 ? "s" : "") : ""}</span></td>
+      <td>${fl}<br><span class="src" style="margin:0">sands.csv${o.src_rows ? " · xref.csv rows " + esc(o.src_rows.length > 40 ? o.src_rows.slice(0, 40) + "…" : o.src_rows) : ""}</span></td></tr>`; }).join("");
+  return cav + `<table class="picks sd"><thead><tr><th>Sand</th><th>Chronozone</th><th>Play</th><th>MD (ft)</th><th>Por / perm / Sw</th><th>Volumes</th><th>Age at top</th><th>Ecozone</th><th>Cross-check</th><th>PIC</th><th>Flags · source</th></tr></thead><tbody>${body}</tbody></table>
+    <p style="font-size:11.5px;color:var(--text-secondary)">Sorted by MD, then field and sand. Depth exists only for the sand's discovery well; sands from the cross-reference have no depth in the atlas. Volumes are original, cumulative and remaining (reserves) as reported, with no unit labels. Age = the dated pick directly above the sand top in this report, carried downward; ecozone = the interval covering the top. Cross-check compares the atlas chronozone (epoch and series read from its description) with that pick; it is an observation, not an error. PIC codes are shown as stored, uninterpreted. Type: SD_TYPE O / G / B read as oil / gas / both.</p>`;
+}
+
 function issuesHTML(R) {
   if (!R.flags.length) return `<p class="ns" style="margin:4px 0">No flags on this report.</p>`;
-  const by = { DATA: [], GEO: [], AMBIG: [] };
-  R.flags.forEach(f => by[f[0].split("_")[0]].push(f));
+  const by = { DATA: [], GEO: [], AMBIG: [], XCHK: [] };
+  R.flags.forEach(f => { const g = f[0].split("_")[0]; (by[g] = by[g] || []).push(f); });
   return `<div class="issues">${Object.entries(by).filter(([, l]) => l.length).map(([g, l]) => {
-    const G = GRP[g];
+    const G = GRP[g] || { v: "--text-muted", label: g, short: "?", sub: "" };
     const li = f => { const [code, a, b, va, vb, note, corr] = f;
-      const depth = a && a !== "0" ? (b && b !== a && b !== "" ? `${fmtN(a)}–${fmtN(b)} ft` : `${fmtN(a)} ft`) : "";
+      const depth = code.startsWith("XCHK_") ? `sand top ${fmtN(a) || "–"} ft · pick at ${fmtN(b) || "–"} ft` : a && a !== "0" ? (b && b !== a && b !== "" ? `${fmtN(a)}–${fmtN(b)} ft` : `${fmtN(a)} ft`) : "";
       return `<li><b>${esc(META.flag_text[code] || code)}</b> <span class="d">${esc(depth)}</span><br><span class="d">${esc(note)}</span>${corr ? `<br><span class="d">Nearby markers: ${esc(corr)}</span>` : ""} <span class="src">${esc(code)}</span></li>`; };
     const head = l.slice(0, 6).map(li).join(""), rest = l.slice(6).map(li).join("");
     return `<div class="grp"><span class="tag" style="background:${css(G.v)}">${G.short}</span>${G.label} (${l.length}) <small>${G.sub}</small></div>
@@ -536,8 +593,9 @@ function drawChart(R) {
   const box = $("#chart"), tip = box.querySelector(".tip");
   const pts = R.picks.map(k => ({ k, a: age(k[5]) })).filter(d => isDated(d.a) && d.k[1] > 0);
   const W = 410, Hh = Math.max(300, Math.min(520, 260 + pts.length * 4));
-  const HC = (R.ihl || []).map(ihlObj).filter(o => o.top != null), m = { l: 34, r: HC.length ? 50 : 30, t: 30, b: 18 }, ecoW = 14, x0 = m.l + ecoW + 8, x1 = W - m.r;
-  const allMd = [...R.picks.map(k => k[1]).filter(v => v > 0), ...R.eco.flatMap(e => [e[1], e[2]]).filter(v => v > 0), ...HC.flatMap(o => [o.top, o.base]).filter(v => v > 0)];
+  const HC = (R.ihl || []).map(ihlObj).filter(o => o.top != null), SN = (R.sands || []).map(sandObj).filter(o => o.top_md != null);
+  const m = { l: 34, r: (HC.length ? 50 : 30) + (SN.length ? 14 : 0), t: 30, b: 18 }, ecoW = 14, x0 = m.l + ecoW + 8, x1 = W - m.r;
+  const allMd = [...R.picks.map(k => k[1]).filter(v => v > 0), ...R.eco.flatMap(e => [e[1], e[2]]).filter(v => v > 0), ...HC.flatMap(o => [o.top, o.base]).filter(v => v > 0), ...SN.flatMap(o => [o.top_md, o.top_md + (o.thk || 0)]).filter(v => v > 0)];
   if (!allMd.length) { box.insertAdjacentHTML("beforeend", `<p class="ns" style="padding:20px">No depths to plot.</p>`); return; }
   const dMin = Math.min(...allMd), dMax = Math.max(...allMd), pad = Math.max(50, (dMax - dMin) * 0.04);
   const y = v => m.t + (v - (dMin - pad)) / ((dMax + pad) - (dMin - pad)) * (Hh - m.t - m.b);
@@ -551,6 +609,8 @@ function drawChart(R) {
   const tr = v => Math.log10(v + off), xr0 = tr(domMin), xr1 = tr(domMax);
   const x = v => x0 + (tr(v) - xr0) / (xr1 - xr0) * (x1 - x0);
   let s = `<svg viewBox="0 0 ${W} ${Hh}" role="img" aria-label="Age versus depth for report">`;
+  s += `<defs><pattern id="hatkey" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="4" height="4" fill="#fff"/><line x1="0" y1="0" x2="0" y2="4" stroke="#555" stroke-width="2"/></pattern>` +
+    [...new Set(SN.map(o => sdColor(o.sd_type)))].map(c => `<pattern id="hat${c.slice(1)}" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="4" height="4" fill="#fff"/><line x1="0" y1="0" x2="0" y2="4" stroke="${c}" stroke-width="2"/></pattern>`).join("") + `</defs>`;
   let lastNum = -1e9;
   s += `<text x="${x(domMin)}" y="${m.t - 4}" text-anchor="middle" style="font-size:8.5px;fill:#999">${domMin}</text>`;
   lastNum = x(domMin);
@@ -591,7 +651,7 @@ function drawChart(R) {
   const seen = new Set();
   R.flags.forEach(f => {
     const g = f[0].split("_")[0], md = Number(f[1]);
-    if (!(md > 0)) return;
+    if (!(md > 0) || !GRP[g] || GRP[g].chart === false) return;
     const off = { DATA: 0, GEO: 10, AMBIG: 20 }[g], yy = y(md), c = css(GRP[g].v);
     const key = g + Math.round(yy / 11); if (seen.has(key)) return; seen.add(key);  // one marker per ~11 px
     s += `<g class="hit" data-tip="${esc(`<b>${META.flag_text[f[0]] || f[0]}</b><br>${fmtN(md)} ft · ${f[5]}`)}"><rect x="${x1 + 2 + off * 0.0 + (off / 10) * 9}" y="${yy - 5}" width="8" height="10" rx="2" fill="${c}"/><text x="${x1 + 6 + (off / 10) * 9}" y="${yy + 3}" text-anchor="middle" style="fill:#fff;font-size:7px;font-weight:700">${GRP[g].short}</text></g>`;
@@ -605,6 +665,14 @@ function drawChart(R) {
         (o.cat === "PRODUCED" ? `<br>Volumes as reported: oil ${fmtN(o.oil) ?? "–"}, gas ${fmtN(o.gas) ?? "–"}, water ${fmtN(o.wtr) ?? "–"}${o.n > 1 ? " (summed over " + o.n + " rows)" : ""}` : "") +
         `<br>${esc(o.file)} line ${o.lines.join(", ")}`;
       s += `<rect class="hit" data-tip="${esc(tipH)}" x="${tx}" y="${ya}" width="8" height="${yb - ya}" fill="${solid ? c : "#fff"}" fill-opacity="${solid ? 1 : 0.6}" stroke="${c}" stroke-width="1.6"/>`; });
+  }
+  if (SN.length) {
+    const sx = x1 + (HC.length ? 38 : 32);
+    s += `<text x="${sx + 3}" y="${m.t - 4}" text-anchor="middle" style="font-size:8.5px;fill:#555;font-weight:600">SD</text>`;
+    SN.forEach(o => { const c = sdColor(o.sd_type), ya = y(o.top_md), yb = Math.max(y(o.top_md + (o.thk || 0)), ya + 4), a = o.age != null ? age(o.age) : null;
+      const tipS = `<b>${esc(o.sand_name || o.field + " " + o.sand)}</b> · ${esc(sdName(o.sd_type))}<br>Atlas sand top ${fmtN(o.top_md)} ft MD, thickness ${o.thk ?? "–"} (as reported)<br>Chronozone ${esc(o.chronozone || "–")} ${esc(czText(o.chronozone) || "")}<br>Play ${esc(o.play_name || "–")} (${esc(o.play_type || "–")})` +
+        `<br>Porosity ${o.por ?? "–"} · perm ${o.perm ?? "–"} · Sw ${o.sw ?? "–"}<br>Age at top: ${a ? esc(a.stage || a.epoch) + " " + a.base_ma + "–" + a.top_ma + " Ma" : "none"} · Ecozone: ${esc(o.eco === "" ? "none" : o.eco)}<br>Cross-check: ${esc(o.xchk || "–")}`;
+      s += `<rect class="hit" data-tip="${esc(tipS)}" x="${sx}" y="${ya}" width="7" height="${yb - ya}" fill="url(#hat${c.slice(1)})" stroke="${c}" stroke-width="1.4" stroke-dasharray="2 1"/>`; });
   }
   if (!pts.length) s += `<text x="${(x0 + x1) / 2}" y="${Hh / 2}" text-anchor="middle" style="font-size:12px">No dated stage picks in this report</text>`;
   s += `</svg>`;
@@ -651,6 +719,14 @@ function renderExpect() {
     <li><b>Type “oil and gas”</b> (purple, code B) means the IHL lists both, or the interval has more than one product code across its grouped rows. The oil and gas selector on the map counts these wells under both oil and gas.</li>
     <li><b>BELOW_LAST_SAMPLE</b> means the interval top is deeper than the deepest paleo row in that report. It is not tied to the header HIGH/LOW SAMPLE range; reports with no sample range recorded (HIGH = LOW = 0) can carry it.</li>
     <li>Colours: oil green, gas red, condensate amber, both purple. Perforations are solid, pay intervals outlined. The legend and tooltips always name the type.</li></ul>` : ""}
+  ${SM() ? `<h3>Reservoir sands (BOEM Sands Atlas 2023)</h3><ul>
+    <li>${esc(SM().source)}: ${fmtN(SM().counts.discovery_sands)} sands have their discovery well in the paleo dump, and ${fmtN(SM().counts.xref_wellbores)} dump wellbores appear in the atlas's operator cross-reference. ${fmtN(SM().wells_with_sands)} map wells carry at least one sand.</li>
+    <li><b>Depth only at discovery wells.</b> The atlas gives one subsea depth (SS) per sand, for its discovery well. The same sand listed for other wellbores (from the cross-reference) has no depth in the atlas and is shown as “depth not in atlas for this well”.</li>
+    <li><b>SS is converted to MD</b> with each report's own RKB (TVD = SS + RKB) and its TVD/MD pairs, by linear interpolation. SS is <b>assumed</b> to be feet, positive down. That check (SS above the header TVD − RKB) passed for most discovery sands but missed the 99 % target (see <code>out/qa/sand_age/summary.md</code>). The ${fmtN(SM().counts.depth_flags.SS_BELOW_TD || 0)} sand × report rows whose SS is deeper than the wellbore's recorded TD get no depth (SS_BELOW_TD). Sands with fewer than two TVD/MD pairs, or more than 500 ft outside the report's TVD range, also get no depth.</li>
+    <li><b>Units:</b> volumes are unit-unconfirmed and shown as reported; thickness is drawn as if it were feet of MD. <b>Coordinates are NAD27.</b></li>
+    <li><b>Cross-reference duplicates</b> (same well, field and sand repeated, often with other operators or PIC codes) are grouped into one row with the row count and every source row listed. <b>PIC</b> codes (S01, D01, …) are shown raw; their meaning is not documented.</li>
+    <li><b>BOEM chronozones are marker-defined</b>, so their boundaries differ from the ICS chart used for the paleo ages. BOEM places the Gelasian in the Pliocene; ICS puts it in the Pleistocene. Those cases are labelled CONVENTION_GELASIAN, not conflicts.</li>
+    <li><b>Cross-checks</b> compare the chronozone's epoch and series (read from its description text, no ages) with the paleo age at the sand top. They are observations, not data errors, and appear in Issues as “Cross-checks with BOEM sands atlas”. Classes: ${Object.entries(SM().xchk_classes).map(([k, v]) => `<b>${esc(k)}</b> (${esc(v)})`).join("; ")}. Reports with no sample range recorded are kept and counted like the others.</li></ul>` : ""}
   <h3>Flags</h3><ul>
     <li><span style="color:var(--data)"><b>Possible data errors</b></span> may be recording mistakes. <span style="color:var(--geo)"><b>Geological observations</b></span> (hiatuses, reversed, repeated or mixed section, salt context) are geology to read, not errors. <span style="color:var(--ambig)"><b>Ambiguous</b></span> could be either.</li>
     <li>Thresholds are untested defaults: 5 Ma or 3 skipped stages for a hiatus, 500 ft window for nearby markers, an assumed 30 ft sample spacing.</li>
