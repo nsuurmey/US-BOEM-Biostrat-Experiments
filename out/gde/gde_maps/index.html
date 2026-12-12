@@ -20,7 +20,7 @@ header h1 span { font-weight:400; color:var(--text2); }
 #tabs button[aria-pressed="true"] .n { color:#ccc; }
 main { position:relative; height:calc(100% - 52px - var(--hh,0px) - 58px); min-height:300px; }
 #map { position:absolute; inset:0; }
-#panel { position:absolute; top:10px; left:10px; width:290px; max-height:calc(100% - 20px); overflow:auto; background:rgba(255,255,255,.96); border:1px solid var(--line); border-radius:8px; padding:10px 12px; font-size:12.5px; z-index:2; }
+#panel { position:absolute; top:10px; left:10px; width:320px; max-height:calc(100% - 20px); overflow:auto; background:rgba(255,255,255,.96); border:1px solid var(--line); border-radius:8px; padding:10px 12px; font-size:12.5px; z-index:2; }
 #panel h2 { font-size:13px; margin:0 0 4px; }
 .sw { display:flex; align-items:center; gap:7px; margin:2px 0; }
 .sw i { width:14px; height:14px; border:1px solid #1a1a1a; border-radius:3px; flex:none; }
@@ -30,6 +30,17 @@ main { position:relative; height:calc(100% - 52px - var(--hh,0px) - 58px); min-h
 .row { margin:8px 0 0; display:flex; flex-direction:column; gap:3px; }
 label { display:flex; gap:6px; align-items:center; cursor:pointer; }
 .stat { color:var(--text2); font-size:12px; margin-top:6px; }
+details.flt { margin-top:8px; border-top:1px solid var(--line); padding-top:6px; }
+details.flt summary { cursor:pointer; font-weight:600; font-size:12.5px; }
+.flt input[type=text], .flt input[type=number], .flt select { font:inherit; font-size:12px; padding:2px 5px; border:1px solid var(--line); border-radius:4px; }
+.flt input[type=number] { width:62px; }
+.flt .line { display:flex; gap:6px; align-items:center; margin:4px 0; flex-wrap:wrap; }
+.chips { display:flex; flex-wrap:wrap; gap:3px; }
+.chips label { border:1px solid var(--line); border-radius:10px; padding:0 7px; font-size:12px; background:#fff; }
+.flagrow { display:flex; gap:6px; align-items:flex-start; margin:2px 0; font-size:12px; }
+.flagrow small { color:var(--text2); display:block; }
+#match { font-weight:600; margin-top:6px; }
+#reset { font:inherit; font-size:12px; padding:2px 8px; margin-left:6px; cursor:pointer; }
 footer { height:58px; padding:6px 16px; font-size:11.5px; color:#333; border-top:1px solid var(--line); overflow:auto; }
 .maplibregl-popup-content { font-size:12px; font-family:var(--sans); }
 .maplibregl-popup-content code { font-family:var(--mono); }
@@ -52,12 +63,43 @@ footer { height:58px; padding:6px 16px; font-size:11.5px; color:#333; border-top
       <label><input type="checkbox" id="c-zero" checked> wells only in zero-sample reports</label>
     </div>
     <div class="stat" id="stat"></div>
+    <details class="flt" open>
+      <summary>Find wells</summary>
+      <div class="line"><input type="text" id="q-api" placeholder="API10 (prefix) + Enter" size="22"></div>
+      <div class="line"><span>Dominant code</span></div>
+      <div class="chips" id="q-codes"></div>
+      <div class="line">Shallowest code <input type="number" id="q-smin" min="0" max="7" placeholder="min"> to <input type="number" id="q-smax" min="0" max="7" placeholder="max"></div>
+      <div class="line">Deepest code <input type="number" id="q-dmin" min="0" max="7" placeholder="min"> to <input type="number" id="q-dmax" min="0" max="7" placeholder="max"></div>
+      <div class="line">Thickness (ft) &ge; <input type="number" id="q-tmin" min="0" placeholder="0"></div>
+      <div class="line">Intervals &ge; <input type="number" id="q-nmin" min="0" placeholder="0"></div>
+      <div class="line">Zero-sample reports
+        <select id="q-z"><option value="">any</option><option value="none">none</option><option value="some">some</option><option value="all">all (only)</option></select></div>
+    </details>
+    <details class="flt" open>
+      <summary>Flags</summary>
+      <div class="line">match <select id="q-fmode"><option value="any">any selected</option><option value="all">all selected</option></select>
+        <label><input type="checkbox" id="q-fnot"> exclude flagged</label></div>
+      <div id="q-flags"></div>
+    </details>
+    <div id="match"></div><button id="reset">Reset filters</button>
+
   </div>
 </main>
 <footer id="cap"></footer>
 <script>
 const ZERO_NOTE = "diamond-like ring: well only in zero-sample reports (HIGH = LOW SAMPLE = 0, probably a 'no samples' convention)";
 let META, ALL, cur = null, map, popup;
+const FLAGDESC = {
+  IN_CONFLICT: "an IN row in the interval carries a different code", POS: "a possible (POS) row sits in an interval",
+  POSSIBLE_DISPLACED_FAUNA: "interval 2+ codes shallower than both neighbours and < 300 ft",
+  POSSIBLE_TRANSPORTED_TERRESTRIAL: "code 0 with codes >= 4 above and below",
+  REPORTS_DISAGREE: "reports of one well give different dominant codes", AMBIG_ZERO_SAMPLE_RANGE: "report with HIGH = LOW SAMPLE = 0",
+  SPAN_CROSSES_SLICE: "age pick span extends beyond the slice", SPLIT_AT_AGE_PICK: "interval was cut at an age pick",
+  THICK_MD: "thickness from MD (no usable TVD)", COORD_VARIES: "reports disagree on surface position", NO_COORD: "no surface coordinates",
+  UNDATED_ABOVE_FIRST_PICK: "above the first dated pick", UNDATED_NO_PICKS: "report has no dated pick"
+};
+let WELLS = [], FLAGSEL = new Set(), CODESEL = new Set();
+
 const el = id => document.getElementById(id);
 
 async function boot() {
@@ -118,7 +160,7 @@ function applyVis() {
   map.setLayoutProperty("surf", "visibility", el("c-surface").checked ? "visible" : "none");
   map.setLayoutProperty("edge", "visibility", el("c-edge").checked ? "visible" : "none");
   map.setLayoutProperty("cov", "visibility", el("c-cov").checked ? "visible" : "none");
-  map.setFilter("wells", el("c-zero").checked ? null : ["!=", ["get", "z"], "all"]);
+  applyFilters();
 }
 
 function select(stem) {
@@ -137,7 +179,11 @@ function select(stem) {
   map.addLayer({ id: "surf", type: "raster", source: "surf_src", paint: { "raster-opacity": .85, "raster-resampling": "nearest" } }, "cov");
   map.addSource("edge_src", { type: "geojson", data: "data/" + stem + "_shelf.json" });
   map.addLayer({ id: "edge", type: "line", source: "edge_src", paint: { "line-color": "#222", "line-width": 1.6, "line-dasharray": [3, 2] } });
-  map.addSource("wells_src", { type: "geojson", data: "data/" + stem + "_wells.json" });
+  map.addSource("wells_src", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+  fetch("data/" + stem + "_wells.json").then(r => r.json()).then(g => {
+    if (!cur || cur.stem !== stem) return;
+    WELLS = g.features; map.getSource("wells_src").setData(g); buildFilters(); applyFilters();
+  });
   map.addLayer({ id: "wells", type: "circle", source: "wells_src", paint: {
     "circle-radius": ["case", ["==", ["get", "z"], "all"], 5, 3.6],
     "circle-color": window.COLEXPR,
@@ -145,6 +191,74 @@ function select(stem) {
     "circle-stroke-width": ["case", ["==", ["get", "z"], "all"], 2.2, .6] } });
   applyVis();
 }
+
+function buildFilters() {
+  const cc = el("q-codes"); cc.innerHTML = ""; CODESEL = new Set();
+  const cnt = {}; WELLS.forEach(f => { cnt[f.properties.c] = (cnt[f.properties.c] || 0) + 1; });
+  META.legend.forEach(r => {
+    const l = document.createElement("label"); l.title = r.label;
+    l.innerHTML = '<input type="checkbox" value="' + r.code + '"> ' + r.code + ' <small style="color:#666">' + (cnt[r.code] || 0) + "</small>";
+    l.firstChild.onchange = e => { e.target.checked ? CODESEL.add(+r.code) : CODESEL.delete(+r.code); applyFilters(); };
+    cc.appendChild(l);
+  });
+  const fc = {}; WELLS.forEach(f => (f.properties.f || "").split(";").filter(Boolean).forEach(x => fc[x] = (fc[x] || 0) + 1));
+  FLAGSEL = new Set();
+  const box = el("q-flags"); box.innerHTML = "";
+  Object.keys(fc).sort((a, b) => fc[b] - fc[a]).forEach(fl => {
+    const d = document.createElement("div"); d.className = "flagrow";
+    d.innerHTML = '<input type="checkbox" value="' + fl + '"><span><b>' + fl + "</b> (" + fc[fl].toLocaleString() + ")<small>" + (FLAGDESC[fl] || "") + "</small></span>";
+    d.firstChild.onchange = e => { e.target.checked ? FLAGSEL.add(fl) : FLAGSEL.delete(fl); applyFilters(); };
+    box.appendChild(d);
+  });
+  if (!Object.keys(fc).length) box.textContent = "no flags in this slice";
+}
+
+function num(id) { const v = el(id).value; return v === "" ? null : +v; }
+function passes(p) {
+  if (!el("c-zero").checked && p.z === "all") return false;
+  const zz = el("q-z").value; if (zz && p.z !== zz) return false;
+  const q = el("q-api").value.trim(); if (q && !p.a.startsWith(q)) return false;
+  if (CODESEL.size && !CODESEL.has(p.c)) return false;
+  let v;
+  if ((v = num("q-smin")) !== null && p.s < v) return false;
+  if ((v = num("q-smax")) !== null && p.s > v) return false;
+  if ((v = num("q-dmin")) !== null && p.d < v) return false;
+  if ((v = num("q-dmax")) !== null && p.d > v) return false;
+  if ((v = num("q-tmin")) !== null && p.t < v) return false;
+  if ((v = num("q-nmin")) !== null && p.n < v) return false;
+  if (FLAGSEL.size) {
+    const fs = new Set((p.f || "").split(";").filter(Boolean));
+    const sel = [...FLAGSEL];
+    const hit = el("q-fmode").value === "all" ? sel.every(x => fs.has(x)) : sel.some(x => fs.has(x));
+    if (el("q-fnot").checked ? hit : !hit) return false;
+  }
+  return true;
+}
+function applyFilters() {
+  if (!map.getLayer("wells")) return;
+  const ids = WELLS.filter(f => passes(f.properties)).map(f => f.properties.a);
+  map.setFilter("wells", ["in", ["get", "a"], ["literal", ids]]);
+  el("match").textContent = ids.length.toLocaleString() + " of " + WELLS.length.toLocaleString() + " wells match";
+  return ids;
+}
+function resetFilters() {
+  ["q-api", "q-smin", "q-smax", "q-dmin", "q-dmax", "q-tmin", "q-nmin"].forEach(i => el(i).value = "");
+  el("q-z").value = ""; el("q-fmode").value = "any"; el("q-fnot").checked = false; el("c-zero").checked = true;
+  document.querySelectorAll("#q-codes input, #q-flags input").forEach(c => c.checked = false);
+  CODESEL.clear(); FLAGSEL.clear(); applyFilters();
+}
+['q-smin','q-smax','q-dmin','q-dmax','q-tmin','q-nmin','q-z','q-fmode','q-fnot'].forEach(i => document.addEventListener("DOMContentLoaded", () => el(i).addEventListener("input", applyFilters)));
+document.addEventListener("DOMContentLoaded", () => {
+  el("reset").onclick = resetFilters;
+  el("q-api").addEventListener("input", applyFilters);
+  el("q-api").addEventListener("keydown", e => {
+    if (e.key !== "Enter") return;
+    const ids = applyFilters(); if (!ids || !ids.length) return;
+    const f = WELLS.find(w => w.properties.a === ids[0]);
+    map.flyTo({ center: f.geometry.coordinates, zoom: ids.length === 1 ? 11 : map.getZoom() });
+  });
+});
+
 boot();
 </script>
 </body>
