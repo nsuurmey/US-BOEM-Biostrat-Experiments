@@ -225,7 +225,7 @@ IHL_LOADED = all((IHL_DIR / s[1]).exists() for s in IHL_SRC)
 IHL_CAVEAT = ("IHL lists only wells on tracts unleased at BOEM lease sale BBG3 (July 2026). Absence from the IHL does not mean no hydrocarbons. "
               "Records are producing perforations and pay or producibility intervals, not shows.")
 IHL_COLORS = {"O": "#008a17", "G": "#ec4647", "C": "#f2a600", "B": "#6a4ce2"}   # validated, see build_report.md
-IHL_TYPES = {"O": "Oil", "G": "Gas", "C": "Condensate", "B": "Oil and gas"}
+IHL_TYPES = {"O": "Oil", "G": "Gas", "C": "Condensate", "B": "Oil and gas (or mixed codes)"}
 IHL_CATS = {"PRODUCED": "Produced (perforations)", "NPQ": "Not produced, qualified (pay)", "NPNQ": "Not produced, non-qualified (pay)"}
 ihl_stats = {"loaded": IHL_LOADED}
 api12_in_dump = set(h.api12)
@@ -462,7 +462,7 @@ if IHL_LOADED:
                    "counts": {k: ({kk: (len(vv) if isinstance(vv, set) else vv) for kk, vv in v.items()} if isinstance(v, dict) else v) for k, v in ihl_stats.items()},
                    "wells_with_ihl": sum(1 for f in features if f["properties"]["hi"] > 0)}
     meta["keys"]["hi"] = "matched IHL intervals (grouped) on the well's bores in the dump"
-    meta["keys"]["ht"] = "IHL hydrocarbon types present (O oil, G gas, C condensate, B both or mixed)"
+    meta["keys"]["ht"] = "IHL hydrocarbon types present (O oil, G gas, C condensate, B = IHL 'both', or more than one product code on the interval; the oil and gas filters count B under both)"
 else:
     meta["ihl"] = {"loaded": False}
 dump(meta, DATA / "meta.json")

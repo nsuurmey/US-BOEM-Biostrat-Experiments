@@ -156,7 +156,7 @@ const ihlTypeName = t => (IHLM() && IHLM().types[t]) || "type not stated";
 const ecoLabel = z => z === "" || z == null ? null : (IHLM() && IHLM().eco_labels[String(z)]) || "label not in legend";
 const IHL_FLAGTEXT = { ABOVE_FIRST_PICK: "above the first dated pick: no age", BELOW_LAST_PICK: "below the last dated pick: age carried from it",
   AGE_ORDER_REVERSED: "in a reversed or repeated segment: no age", NO_DATED_PICKS: "report has no dated pick: no age",
-  BELOW_LAST_SAMPLE: "deeper than the last paleo sample", MULTI_ROW_INTERVAL: "several IHL rows share this interval" };
+  BELOW_LAST_SAMPLE: "interval top is deeper than the deepest paleo row (pick) in this report; this is not the header HIGH/LOW SAMPLE range", MULTI_ROW_INTERVAL: "several IHL rows share this interval" };
 const GRP = { DATA: { v: "--data", label: "Possible data errors", short: "D", sub: "may be recording errors" },
               GEO:  { v: "--geo",  label: "Geological observations", short: "G", sub: "not errors – read as geology" },
               AMBIG:{ v: "--ambig",label: "Ambiguous", short: "A", sub: "could be either" } };
@@ -648,6 +648,8 @@ function renderExpect() {
     <li><b>Bottom hole datum is NAD27</b> (from the IHL shapefile projection file). The paleo header datum is not stated, so the surface-to-bottom-hole line is indicative only. The line and markers are drawn for the selected well and never replace the surface dot: the paleo picks are not tied to the bottom hole.</li>
     <li><b>Duplicate rows:</b> some perforation intervals repeat with different volumes or product codes (probably separate completion or production records). They are grouped into one interval with summed volumes and flagged MULTI_ROW_INTERVAL, with every source line listed. Volume units are not stated in the IHL introduction and none are shown.</li>
     <li><b>Age and ecozone at an interval</b> come from the dated pick directly above its top and the ecozone interval covering its top, in the same report. Intervals above the first dated pick have no age. Intervals below the last pick carry its age (BELOW_LAST_PICK).</li>
+    <li><b>Type “oil and gas”</b> (purple, code B) means the IHL lists both, or the interval has more than one product code across its grouped rows. The oil and gas selector on the map counts these wells under both oil and gas.</li>
+    <li><b>BELOW_LAST_SAMPLE</b> means the interval top is deeper than the deepest paleo row in that report. It is not tied to the header HIGH/LOW SAMPLE range; reports with no sample range recorded (HIGH = LOW = 0) can carry it.</li>
     <li>Colours: oil green, gas red, condensate amber, both purple. Perforations are solid, pay intervals outlined. The legend and tooltips always name the type.</li></ul>` : ""}
   <h3>Flags</h3><ul>
     <li><span style="color:var(--data)"><b>Possible data errors</b></span> may be recording mistakes. <span style="color:var(--geo)"><b>Geological observations</b></span> (hiatuses, reversed, repeated or mixed section, salt context) are geology to read, not errors. <span style="color:var(--ambig)"><b>Ambiguous</b></span> could be either.</li>
