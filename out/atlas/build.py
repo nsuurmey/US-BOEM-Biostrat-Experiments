@@ -523,6 +523,9 @@ if IHL_LOADED:
               f"- Intervals with an age from a pick in the same report: {S['n_age_ok']:,}. Age flags (an interval can carry several): "
               + ", ".join(f"{k} {v:,}" for k, v in sorted(S['age_flag_counts'].items())) + ".",
               f"- Intervals with no ecozone covering the top: {S['no_eco']:,}.",
+              "- Ecozone rule at an interval top: the first ecozone interval of the report with top_md <= interval top < base_md; if none, the first with top_md <= interval top <= base_md. "
+              "The second pass is inclusive on purpose so that a zero-thickness ecozone interval (top = base, 150 exist because the last AT sits at the last sample) or an interval top exactly at a base still gets a label. The plan does not state this rule; an independent re-derivation without the second pass differs in 3 of 9,986 report-intervals.",
+              "- Flag BELOW_LAST_SAMPLE: interval top deeper than the deepest paleo row in that report (not the header HIGH/LOW SAMPLE range).",
               f"- Ecozone labels from {ECO_LABEL_SRC}. Ages only from age_map.csv via picks (no ages typed in build.py).",
               "", "### Hydrocarbon colour validation (dataviz `validate_palette.py`, categorical, all pairs, surface #ffffff)", "",
               "Oil #008a17 · Gas #ec4647 · Condensate #f2a600 · Both #6a4ce2 (first choice, condensate blue, failed the normal-vision floor: purple vs blue dE 12.4).", "", "```"]
