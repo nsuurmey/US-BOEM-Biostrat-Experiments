@@ -1,0 +1,30 @@
+# Source: https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf (ICS International Chronostratigraphic Chart v2024/12, same chart as ics_stages.csv / ics_series.csv)
+# Date fetched: 2026-12-11. PDF sha256 7ce1edf87ca913933c704cae3be2f68f932d14aaa111db36c3d9c0e79e57c237
+# Method: fill colour of the smallest filled box behind each unit's label, read from the PDF vector drawing with PyMuPDF (no values typed from memory).
+# These are the chart's printed (CMYK-rendered) RGB values; they can differ by a few units from CGMW's published RGB table.
+# U/M/L Pleistocene: the chart colours these as stages, not series; they take the Pleistocene series colour here.
+unit,rank,hex,note
+Holocene,series,#FFE6CB,
+Upper Pleistocene,series,#FFEDA9,Pleistocene series colour
+Middle Pleistocene,series,#FFEDA9,Pleistocene series colour
+Lower Pleistocene,series,#FFEDA9,Pleistocene series colour
+Pleistocene,series,#FFEDA9,
+Pliocene,series,#FFF9AE,
+Miocene,series,#FFF200,
+Oligocene,series,#FDC692,
+Eocene,series,#FCBC86,
+Paleocene,series,#FAB27B,
+Upper Cretaceous,series,#AFD46C,
+Lower Cretaceous,series,#94CC78,
+Upper Jurassic,series,#ABE1FA,
+Middle Jurassic,series,#71CFEB,
+Lower Jurassic,series,#00B5EC,
+Upper Triassic,series,#BC9DCA,
+Middle Triassic,series,#B282B9,
+Lower Triassic,series,#A05DA5,
+Quaternary,system,#FFF799,
+Neogene,system,#FFDE2E,
+Paleogene,system,#F9A870,
+Cretaceous,system,#88C86F,
+Jurassic,system,#00B9E7,
+Triassic,system,#8F53A1,

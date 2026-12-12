@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GoM Biostrat Well Atlas</title>
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<style>
+:root {
+  color-scheme: light;
+  --surface-0: #f5f3ee; --surface-1: #ffffff; --line: #dedad2; --line-soft: #ebe8e1;
+  --text-primary: #191919; --text-secondary: #666666; --text-muted: #8a8a8a;
+  --bin-none: #b5b5b5;  /* age colours come from data/meta.json (official ICS chart colours) */
+  --data: #dc3c3d; --geo: #6a4ce2; --ambig: #c98a00;
+  --series-1: #257de0; --series-2: #f47230; --series-3: #00b894; --series-4: #f2a600;
+  --series-5: #ee7fac; --series-6: #008a17; --series-7: #6a4ce2; --series-8: #ec4647;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; font: 14px/1.45 var(--sans); color: var(--text-primary); background: var(--surface-0); }
+header { height: 52px; display: flex; align-items: center; gap: 20px; padding: 0 16px; border-bottom: 1px solid var(--line); background: var(--surface-0); }
+header h1 { font-size: 15px; margin: 0; font-weight: 650; letter-spacing: .01em; white-space: nowrap; }
+header h1 span { font-weight: 400; color: var(--text-secondary); }
+nav { display: flex; gap: 4px; }
+nav a { font: 11px var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--text-secondary); text-decoration: none; padding: 6px 10px; border-radius: 6px; }
+nav a.on { color: var(--text-primary); background: var(--line-soft); }
+.search { position: relative; margin-left: auto; width: 340px; }
+.search input { width: 100%; padding: 7px 34px 7px 10px; border: 1px solid var(--line); border-radius: 8px; font: inherit; background: var(--surface-1); }
+.search kbd { position: absolute; right: 8px; top: 7px; font: 11px var(--mono); color: var(--text-muted); border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; background: var(--surface-0); }
+#results { position: absolute; top: 38px; left: 0; right: 0; background: var(--surface-1); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 6px 24px rgba(0,0,0,.12); max-height: 420px; overflow: auto; z-index: 20; display: none; }
+#results div { padding: 7px 10px; cursor: pointer; border-bottom: 1px solid var(--line-soft); }
+#results div:hover, #results div.act { background: var(--surface-0); }
+#results small { color: var(--text-secondary); font-family: var(--mono); font-size: 11px; }
+main { position: absolute; top: 52px; bottom: 0; left: 0; right: 0; display: flex; }
+#panel { width: 460px; min-width: 460px; overflow-y: auto; border-right: 1px solid var(--line); background: var(--surface-0); padding: 18px 20px 40px; }
+#mapwrap { position: relative; flex: 1; }
+#map { position: absolute; inset: 0; }
+.lbl { font: 10.5px var(--mono); text-transform: uppercase; letter-spacing: .07em; color: var(--text-secondary); }
+.chips { position: absolute; top: 10px; left: 10px; right: 10px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; z-index: 5; pointer-events: none; }
+.chips > * { pointer-events: auto; }
+.chip { border: 1px solid var(--line); background: var(--surface-1); border-radius: 999px; padding: 5px 11px; font-size: 12.5px; cursor: pointer; user-select: none; display: inline-flex; gap: 6px; align-items: center; }
+.chip[aria-pressed="true"] { background: var(--text-primary); color: #fff; border-color: var(--text-primary); }
+.chip .sw { width: 9px; height: 9px; border-radius: 2px; display: inline-block; }
+select.chip { appearance: none; padding-right: 22px; background: var(--surface-1) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23666'/%3E%3C/svg%3E") no-repeat right 9px center; font: inherit; font-size: 12.5px; }
+#count { margin-left: auto; background: var(--surface-1); border: 1px solid var(--line); border-radius: 8px; padding: 5px 11px; font: 12px var(--mono); }
+#legend { position: absolute; left: 10px; bottom: 28px; z-index: 5; background: var(--surface-1); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font-size: 12.5px; min-width: 230px; }
+#legend .row { display: flex; align-items: center; gap: 8px; padding: 3px 4px; border-radius: 5px; cursor: pointer; }
+#legend .row:hover { background: var(--surface-0); }
+#legend .row.off { opacity: .35; }
+#legend .dot { width: 11px; height: 11px; border-radius: 50%; border: 1px solid rgba(40,40,40,.75); }
+#legend .n { margin-left: auto; font: 11px var(--mono); color: var(--text-secondary); }
+#legend .hint { font-size: 11px; color: var(--text-muted); margin-top: 6px; }
+.maplibregl-popup-content { font: 12.5px/1.4 var(--sans); padding: 8px 10px; border-radius: 8px; }
+h2 { font-size: 21px; margin: 4px 0 2px; font-weight: 650; }
+h3 { font-size: 13px; margin: 22px 0 8px; padding-top: 14px; border-top: 1px solid var(--line); font-family: var(--mono); text-transform: uppercase; letter-spacing: .07em; font-weight: 600; color: var(--text-secondary); }
+.crumb { font: 11px var(--mono); color: var(--text-secondary); letter-spacing: .04em; }
+.crumb a { color: inherit; }
+.badges { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 4px; }
+.badge { font-size: 11.5px; border-radius: 5px; padding: 2px 7px; background: var(--line-soft); color: var(--text-primary); display: inline-flex; gap: 5px; align-items: center; }
+.badge.warn { background: #fdf1d6; } .badge.info { background: #e7f0fc; }
+.badge .sw { width: 9px; height: 9px; border-radius: 50%; border: 1px solid rgba(40,40,40,.75); }
+.kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; margin: 14px 0 6px; }
+.kpis div { background: var(--surface-1); padding: 9px 10px; }
+.kpis b { display: block; font-size: 16px; font-weight: 600; font-variant-numeric: tabular-nums; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.kpis b.sm { font-size: 12.5px; white-space: normal; line-height: 1.25; }
+.tabs { display: flex; flex-wrap: wrap; gap: 4px; margin: 16px 0 4px; }
+.tabs button { font: 11.5px var(--mono); border: 1px solid var(--line); background: var(--surface-1); border-radius: 6px; padding: 4px 8px; cursor: pointer; }
+.tabs button.on { background: var(--text-primary); color: #fff; border-color: var(--text-primary); }
+dl.facts { display: grid; grid-template-columns: 128px 1fr; gap: 3px 10px; margin: 8px 0; font-size: 13px; }
+dl.facts dt { color: var(--text-secondary); }
+dl.facts dd { margin: 0; overflow-wrap: anywhere; }
+.ns { color: var(--text-muted); font-style: italic; }
+.src { font: 10.5px var(--mono); color: var(--text-muted); border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; margin-left: 4px; white-space: nowrap; }
+.chart { background: var(--surface-1); border: 1px solid var(--line); border-radius: 10px; padding: 6px; position: relative; }
+.chart svg { display: block; width: 100%; height: auto; }
+.chart text { font: 10px var(--sans); fill: var(--text-secondary); }
+.chart .tip { position: absolute; pointer-events: none; background: var(--text-primary); color: #fff; font-size: 12px; padding: 6px 8px; border-radius: 6px; max-width: 280px; display: none; z-index: 3; line-height: 1.35; }
+.keyrow { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 11.5px; color: var(--text-secondary); margin: 6px 2px 0; align-items: center; }
+.keyrow span { display: inline-flex; gap: 5px; align-items: center; }
+.issues .grp { margin: 10px 0 4px; font-weight: 600; font-size: 13px; display: flex; align-items: center; gap: 6px; }
+.issues .grp small { font-weight: 400; color: var(--text-secondary); }
+.issues .tag { font: 10px var(--mono); color: #fff; border-radius: 3px; padding: 1px 5px; }
+.issues ul { margin: 0; padding-left: 18px; font-size: 12.5px; }
+.issues li { margin: 3px 0; }
+.issues li .d { color: var(--text-secondary); }
+details summary { cursor: pointer; font-size: 12.5px; color: var(--text-secondary); margin: 4px 0; }
+table.picks { width: 100%; border-collapse: collapse; font-size: 12px; }
+table.picks th { text-align: left; font: 10px var(--mono); text-transform: uppercase; letter-spacing: .05em; color: var(--text-secondary); border-bottom: 1px solid var(--line); padding: 4px 4px; position: sticky; top: -18px; background: var(--surface-0); }
+table.picks td { border-bottom: 1px solid var(--line-soft); padding: 4px 4px; vertical-align: top; }
+table.picks td.num { font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+table.picks tr.hl td { background: #fff4d6; }
+table.picks .raw { font-family: var(--mono); font-size: 11px; }
+.kind { font: 10px var(--mono); color: var(--text-muted); text-transform: uppercase; }
+p.lead { font-size: 14.5px; margin: 6px 0 12px; }
+.stats { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; margin: 12px 0; }
+.stats div { background: var(--surface-1); padding: 10px 12px; }
+.stats b { display: block; font-size: 20px; font-variant-numeric: tabular-nums; }
+.prose p, .prose li { font-size: 13.5px; }
+.prose li { margin: 5px 0; }
+.choose div { padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; margin: 6px 0; background: var(--surface-1); cursor: pointer; }
+.choose div:hover { border-color: var(--text-secondary); }
+a { color: #1b64be; }
+.hcm { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; border: 1.5px solid; }
+.hc-cav { font-size: 12px; color: var(--text-secondary); background: #f7f1df; border-radius: 6px; padding: 6px 9px; margin: 4px 0 8px; }
+table.hc td, table.hc th { font-size: 11.5px; }
+table.hc .vol { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.flagchip { font: 10px var(--mono); background: var(--line-soft); border-radius: 3px; padding: 0 4px; margin-right: 3px; white-space: nowrap; display: inline-block; }
+#err { display: none; position: fixed; inset: 52px 0 0 0; background: var(--surface-0); padding: 40px; z-index: 50; }
+</style>
+</head>
+<body>
+<header>
+  <h1>GoM Biostrat Well Atlas <span>· BOEM paleo dump, Sep 2026</span></h1>
+  <nav><a href="#" id="nav-map" class="on">Map</a><a href="#expect" id="nav-expect">What to expect</a></nav>
+  <div class="search">
+    <input id="q" type="search" placeholder="Search API, well, block, lease, operator" autocomplete="off" aria-label="Search wells">
+    <kbd>/</kbd>
+    <div id="results" role="listbox"></div>
+  </div>
+</header>
+<main>
+  <section id="panel" aria-live="polite"></section>
+  <div id="mapwrap">
+    <div id="map"></div>
+    <div class="chips" id="chips">
+      <button class="chip" data-f="geo" aria-pressed="false"><span class="sw" style="background:var(--geo)"></span>Has geological observation</button>
+      <button class="chip" data-f="data" aria-pressed="false"><span class="sw" style="background:var(--data)"></span>Has possible data error</button>
+      <button class="chip" data-f="zero" aria-pressed="false"><span class="sw" style="background:var(--ambig)"></span>No sample range recorded</button>
+      <button class="chip" data-f="ihl" aria-pressed="false"><span class="sw" style="background:#008a17"></span>Has IHL hydrocarbons</button>
+      <select class="chip" id="ihltype" aria-label="IHL hydrocarbon type"><option value="">any type</option><option value="oil">oil</option><option value="gas">gas</option></select>
+      <select class="chip" id="area" aria-label="Area"><option value="">All areas</option></select>
+      <span id="count">–</span>
+    </div>
+    <div id="legend"></div>
+  </div>
+</main>
+<div id="err"></div>
+<script>
+"use strict";
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmtN = n => n == null || n === "" ? null : Number(n).toLocaleString("en-US");
+const ft = n => n == null || n === 0 ? null : fmtN(n) + " ft";
+const ns = why => `<span class="ns">Not stated${why ? " – " + esc(why) : ""}</span>`;
+const fmtDate = s => /^\d{8}$/.test(s || "") ? `${s.slice(4)}-${s.slice(0,2)}-${s.slice(2,4)}` : null;
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const binColor = i => i >= 0 && META.bins[i] ? META.bins[i].color : css("--bin-none");
+const ECO_VARS = ["--series-1","--series-2","--series-3","--series-4","--series-5","--series-6","--series-7","--series-8"];
+const IHLM = () => (META && META.ihl && META.ihl.loaded) ? META.ihl : null;
+const ihlObj = a => ({ cat: a[0], top: a[1], base: a[2], codes: a[3], oil: a[4], gas: a[5], wtr: a[6], n: a[7], ai: a[8], flags: a[9], eco: a[10], file: a[11], lines: a[12], pickMd: a[13] });
+const ihlType = o => { const c = (o.codes || "").split(",").filter(Boolean); return c.length > 1 ? "B" : (c[0] || ""); };
+const ihlColor = t => (IHLM() && IHLM().colors[t]) || "#8a8a8a";
+const ihlTypeName = t => (IHLM() && IHLM().types[t]) || "type not stated";
+const ecoLabel = z => z === "" || z == null ? null : (IHLM() && IHLM().eco_labels[String(z)]) || "label not in legend";
+const IHL_FLAGTEXT = { ABOVE_FIRST_PICK: "above the first dated pick: no age", BELOW_LAST_PICK: "below the last dated pick: age carried from it",
+  AGE_ORDER_REVERSED: "in a reversed or repeated segment: no age", NO_DATED_PICKS: "report has no dated pick: no age",
+  BELOW_LAST_SAMPLE: "interval top is deeper than the deepest paleo row (pick) in this report; this is not the header HIGH/LOW SAMPLE range", MULTI_ROW_INTERVAL: "several IHL rows share this interval" };
+const GRP = { DATA: { v: "--data", label: "Possible data errors", short: "D", sub: "may be recording errors" },
+              GEO:  { v: "--geo",  label: "Geological observations", short: "G", sub: "not errors – read as geology" },
+              AMBIG:{ v: "--ambig",label: "Ambiguous", short: "A", sub: "could be either" } };
+
+let META, AGES, WELLS, FEATS, map;
+const shardCache = {};
+const state = { geo: false, data: false, zero: false, ihl: false, ihlType: "", area: "", binsOff: new Set(), well: null, rep: 0 };
+
+async function getJSON(u) { const r = await fetch(u); if (!r.ok) throw new Error(u + " " + r.status); return r.json(); }
+
+async function init() {
+  try {
+    [META, AGES, WELLS] = await Promise.all([getJSON("data/meta.json"), getJSON("data/ages.json"), getJSON("data/wells.geojson")]);
+  } catch (e) {
+    const el = $("#err"); el.style.display = "block";
+    el.innerHTML = `<h2>Data could not be loaded</h2><p>Open the atlas through a local web server, not as a file:</p>
+      <pre>python3 -m http.server -d out/atlas 8000</pre><p>then visit <a href="http://localhost:8000">http://localhost:8000</a>.</p><p class="ns">${esc(e.message)}</p>`;
+    return;
+  }
+  FEATS = WELLS.features;
+  FEATS.forEach((f, i) => { f.id = i; const p = f.properties;
+    p._s = [p.a, p.w12, p.n, p.ar + " " + p.b, p.l, META.operators[p.o] || ""].join(" | ").toLowerCase(); });
+  const areas = [...new Set(FEATS.map(f => f.properties.ar))].sort();
+  $("#area").insertAdjacentHTML("beforeend", areas.map(a => `<option>${esc(a)}</option>`).join(""));
+  buildMap();
+  bindUI();
+  route();
+}
+
+// ------------------------------------------------------------------ map
+function binColorExpr() {
+  return ["match", ["get", "s"], ...META.bins.flatMap((b, i) => [i, b.color]), css("--bin-none")];
+}
+function buildMap() {
+  map = new maplibregl.Map({ container: "map", style: "https://tiles.openfreemap.org/styles/positron",
+    bounds: [[-97.4, 25.6], [-83.2, 30.5]], fitBoundsOptions: { padding: 30 }, attributionControl: { compact: true } });
+  map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
+  map.addControl(new maplibregl.ScaleControl({ unit: "imperial" }), "bottom-right");
+  map.on("load", () => {
+    map.addSource("wells", { type: "geojson", data: WELLS });
+    map.addLayer({ id: "wells", type: "circle", source: "wells", paint: {
+      "circle-color": binColorExpr(),
+      "circle-radius": ["interpolate", ["linear"], ["zoom"], 5, 2.6, 8, 4, 11, 6.5],
+      "circle-stroke-color": "rgba(40,40,40,0.75)", "circle-stroke-width": ["interpolate", ["linear"], ["zoom"], 5, 0.5, 10, 1] } });  // dark ring: the pale ICS yellows vanish on a light basemap
+    map.addLayer({ id: "sel", type: "circle", source: "wells", filter: ["==", ["get", "a"], ""], paint: {
+      "circle-color": "rgba(0,0,0,0)", "circle-radius": 11, "circle-stroke-color": "#191919", "circle-stroke-width": 2.5 } });
+    map.addSource("bh", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+    map.addLayer({ id: "bh-line", type: "line", source: "bh", filter: ["==", ["geometry-type"], "LineString"], paint: { "line-color": "#191919", "line-width": 1.6, "line-dasharray": [2, 2] } });
+    map.addLayer({ id: "bh-pt", type: "circle", source: "bh", filter: ["==", ["geometry-type"], "Point"], paint: { "circle-radius": 5.5, "circle-color": "#ffffff", "circle-stroke-color": "#191919", "circle-stroke-width": 2.2 } });
+    map.addLayer({ id: "bh-lbl", type: "symbol", source: "bh", filter: ["==", ["geometry-type"], "Point"], layout: { "text-field": ["get", "t"], "text-size": 11, "text-offset": [0, 1.0], "text-anchor": "top", "text-font": ["Noto Sans Regular"], "text-allow-overlap": true },
+      paint: { "text-color": "#191919", "text-halo-color": "#ffffff", "text-halo-width": 1.6 } });
+    drawBH();
+    applyFilter();
+    if (state.well) highlight(state.well);
+    const pop = new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 8 });
+    map.on("mousemove", "wells", e => {
+      map.getCanvas().style.cursor = "pointer";
+      const fs = e.features, p = fs[0].properties;
+      const old = p.s >= 0 ? META.bins[p.s].name : "no dated stage pick";
+      pop.setLngLat(fs[0].geometry.coordinates).setHTML(
+        `<b>${esc(p.n)}</b> <span class="lbl">${esc(p.ar)} ${esc(p.b)}</span><br>API ${esc(p.a)} · ${p.r} report${p.r > 1 ? "s" : ""}<br>Oldest dated pick: ${esc(old)}` +
+        (fs.length > 1 ? `<br><i>+${fs.length - 1} more here – click to choose</i>` : "")).addTo(map);
+    });
+    map.on("mouseleave", "wells", () => { map.getCanvas().style.cursor = ""; pop.remove(); });
+    map.on("click", e => {
+      const b = [[e.point.x - 5, e.point.y - 5], [e.point.x + 5, e.point.y + 5]];
+      const fs = map.queryRenderedFeatures(b, { layers: ["wells"] });
+      if (!fs.length) return;
+      const uniq = [...new Map(fs.map(f => [f.properties.a, f.properties])).values()];
+      if (uniq.length === 1) go(uniq[0].a); else chooser(uniq);
+    });
+  });
+}
+function filterPass(p) {
+  if (state.geo && !(p.fg > 0)) return false;
+  if (state.data && !(p.fd > 0)) return false;
+  if (state.zero && !(p.z > 0)) return false;
+  if (state.area && p.ar !== state.area) return false;
+  if (state.ihl && !(p.hi > 0)) return false;
+  if (state.ihl && state.ihlType === "oil" && !/[OB]/.test(p.ht || "")) return false;
+  if (state.ihl && state.ihlType === "gas" && !/[GB]/.test(p.ht || "")) return false;
+  if (state.binsOff.has(p.s)) return false;
+  return true;
+}
+function applyFilter() {
+  const f = ["all"];
+  if (state.geo) f.push([">", ["get", "fg"], 0]);
+  if (state.data) f.push([">", ["get", "fd"], 0]);
+  if (state.zero) f.push([">", ["get", "z"], 0]);
+  if (state.area) f.push(["==", ["get", "ar"], state.area]);
+  if (state.ihl) f.push([">", ["get", "hi"], 0]);
+  if (state.ihl && state.ihlType === "oil") f.push(["any", ["in", "O", ["get", "ht"]], ["in", "B", ["get", "ht"]]]);
+  if (state.ihl && state.ihlType === "gas") f.push(["any", ["in", "G", ["get", "ht"]], ["in", "B", ["get", "ht"]]]);
+  if (state.binsOff.size) f.push(["!", ["in", ["get", "s"], ["literal", [...state.binsOff]]]]);
+  if (map && map.getLayer("wells")) map.setFilter("wells", f.length > 1 ? f : null);
+  const counts = {}; let shown = 0;
+  for (const ft of FEATS) {
+    const p = ft.properties;
+    const pass = filterPass({ ...p, s: -99 }) ; // pass ignoring bins, for legend counts
+    if (pass) counts[p.s] = (counts[p.s] || 0) + 1;
+    if (filterPass(p)) shown++;
+  }
+  $("#count").textContent = `${shown.toLocaleString("en-US")} of ${FEATS.length.toLocaleString("en-US")} wells shown`;
+  if (!IHLM()) { const c = document.querySelector('.chip[data-f="ihl"]'); if (c) c.style.display = "none"; $("#ihltype").style.display = "none"; }
+  renderLegend(counts);
+}
+function renderLegend(counts) {
+  // Stratigraphic order: youngest at the top, oldest at the bottom; bins with no wells at all are left out.
+  const total = META.counts.wells_by_bin;
+  const rows = META.bins.map((b, i) => ({ i, name: b.name, sub: `${b.top_ma}–${b.base_ma} Ma`, c: b.color }))
+    .filter(r => (total[r.i] || 0) > 0).sort((a, b) => META.bins[a.i].top_ma - META.bins[b.i].top_ma);
+  rows.push({ i: -1, name: "No dated stage pick", sub: "", c: css("--bin-none"), sep: true });
+  $("#legend").innerHTML = `<div class="lbl" style="margin-bottom:4px">Oldest dated pick in well</div>` +
+    rows.map(r => `<div class="row ${state.binsOff.has(r.i) ? "off" : ""}" style="${r.sep ? "margin-top:6px;border-top:1px solid var(--line-soft);padding-top:6px" : ""}" data-bin="${r.i}" role="button" aria-pressed="${!state.binsOff.has(r.i)}">
+      <span class="dot" style="background:${r.c}"></span><span>${esc(r.name)} <span class="lbl" style="font-size:9.5px">${esc(r.sub)}</span></span>
+      <span class="n">${fmtN(counts[r.i] || 0)}</span></div>`).join("") +
+    `<div class="hint">Click a row to hide or show it. Surface locations.</div>`;
+}
+function drawBH() { if (map && map.getSource("bh")) map.getSource("bh").setData(state.bh || { type: "FeatureCollection", features: [] }); }
+function setBH(p, W) {
+  const feat = FEATS.find(f => f.properties.a === p.a), feats = [], seen = new Set();
+  if (feat && W) {
+    const multi = new Set(W.reports.filter(r => r.bh).map(r => r.api12)).size > 1;
+    W.reports.forEach(r => { if (!r.bh || seen.has(r.api12)) return; seen.add(r.api12);
+      const bh = [r.bh[1], r.bh[0]];
+      feats.push({ type: "Feature", properties: {}, geometry: { type: "LineString", coordinates: [feat.geometry.coordinates, bh] } });
+      feats.push({ type: "Feature", properties: { t: "IHL bottom hole (NAD27)" + (multi ? " · bore " + r.api12.slice(10) : "") }, geometry: { type: "Point", coordinates: bh } }); });
+  }
+  state.bh = feats.length ? { type: "FeatureCollection", features: feats } : null; drawBH();
+}
+function highlight(api10) { if (map && map.getLayer("sel")) map.setFilter("sel", ["==", ["get", "a"], api10 || ""]); }
+
+// ------------------------------------------------------------------ UI
+function bindUI() {
+  document.querySelectorAll(".chip[data-f]").forEach(b => b.addEventListener("click", () => {
+    const k = b.dataset.f; state[k] = !state[k]; b.setAttribute("aria-pressed", state[k]); applyFilter(); }));
+  $("#ihltype").addEventListener("change", e => { state.ihlType = e.target.value;
+    if (state.ihlType) { state.ihl = true; document.querySelector('.chip[data-f="ihl"]').setAttribute("aria-pressed", "true"); }
+    applyFilter(); });
+  $("#area").addEventListener("change", e => { state.area = e.target.value; applyFilter();
+    if (state.area) { const fs = FEATS.filter(f => f.properties.ar === state.area); fitTo(fs); } });
+  $("#legend").addEventListener("click", e => { const r = e.target.closest(".row"); if (!r) return;
+    const i = +r.dataset.bin; state.binsOff.has(i) ? state.binsOff.delete(i) : state.binsOff.add(i); applyFilter(); });
+  const q = $("#q"), res = $("#results"); let act = 0, hits = [];
+  q.addEventListener("input", () => {
+    const s = q.value.trim().toLowerCase(); act = 0;
+    if (s.length < 2) { res.style.display = "none"; return; }
+    const terms = s.split(/\s+/);
+    hits = FEATS.filter(f => terms.every(t => f.properties._s.includes(t))).slice(0, 25);
+    res.innerHTML = hits.length ? hits.map((f, i) => { const p = f.properties;
+      return `<div data-a="${esc(p.a)}" class="${i === 0 ? "act" : ""}"><b>${esc(p.n)}</b> · ${esc(p.ar)} ${esc(p.b)}<br><small>API ${esc(p.a)} · lease ${esc(p.l)} · ${esc(META.operators[p.o] || "")}</small></div>`; }).join("")
+      : `<div class="ns" style="cursor:default">No wells match</div>`;
+    res.style.display = "block";
+  });
+  q.addEventListener("keydown", e => {
+    const items = res.querySelectorAll("div[data-a]");
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); if (!items.length) return;
+      act = (act + (e.key === "ArrowDown" ? 1 : -1) + items.length) % items.length;
+      items.forEach((d, i) => d.classList.toggle("act", i === act)); items[act].scrollIntoView({ block: "nearest" }); }
+    if (e.key === "Enter" && items[act]) { go(items[act].dataset.a, true); res.style.display = "none"; q.blur(); }
+    if (e.key === "Escape") { res.style.display = "none"; q.blur(); }
+  });
+  res.addEventListener("click", e => { const d = e.target.closest("div[data-a]"); if (d) { go(d.dataset.a, true); res.style.display = "none"; } });
+  document.addEventListener("click", e => { if (!e.target.closest(".search")) res.style.display = "none"; });
+  document.addEventListener("keydown", e => { if (e.key === "/" && document.activeElement !== q) { e.preventDefault(); q.focus(); q.select(); } });
+  window.addEventListener("hashchange", route);
+}
+function fitTo(fs) {
+  if (!fs.length || !map) return;
+  let [x0, y0, x1, y1] = [180, 90, -180, -90];
+  fs.forEach(f => { const [x, y] = f.geometry.coordinates; x0 = Math.min(x0, x); y0 = Math.min(y0, y); x1 = Math.max(x1, x); y1 = Math.max(y1, y); });
+  map.fitBounds([[x0, y0], [x1, y1]], { padding: 60, maxZoom: 10, duration: 600 });
+}
+function go(api10, fly) { if (fly) state.fly = true; location.hash = `w=${api10}`; }
+function route() {
+  const h = new URLSearchParams(location.hash.slice(1));
+  const expect = location.hash === "#expect";
+  $("#nav-map").classList.toggle("on", !expect); $("#nav-expect").classList.toggle("on", expect);
+  if (expect) { state.bh = null; drawBH(); renderExpect(); return; }
+  const w = h.get("w");
+  if (w) { state.rep = +(h.get("r") || 0); openWell(w); }
+  else { state.well = null; highlight(null); state.bh = null; drawBH(); renderOverview(); }
+}
+function chooser(list) {
+  $("#panel").innerHTML = `<div class="crumb"><a href="#">Overview</a></div><h2>${list.length} wells at this spot</h2>
+    <p class="lead">Several wells share a surface location (one platform). Choose one.</p>
+    <div class="choose">${list.map(p => `<div data-a="${esc(p.a)}"><b>${esc(p.n)}</b> · API ${esc(p.a)}<br><span class="lbl">${p.r} report(s) · TD ${esc(ft(p.td) || "not stated")}</span></div>`).join("")}</div>`;
+  $("#panel").querySelectorAll(".choose div").forEach(d => d.addEventListener("click", () => go(d.dataset.a)));
+}
+
+// ------------------------------------------------------------------ overview
+function renderOverview() {
+  const c = META.counts, fcnt = META.flag_counts;
+  const sum = pre => Object.entries(fcnt).filter(([k]) => k.startsWith(pre)).reduce((a, [, v]) => a + v, 0);
+  const wellsWith = k => FEATS.filter(f => f.properties[k] > 0).length;
+  $("#panel").innerHTML = `
+    <div class="crumb">Overview</div>
+    <h2>Gulf of Mexico biostratigraphy, well by well</h2>
+    <p class="lead">Every well in BOEM's paleo dump, with its picks, ages, ecozones and quality flags. Click a dot or press <kbd>/</kbd> to search.</p>
+    <div class="stats">
+      <div><span class="lbl">Wells (map dots)</span><b>${fmtN(c.wells)}</b></div>
+      <div><span class="lbl">Paleo reports</span><b>${fmtN(c.reports)}</b></div>
+      <div><span class="lbl">Picks</span><b>${fmtN(c.picks)}</b></div>
+      <div><span class="lbl">Distinct age strings</span><b>${fmtN(AGES.rows.length)}</b></div>
+    </div>
+    ${IHLM() ? `<p class="prose" style="font-size:13px"><b>${fmtN(IHLM().wells_with_ihl)} wells</b> have hydrocarbon intervals from BOEM's Indicated Hydrocarbon List (use the “Has IHL hydrocarbons” chip). ${esc(IHLM().caveat)}</p>` : ""}
+    <h3>How to read it</h3>
+    <div class="prose"><ul>
+      <li><b>Colour</b> is the series of the oldest dated pick in the well, in the official ICS chart colours. Click the legend to hide a series.</li>
+      <li><b>Dots are surface locations.</b> Most wells are deviated, so the picks can lie well away from the dot.</li>
+      <li><b>Flags come in three kinds</b> and are never mixed:
+        <span style="color:var(--data)">possible data errors</span> (${fmtN(wellsWith("fd"))} wells),
+        <span style="color:var(--geo)">geological observations</span> such as hiatuses or repeated section (${fmtN(wellsWith("fg"))} wells),
+        and <span style="color:var(--ambig)">ambiguous</span> cases (${fmtN(wellsWith("fa"))} wells).</li>
+      <li><b>${fmtN(FEATS.filter(f => f.properties.z > 0).length)} wells</b> have at least one report with no sample range recorded (HIGH = LOW = 0). Their picks are shown and not marked as errors.</li>
+      <li>Every value names its source line in the BOEM files. Anything missing reads “Not stated”.</li>
+    </ul>
+    <p>Read <a href="#expect">What to expect</a> before drawing conclusions.</p></div>
+    <h3>Source</h3><p class="prose" style="font-size:12.5px;color:var(--text-secondary)">${esc(META.source)}. Built ${esc(META.built)}.</p>`;
+}
+
+// ------------------------------------------------------------------ well
+async function openWell(api10) {
+  const feat = FEATS.find(f => f.properties.a === api10);
+  if (!feat) { $("#panel").innerHTML = `<div class="crumb"><a href="#">Overview</a></div><h2>Well ${esc(api10)} not found</h2>`; return; }
+  state.well = api10; highlight(api10);
+  const offScreen = () => { try { return !map.getBounds().contains(feat.geometry.coordinates); } catch { return true; } };
+  if (map && (state.fly || offScreen())) { map.flyTo({ center: feat.geometry.coordinates, zoom: Math.max(map.getZoom(), 9), duration: 700 }); state.fly = false; }
+  const sh = api10.slice(-2);
+  if (!shardCache[sh]) { $("#panel").innerHTML = `<p class="ns">Loading…</p>`; shardCache[sh] = await getJSON(`data/detail/${sh}.json`); }
+  if (state.well !== api10) return;
+  renderWell(feat.properties, shardCache[sh][api10]);
+}
+const age = i => i == null ? null : Object.fromEntries(AGES.cols.map((c, j) => [c, AGES.rows[i][j]]));
+const isDated = a => a && a.kind === "stage_pick" && a.base_ma != null && a.top_ma != null;
+
+function renderWell(p, W) {
+  const reps = W.reports, ri = Math.min(state.rep, reps.length - 1), R = reps[ri], H = R.hdr;
+  const oldA = p.sa >= 0 ? age(p.sa) : null;
+  const zeroAny = reps.some(r => r.zero_sample);
+  const coordsDiffer = p.mc > 1;
+  $("#panel").innerHTML = `
+    <div class="crumb"><a href="#">Overview</a> / ${esc(p.ar)} ${esc(p.b)} / lease ${esc(p.l)}</div>
+    <h2>${esc(p.n)} <span style="font-weight:400;color:var(--text-secondary);font-size:15px">API ${esc(p.a)}</span></h2>
+    <div class="badges">
+      ${p.s >= 0 ? `<span class="badge"><span class="sw" style="background:${binColor(p.s)}"></span>Oldest dated pick: ${esc(oldA.stage || oldA.epoch || META.bins[p.s].name)} (${esc(META.bins[p.s].name)})</span>` : `<span class="badge">No dated stage pick</span>`}
+      <span class="badge info">Surface location – picks may be offset</span>
+      ${zeroAny ? `<span class="badge warn">No sample range in ${reps.filter(r => r.zero_sample).length} of ${reps.length} report(s)</span>` : ""}
+      ${coordsDiffer ? `<span class="badge warn">Reports give ${p.mc} slightly different coordinates</span>` : ""}
+    </div>
+    <div class="kpis">
+      <div><span class="lbl">Max TD (MD)</span><b>${esc(ft(p.td) || "–")}</b></div>
+      <div><span class="lbl">Water depth</span><b>${esc(ft(p.wd) || "–")}</b></div>
+      <div><span class="lbl">Reports</span><b>${p.r} <span style="font-size:12px;font-weight:400">/ ${p.wb} bore${p.wb > 1 ? "s" : ""}</span></b></div>
+      <div><span class="lbl">Operator</span><b class="sm">${esc(META.operators[p.o] || "–")}</b></div>
+    </div>
+    <div class="tabs" role="tablist">${reps.map((r, i) => `<button class="${i === ri ? "on" : ""}" data-r="${i}" role="tab">${esc(r.api12.slice(10) === "00" ? "Bore 00" : "Bore " + r.api12.slice(10))} · report ${esc(r.rid)}</button>`).join("")}</div>
+    ${reportHTML(R, p, W)}
+  `;
+  $("#panel").querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => { location.hash = `w=${p.a}&r=${b.dataset.r}`; }));
+  drawChart(R);
+  setBH(p, W);
+}
+
+function factRow(label, val, why, src) { return `<dt>${esc(label)}</dt><dd>${val != null && val !== "" ? val : ns(why)}${src ? `<span class="src">${esc(src)}</span>` : ""}</dd>`; }
+
+function reportHTML(R, p, W) {
+  const H = R.hdr, hl = `H${R.line}`;
+  const sampleRange = R.zero_sample
+    ? `<span class="badge warn">No sample range recorded</span> <span class="ns">HIGH = LOW = 0, probably a “no samples” convention</span>`
+    : (H.high_sample != null ? `${fmtN(H.high_sample)} – ${fmtN(H.low_sample)} ft` : null);
+  const facts = `<dl class="facts">
+    ${factRow("API12 / report", `${esc(R.api12)} / ${esc(R.rid)} of ${esc(H.total_reports)}`, null, hl)}
+    ${factRow("Operator", H.operator ? esc(H.operator) + (H.operator_raw !== H.operator ? ` <span class="ns">(raw: ${esc(H.operator_raw)})</span>` : "") : null)}
+    ${factRow("Paleo reporter", esc(H.reporter), "no reporter given")}
+    ${factRow("Report source", esc(H.source))}
+    ${factRow("Effective date", fmtDate(H.effective), "blank or unreadable")}
+    ${factRow("Public release", fmtDate(H.release), "blank or unreadable")}
+    ${factRow("Sample range", sampleRange, "not recorded")}
+    ${factRow("First sample", H.first_sample ? esc(H.first_sample) + " ft" : null)}
+    ${factRow("Borehole MD / TVD", H.md ? `${fmtN(H.md)} / ${fmtN(H.tvd) || "–"} ft` : null)}
+    ${factRow("RKB elevation", ft(H.rkb))}
+    ${factRow("Water depth", ft(H.water_depth))}
+    ${factRow("Surface lat / lon", H.lat != null ? `${H.lat.toFixed(5)}, ${H.lon.toFixed(5)} <span class="ns">(datum not stated)</span>` : null)}
+    ${factRow("Ecozone eq. MMS", esc(H.ecozone_eq_mms), "blank")}
+    ${factRow("Remark", esc(H.remark), "none")}
+  </dl>`;
+  const plotted = R.picks.filter(k => isDated(age(k[5])) && k[1] > 0).length;
+  return `
+    <h3>Age vs depth</h3>
+    <div class="chart" id="chart"><div class="tip"></div></div>
+    <div class="keyrow">
+      <span><svg width="12" height="12"><circle cx="6" cy="6" r="4.5" fill="#191919"/></svg>DEF pick</span>
+      <span><svg width="12" height="12"><circle cx="6" cy="6" r="4" fill="#fff" stroke="#191919" stroke-width="1.5"/></svg>POS pick</span>
+      <span><svg width="22" height="6"><line x1="1" y1="3" x2="21" y2="3" stroke="#191919" stroke-width="2"/></svg>age span</span>
+      ${(R.ihl || []).length ? `<span><svg width="14" height="12"><rect x="3" y="1" width="8" height="10" fill="#008a17" stroke="#008a17" stroke-width="1.6"/></svg>IHL perforations (solid)</span><span><svg width="14" height="12"><rect x="3" y="1" width="8" height="10" fill="#fff" stroke="#008a17" stroke-width="1.6"/></svg>IHL pay (outlined)</span><span style="color:var(--text-secondary)">colour = type: ${Object.entries(IHLM().types).map(([k, v]) => `<span class="hcm" style="border-color:${ihlColor(k)};background:${ihlColor(k)};margin-left:4px"></span>${esc(v.toLowerCase())}`).join(" ")}</span>` : ""}
+      ${Object.entries(GRP).map(([k, g]) => `<span><span class="issues"><span class="tag" style="background:${css(g.v)}">${g.short}</span></span>${g.label.toLowerCase()}</span>`).join("")}
+    </div>
+    <p style="font-size:12px;color:var(--text-secondary);margin:6px 2px">${plotted} of ${R.picks.length} rows plotted: only stage picks with ICS ages from age_map.csv go on the age axis. Markers, lithology, formations and boundaries are in the table below. Left strip = ecozone code (no code table exists). Depth = MD in ft.</p>
+    <h3>Issues</h3>
+    ${issuesHTML(R)}
+    <h3>Hydrocarbons (IHL)</h3>
+    ${hcHTML(R, p, W)}
+    <h3>Report header</h3>
+    ${facts}
+    <h3>Picks (${R.picks.length})</h3>
+    ${picksHTML(R)}
+    <h3>Sources</h3>
+    <div class="prose" style="font-size:12.5px;color:var(--text-secondary)"><ul>
+      <li>Header: gepaldmp_Header.txt line ${R.line}</li>
+      <li>Picks: gepaldmp_Paleo.txt lines ${R.picks.length ? `${R.picks[0][0]}–${R.picks[R.picks.length - 1][0]}` : "– (no rows)"}</li>
+      <li>Ages: out/age/age_map.csv (ICS v2024/12). Ecozone intervals: out/ecozone/. Flags: out/qa/flags/.</li>
+    </ul></div>`;
+}
+
+function hcHTML(R, p, W) {
+  const I = IHLM();
+  if (!I) return `<p class="ns">IHL not loaded (data/ihl_bbg3/ was missing when the atlas was built).</p>`;
+  const rows = (R.ihl || []).map(ihlObj), cav = `<div class="hc-cav">${esc(I.caveat)}</div>`;
+  if (!rows.length) {
+    const other = W && W.ihl_other ? ` ${W.ihl_other} interval(s) are listed for other bores of this well that are not in the paleo dump.` : "";
+    return cav + `<p class="ns" style="margin:4px 0">${p.hi > 0 ? "Not listed in the IHL for this bore (other bores of this well are)." : "Not listed in the IHL."}${esc(other)}</p>`;
+  }
+  const vol = o => o.cat !== "PRODUCED" ? '<span class="ns">–</span>' :
+    `<span class="vol">oil ${fmtN(o.oil) ?? "–"}<br>gas ${fmtN(o.gas) ?? "–"}<br>water ${fmtN(o.wtr) ?? "–"}</span>` + (o.n > 1 ? `<br><span class="kind">summed over ${o.n} rows</span>` : "");
+  const ageCell = o => { const a = o.ai != null ? age(o.ai) : null;
+    if (a) return `${esc(a.stage || a.epoch)} <span class="kind">${esc(a.epoch || "")}</span><br><span class="kind">${a.base_ma}–${a.top_ma} Ma · pick at ${fmtN(o.pickMd)} ft</span>`;
+    const f = (o.flags || "").split(";").find(x => ["ABOVE_FIRST_PICK", "AGE_ORDER_REVERSED", "NO_DATED_PICKS"].includes(x));
+    return `<span class="ns">${esc(f ? IHL_FLAGTEXT[f] : "no age")}</span>`; };
+  const ecoCell = o => o.eco === "" ? '<span class="ns">none</span>' : `${esc(o.eco)} ${esc(ecoLabel(o.eco))}`;
+  const body = rows.map(o => { const t = ihlType(o), c = ihlColor(t), solid = o.cat === "PRODUCED";
+    const fl = (o.flags || "").split(";").filter(Boolean).map(x => `<span class="flagchip" title="${esc(IHL_FLAGTEXT[x] || "")}">${esc(x)}</span>`).join("");
+    return `<tr data-top="${o.top}"><td><span class="hcm" style="border-color:${c};background:${solid ? c : "#fff"}"></span>${esc(I.cats[o.cat])}</td>
+      <td>${esc(ihlTypeName(t))}${o.codes.includes(",") ? `<br><span class="kind">${esc(o.codes)}</span>` : ""}</td>
+      <td class="num">${fmtN(o.top)}–${fmtN(o.base)}</td><td>${ageCell(o)}</td><td>${ecoCell(o)}</td><td>${vol(o)}</td><td>${fl}</td>
+      <td><span class="src" style="margin:0">${esc(o.file)} ${o.lines.length > 3 ? o.lines[0] + "…" + o.lines[o.lines.length - 1] : o.lines.join(", ")}</span></td></tr>`; }).join("");
+  return cav + `<table class="picks hc"><thead><tr><th>Category</th><th>Type</th><th>MD (ft)</th><th>Age at top</th><th>Ecozone</th><th>Volumes</th><th>Flags</th><th>Source (line)</th></tr></thead><tbody>${body}</tbody></table>
+    <p style="font-size:11.5px;color:var(--text-secondary)">Sorted by top MD. Volumes are shown as reported, with no unit conversion (the IHL introduction does not state units). Where several records share one interval, volumes are summed over the rows (separate completion or production records, as listed). Age = the dated pick directly above the interval top in this report, carried downward; ecozone = the interval covering the top.</p>`;
+}
+
+function issuesHTML(R) {
+  if (!R.flags.length) return `<p class="ns" style="margin:4px 0">No flags on this report.</p>`;
+  const by = { DATA: [], GEO: [], AMBIG: [] };
+  R.flags.forEach(f => by[f[0].split("_")[0]].push(f));
+  return `<div class="issues">${Object.entries(by).filter(([, l]) => l.length).map(([g, l]) => {
+    const G = GRP[g];
+    const li = f => { const [code, a, b, va, vb, note, corr] = f;
+      const depth = a && a !== "0" ? (b && b !== a && b !== "" ? `${fmtN(a)}–${fmtN(b)} ft` : `${fmtN(a)} ft`) : "";
+      return `<li><b>${esc(META.flag_text[code] || code)}</b> <span class="d">${esc(depth)}</span><br><span class="d">${esc(note)}</span>${corr ? `<br><span class="d">Nearby markers: ${esc(corr)}</span>` : ""} <span class="src">${esc(code)}</span></li>`; };
+    const head = l.slice(0, 6).map(li).join(""), rest = l.slice(6).map(li).join("");
+    return `<div class="grp"><span class="tag" style="background:${css(G.v)}">${G.short}</span>${G.label} (${l.length}) <small>${G.sub}</small></div>
+      <ul>${head}</ul>${rest ? `<details><summary>${l.length - 6} more</summary><ul>${rest}</ul></details>` : ""}`;
+  }).join("")}</div>`;
+}
+
+function picksHTML(R) {
+  if (!R.picks.length) return `<p class="ns">No paleo rows for this report.</p>`;
+  const flagDepths = new Set(R.flags.flatMap(f => [f[1], f[2]]).filter(Boolean).map(Number));
+  return `<table class="picks"><thead><tr><th>MD</th><th>TVD</th><th>As reported</th><th>Derived age</th><th>Eco</th><th>Line</th></tr></thead><tbody>${R.picks.map(k => {
+    const [line, md, tvd, dp, atin, ai, eco, edp, eai] = k; const a = age(ai);
+    let derived;
+    if (!a) derived = ns("string not in age_map");
+    else if (isDated(a)) derived = `${esc(a.stage || a.epoch)}<br><span class="kind">${a.base_ma}–${a.top_ma} Ma · ${esc(a.confidence)}</span>`;
+    else if (a.kind === "stage_pick") derived = ns("no ICS age (" + (a.confidence || "low") + " confidence)");
+    else derived = `<span class="kind">${esc(a.kind.replace(/_/g, " "))}</span>`;
+    const hcs = (R.ihl || []).map(ihlObj).filter(o => o.top != null && md >= o.top && md <= o.base);
+    const hcm = hcs.map(o => { const tt = ihlType(o); return `<span class="hcm" title="${esc(ihlTypeName(tt) + " · " + IHLM().cats[o.cat] + " " + fmtN(o.top) + "–" + fmtN(o.base) + " ft")}" style="border-color:${ihlColor(tt)};background:${o.cat === "PRODUCED" ? ihlColor(tt) : "#fff"}"></span>`; }).join("");
+    return `<tr class="${flagDepths.has(md) ? "hl" : ""}" data-md="${md}"><td class="num">${hcm}${fmtN(md)}</td><td class="num">${tvd ? fmtN(tvd) : '<span class="ns">–</span>'}</td>
+      <td><span class="raw">${esc(a ? a.age_string : "")}</span><br><span class="kind">${esc(dp)} · ${esc(atin)}</span></td><td>${derived}</td>
+      <td>${esc(eco) || '<span class="ns">–</span>'}<br><span class="kind">${esc(eai)}</span></td><td class="num"><span class="src" style="margin:0">${line}</span></td></tr>`;
+  }).join("")}</tbody></table>
+  <p style="font-size:11.5px;color:var(--text-secondary)">Highlighted rows sit at a flagged depth. A coloured square beside the MD marks a pick inside an IHL hydrocarbon interval (solid = perforations, outlined = pay). TVD “–” = recorded as 0. Kinds other than stage pick are markers, not ages.</p>`;
+}
+
+// ------------------------------------------------------------------ chart
+function drawChart(R) {
+  const box = $("#chart"), tip = box.querySelector(".tip");
+  const pts = R.picks.map(k => ({ k, a: age(k[5]) })).filter(d => isDated(d.a) && d.k[1] > 0);
+  const W = 410, Hh = Math.max(300, Math.min(520, 260 + pts.length * 4));
+  const HC = (R.ihl || []).map(ihlObj).filter(o => o.top != null), m = { l: 34, r: HC.length ? 50 : 30, t: 30, b: 18 }, ecoW = 14, x0 = m.l + ecoW + 8, x1 = W - m.r;
+  const allMd = [...R.picks.map(k => k[1]).filter(v => v > 0), ...R.eco.flatMap(e => [e[1], e[2]]).filter(v => v > 0), ...HC.flatMap(o => [o.top, o.base]).filter(v => v > 0)];
+  if (!allMd.length) { box.insertAdjacentHTML("beforeend", `<p class="ns" style="padding:20px">No depths to plot.</p>`); return; }
+  const dMin = Math.min(...allMd), dMax = Math.max(...allMd), pad = Math.max(50, (dMax - dMin) * 0.04);
+  const y = v => m.t + (v - (dMin - pad)) / ((dMax + pad) - (dMin - pad)) * (Hh - m.t - m.b);
+  // x domain: the ICS series (from meta, i.e. out/ref/ics_series.csv) that the plotted picks touch.
+  const lo = pts.length ? Math.min(...pts.map(d => d.a.top_ma)) : 0;
+  const hi = pts.length ? Math.max(...pts.map(d => d.a.base_ma)) : 1e-9;
+  let ser = META.series.filter(s => s.base_ma > lo && s.top_ma < hi);
+  if (!ser.length) ser = META.series.filter(s => s.top_ma === 0);
+  const domMin = Math.min(...ser.map(s => s.top_ma)), domMax = Math.max(...ser.map(s => s.base_ma));
+  const off = Math.max(0.1, domMin * 0.05);
+  const tr = v => Math.log10(v + off), xr0 = tr(domMin), xr1 = tr(domMax);
+  const x = v => x0 + (tr(v) - xr0) / (xr1 - xr0) * (x1 - x0);
+  let s = `<svg viewBox="0 0 ${W} ${Hh}" role="img" aria-label="Age versus depth for report">`;
+  let lastNum = -1e9;
+  s += `<text x="${x(domMin)}" y="${m.t - 4}" text-anchor="middle" style="font-size:8.5px;fill:#999">${domMin}</text>`;
+  lastNum = x(domMin);
+  ser.slice().sort((a, b) => a.top_ma - b.top_ma).forEach((b, i) => {
+    const xa = x(b.top_ma), xb = x(b.base_ma);
+    s += `<rect x="${xa}" y="${m.t}" width="${xb - xa}" height="${Hh - m.t - m.b}" fill="${b.color}" fill-opacity=".45"/>`;
+    if (i) s += `<line x1="${xa}" x2="${xa}" y1="${m.t}" y2="${Hh - m.b}" stroke="#fff" stroke-width="2"/>`;
+    const short = b.series.replace("Upper ", "U ").replace("Middle ", "M ").replace("Lower ", "L ").replace("Pleistocene", "Pleist.").replace("Cretaceous", "Cret.");
+    if (xb - xa > 26) s += `<text x="${(xa + xb) / 2}" y="${m.t - 16}" text-anchor="middle">${esc(short)}</text>`;
+    if (xb - lastNum > 22) { s += `<text x="${xb}" y="${m.t - 4}" text-anchor="middle" style="font-size:8.5px;fill:#999">${b.base_ma}</text>`; lastNum = xb; }
+  });
+  s += `<text x="${x1}" y="${Hh - 1}" text-anchor="end" style="font-size:8.5px;fill:#999">Ma, log scale →</text>`;
+  // depth grid
+  const step = niceStep((dMax - dMin + 2 * pad) / 6);
+  for (let v = Math.ceil((dMin - pad) / step) * step; v <= dMax + pad; v += step) {
+    s += `<line x1="${m.l + ecoW + 4}" x2="${x1}" y1="${y(v)}" y2="${y(v)}" stroke="#e6e3dc" stroke-width="1"/><text x="${m.l - 4}" y="${y(v) + 3}" text-anchor="end">${fmtN(v)}</text>`;
+  }
+  // ecozone strip
+  R.eco.forEach(e => {
+    const [z, top, base] = e; const i = parseInt(z, 10);
+    const c = Number.isInteger(i) && i >= 0 && i < 8 ? css(ECO_VARS[i]) : css("--bin-none");
+    const ya = y(top), yb = Math.max(y(base), ya + 1.5);
+    s += `<rect class="hit" data-tip="${esc(`Ecozone ${z}<br>${fmtN(top)}–${fmtN(base)} ft MD<br>${e[7] ? e[7].replace(/;/g, ", ") : ""}`)}" x="${m.l}" y="${ya}" width="${ecoW}" height="${yb - ya}" fill="${c}" stroke="#fff" stroke-width="1"/>`;
+    if (yb - ya > 13) s += `<text x="${m.l + ecoW / 2}" y="${(ya + yb) / 2 + 3}" text-anchor="middle" style="fill:#fff;font-weight:600">${esc(z)}</text>`;
+  });
+  // picks
+  const line = [];
+  pts.forEach(d => {
+    const [ln, md, , dp] = d.k, a = d.a, yy = y(md), xa = x(a.top_ma), xb = x(a.base_ma), xm = (xa + xb) / 2;
+    line.push([xm, yy]);
+    s += `<line x1="${xa}" x2="${xb}" y1="${yy}" y2="${yy}" stroke="#191919" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"/>`;
+    const tipT = `<b>${esc(a.stage || a.epoch)}</b> ${a.base_ma}–${a.top_ma} Ma<br>${esc(a.age_string)}<br>${fmtN(md)} ft MD · ${dp} · ${esc(a.confidence)} confidence<br>Paleo line ${ln}`;
+    s += dp === "DEF" ? `<circle cx="${xm}" cy="${yy}" r="4.5" fill="#191919" stroke="#fff" stroke-width="2"/>`
+                      : `<circle cx="${xm}" cy="${yy}" r="4" fill="#fff" stroke="#191919" stroke-width="1.5"/>`;
+    s += `<circle class="hit" data-md="${md}" data-tip="${esc(tipT)}" cx="${xm}" cy="${yy}" r="9" fill="transparent"/>`;
+  });
+  // flags in right margin
+  const seen = new Set();
+  R.flags.forEach(f => {
+    const g = f[0].split("_")[0], md = Number(f[1]);
+    if (!(md > 0)) return;
+    const off = { DATA: 0, GEO: 10, AMBIG: 20 }[g], yy = y(md), c = css(GRP[g].v);
+    const key = g + Math.round(yy / 11); if (seen.has(key)) return; seen.add(key);  // one marker per ~11 px
+    s += `<g class="hit" data-tip="${esc(`<b>${META.flag_text[f[0]] || f[0]}</b><br>${fmtN(md)} ft · ${f[5]}`)}"><rect x="${x1 + 2 + off * 0.0 + (off / 10) * 9}" y="${yy - 5}" width="8" height="10" rx="2" fill="${c}"/><text x="${x1 + 6 + (off / 10) * 9}" y="${yy + 3}" text-anchor="middle" style="fill:#fff;font-size:7px;font-weight:700">${GRP[g].short}</text></g>`;
+  });
+  if (HC.length) {
+    const tx = x1 + 24;
+    s += `<text x="${tx + 4}" y="${m.t - 4}" text-anchor="middle" style="font-size:8.5px;fill:#555;font-weight:600">HC</text>`;
+    HC.forEach(o => { const t = ihlType(o), c = ihlColor(t), solid = o.cat === "PRODUCED", ya = y(o.top), yb = Math.max(y(o.base), ya + 2.5), a = o.ai != null ? age(o.ai) : null;
+      const ez = o.eco === "" ? "none" : `${o.eco} ${ecoLabel(o.eco)}`;
+      const tipH = `<b>${esc(IHLM().cats[o.cat])}</b><br>${esc(ihlTypeName(t))} · ${fmtN(o.top)}–${fmtN(o.base)} ft MD<br>Age at top: ${a ? esc(a.stage || a.epoch) + " " + a.base_ma + "–" + a.top_ma + " Ma" : "none (" + esc(((o.flags || "").split(";")[0]) || "no pick") + ")"}<br>Ecozone: ${esc(ez)}` +
+        (o.cat === "PRODUCED" ? `<br>Volumes as reported: oil ${fmtN(o.oil) ?? "–"}, gas ${fmtN(o.gas) ?? "–"}, water ${fmtN(o.wtr) ?? "–"}${o.n > 1 ? " (summed over " + o.n + " rows)" : ""}` : "") +
+        `<br>${esc(o.file)} line ${o.lines.join(", ")}`;
+      s += `<rect class="hit" data-tip="${esc(tipH)}" x="${tx}" y="${ya}" width="8" height="${yb - ya}" fill="${solid ? c : "#fff"}" fill-opacity="${solid ? 1 : 0.6}" stroke="${c}" stroke-width="1.6"/>`; });
+  }
+  if (!pts.length) s += `<text x="${(x0 + x1) / 2}" y="${Hh / 2}" text-anchor="middle" style="font-size:12px">No dated stage picks in this report</text>`;
+  s += `</svg>`;
+  box.insertAdjacentHTML("beforeend", s);
+  box.querySelectorAll(".hit").forEach(el => {
+    el.addEventListener("mouseenter", () => { tip.innerHTML = el.dataset.tip; tip.style.display = "block"; });
+    el.addEventListener("mousemove", e => { const r = box.getBoundingClientRect(); let lx = e.clientX - r.left + 12;
+      if (lx + 280 > r.width) lx = e.clientX - r.left - 12 - tip.offsetWidth; tip.style.left = lx + "px"; tip.style.top = (e.clientY - r.top + 12) + "px"; });
+    el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+    if (el.dataset.md) el.addEventListener("click", () => { const row = document.querySelector(`tr[data-md="${el.dataset.md}"]`);
+      if (row) { row.scrollIntoView({ block: "center", behavior: "smooth" }); row.classList.add("hl"); } });
+  });
+}
+function niceStep(raw) { const p = Math.pow(10, Math.floor(Math.log10(raw))), n = raw / p; return (n < 1.5 ? 1 : n < 3.5 ? 2 : n < 7.5 ? 5 : 10) * p; }
+
+// ------------------------------------------------------------------ what to expect
+function renderExpect() {
+  const fc = META.flag_counts, c = META.counts;
+  $("#panel").innerHTML = `<div class="crumb"><a href="#">Overview</a> / What to expect</div>
+  <h2>What to expect from this data</h2>
+  <p class="lead">The atlas shows BOEM's records as filed, with gaps and oddities left visible. Nothing has been corrected.</p>
+  <div class="prose">
+  <h3>Locations</h3><ul>
+    <li><b>Surface locations only.</b> 12,128 of 14,732 reports (82%) are from deviated wells. Picks can lie far from the dot. Bottom-hole positions are not in this dump.</li>
+    <li><b>Datum not stated.</b> Latitude and longitude are shown as given. NAD27 or NAD83 is not recorded, which can shift a point by tens of metres.</li>
+    <li>One dot per well (API10). Sidetracks and bypasses (API12) appear as tabs in the panel. ${META.counts.multi_coord_wells} wells have reports with slightly different coordinates (under about 20 m).</li></ul>
+  <h3>Depths and units</h3><ul>
+    <li>Depths are assumed to be feet. MD is used on the chart because TVD is recorded as 0 in 15,452 rows.</li>
+    <li><b>${fmtN(FEATS.reduce((a, f) => a + f.properties.z, 0))} reports have no sample range</b> (HIGH = LOW = 0). This is read as a “no samples” convention, not confirmed. Their picks are shown, not marked as errors, and are listed as Ambiguous.</li></ul>
+  <h3>Ages</h3><ul>
+    <li>Ages come only from <code>out/age/age_map.csv</code>, mapped to ICS chart v2024/12. That mapping has been only partly checked by eye.</li>
+    <li>Conventions applied in the age map: Ionian = Chibanian, Tarantian = Upper Pleistocene, and epoch-only strings get the full epoch span.</li>
+    <li>Only stage picks with both ages are plotted or used for colour. Markers, lithology, formations and boundaries are listed but not dated.</li>
+    <li>Age colours are the official ICS chart v2024/12 colours, read from the chart PDF into <code>out/ref/ics_colors.csv</code>. Some neighbours are close by design (the Paleogene oranges, the Pleistocene and Pliocene yellows), so the legend, tooltip and panel always name the age as well.</li>
+    <li><b>Map colour</b> is the oldest dated pick in the well. DEF picks are used if there are any, otherwise POS. A single reworked or caved fossil can make a well look older than it is: check the chart.</li></ul>
+  <h3>Ecozones</h3><ul>
+    <li>Ecozone codes 0–7 have no code table in the dump. They are shown as codes, not water depths. The last interval ends at the last sample, not at TD.</li></ul>
+  ${IHLM() ? `<h3>Hydrocarbons (IHL)</h3><ul>
+    <li>${esc(IHLM().caveat)}</li>
+    <li>Source: <a href="https://www.boem.gov/oil-gas-energy/resource-evaluation/indicated-hydrocarbon-list" target="_blank" rel="noopener">BOEM Indicated Hydrocarbon List</a>, database dated 2026-07-06. Joined on API12 to the paleo reports; only wellbores that are also in the paleo dump are shown (${fmtN(IHLM().counts.PRODUCED.matched_rows + IHLM().counts.NPQ.matched_rows + IHLM().counts.NPNQ.matched_rows)} IHL rows).</li>
+    <li><b>Bottom hole datum is NAD27</b> (from the IHL shapefile projection file). The paleo header datum is not stated, so the surface-to-bottom-hole line is indicative only. The line and markers are drawn for the selected well and never replace the surface dot: the paleo picks are not tied to the bottom hole.</li>
+    <li><b>Duplicate rows:</b> some perforation intervals repeat with different volumes or product codes (probably separate completion or production records). They are grouped into one interval with summed volumes and flagged MULTI_ROW_INTERVAL, with every source line listed. Volume units are not stated in the IHL introduction and none are shown.</li>
+    <li><b>Age and ecozone at an interval</b> come from the dated pick directly above its top and the ecozone interval covering its top, in the same report. Intervals above the first dated pick have no age. Intervals below the last pick carry its age (BELOW_LAST_PICK).</li>
+    <li><b>Type “oil and gas”</b> (purple, code B) means the IHL lists both, or the interval has more than one product code across its grouped rows. The oil and gas selector on the map counts these wells under both oil and gas.</li>
+    <li><b>BELOW_LAST_SAMPLE</b> means the interval top is deeper than the deepest paleo row in that report. It is not tied to the header HIGH/LOW SAMPLE range; reports with no sample range recorded (HIGH = LOW = 0) can carry it.</li>
+    <li>Colours: oil green, gas red, condensate amber, both purple. Perforations are solid, pay intervals outlined. The legend and tooltips always name the type.</li></ul>` : ""}
+  <h3>Flags</h3><ul>
+    <li><span style="color:var(--data)"><b>Possible data errors</b></span> may be recording mistakes. <span style="color:var(--geo)"><b>Geological observations</b></span> (hiatuses, reversed, repeated or mixed section, salt context) are geology to read, not errors. <span style="color:var(--ambig)"><b>Ambiguous</b></span> could be either.</li>
+    <li>Thresholds are untested defaults: 5 Ma or 3 skipped stages for a hiatus, 500 ft window for nearby markers, an assumed 30 ft sample spacing.</li>
+    <li>${fmtN(META.zero_dup_removed)} rows that only said “HIGH/LOW SAMPLE is zero” were left out as data errors. The same fact appears once as “No sample range recorded”.</li></ul>
+  <h3>Names</h3><ul>
+    <li>Operators use canonical names from <code>out/names/operator_map.csv</code>. The raw name is shown when it differs. Parent companies are not shown because they are not yet verified.</li></ul>
+  <h3>Flag counts shown</h3>
+  <table class="picks"><tbody>${Object.entries(fc).sort().map(([k, v]) => `<tr><td><span class="src" style="margin:0">${esc(k)}</span></td><td>${esc(META.flag_text[k] || "")}</td><td class="num">${fmtN(v)}</td></tr>`).join("")}</tbody></table>
+  </div>`;
+}
+
+init();
+</script>
+</body>
+</html>
