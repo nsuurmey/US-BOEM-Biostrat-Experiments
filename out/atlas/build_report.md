@@ -1,6 +1,6 @@
 # Atlas build report
 
-Built 2026-12-11 22:01 by `out/atlas/build.py`.
+Built 2026-12-12 07:29 by `out/atlas/build.py`.
 
 ## Counts vs answer key (`out/ref/explorer_stats.json` unless noted)
 
@@ -80,6 +80,8 @@ Closure (each row of the table above): rows = matched rows + unmatched rows, and
 - Intervals written to report tabs: 9,986 (an interval repeats on every report tab of its wellbore). Map points with IHL intervals: 4,044 wells.
 - Intervals with an age from a pick in the same report: 8,466. Age flags (an interval can carry several): ABOVE_FIRST_PICK 1,239, AGE_ORDER_REVERSED 35, BELOW_LAST_PICK 4,154, BELOW_LAST_SAMPLE 2,334, MULTI_ROW_INTERVAL 818, NO_DATED_PICKS 246.
 - Intervals with no ecozone covering the top: 6,590.
+- Ecozone rule at an interval top: the first ecozone interval of the report with top_md <= interval top < base_md; if none, the first with top_md <= interval top <= base_md. The second pass is inclusive on purpose so that a zero-thickness ecozone interval (top = base, 150 exist because the last AT sits at the last sample) or an interval top exactly at a base still gets a label. The plan does not state this rule; an independent re-derivation without the second pass differs in 3 of 9,986 report-intervals.
+- Flag BELOW_LAST_SAMPLE: interval top deeper than the deepest paleo row in that report (not the header HIGH/LOW SAMPLE range).
 - Ecozone labels from out/gde/ecozone_legend.csv. Ages only from age_map.csv via picks (no ages typed in build.py).
 
 ### Hydrocarbon colour validation (dataviz `validate_palette.py`, categorical, all pairs, surface #ffffff)
