@@ -13,6 +13,12 @@ html,body { margin:0; height:100%; font:14px/1.45 var(--sans); color:var(--text)
 header { min-height:52px; display:flex; align-items:center; gap:16px; padding:6px 16px; border-bottom:1px solid var(--line); flex-wrap:wrap; }
 header h1 { font-size:15px; margin:0; font-weight:650; white-space:nowrap; }
 header h1 span { font-weight:400; color:var(--text2); }
+#slicing { display:flex; gap:2px; }
+#slicing a { font-size:13px; padding:4px 10px; border:1px solid var(--line); background:var(--surface-1); color:inherit; text-decoration:none; }
+#slicing a:first-child { border-radius:6px 0 0 6px; } #slicing a:last-child { border-radius:0 6px 6px 0; }
+#slicing a.on { background:#191919; color:#fff; border-color:#191919; }
+#sandrow { display:none; } #sandleg { margin:2px 0 0 22px; font-size:12px; } #sandleg label { margin:1px 0; }
+#sandleg canvas { width:14px; height:14px; }
 #tabs { display:flex; gap:4px; flex-wrap:wrap; }
 #tabs button { font:inherit; font-size:13px; padding:4px 10px; border:1px solid var(--line); background:var(--surface-1); border-radius:6px; cursor:pointer; }
 #tabs button[aria-pressed="true"] { background:#191919; color:#fff; border-color:#191919; }
@@ -49,6 +55,7 @@ footer { height:58px; padding:6px 16px; font-size:11.5px; color:#333; border-top
 <body>
 <header>
   <h1>GoM GDE maps <span>ecozone by time slice</span></h1>
+  <nav id="slicing" aria-label="Slicing"><a href="?slicing=epoch" id="sl-epoch">Epoch slices</a><a href="?slicing=chronozone" id="sl-chronozone">BOEM chronozone slices</a></nav>
   <nav id="tabs" aria-label="Time slice"></nav>
 </header>
 <main>
@@ -61,6 +68,7 @@ footer { height:58px; padding:6px 16px; font-size:11.5px; color:#333; border-top
       <label><input type="checkbox" id="c-edge" checked> approximate shelf edge</label>
       <label><input type="checkbox" id="c-cov" checked> wells with no call in slice (coverage)</label>
       <label><input type="checkbox" id="c-zero" checked> wells only in zero-sample reports</label>
+      <div id="sandrow"><label><input type="checkbox" id="c-sands"> BOEM sands (discovery wells)</label><div id="sandleg"></div></div>
     </div>
     <div class="stat" id="stat"></div>
     <details class="flt" open>
@@ -88,7 +96,9 @@ footer { height:58px; padding:6px 16px; font-size:11.5px; color:#333; border-top
 <footer id="cap"></footer>
 <script>
 const ZERO_NOTE = "diamond-like ring: well only in zero-sample reports (HIGH = LOW SAMPLE = 0, probably a 'no samples' convention)";
-let META, ALL, cur = null, map, popup;
+const SLICING = new URLSearchParams(location.search).get("slicing") === "chronozone" ? "chronozone" : "epoch";
+const BASE = SLICING === "chronozone" ? "../chronozone/gde_maps/data/" : "data/";
+let META, ALL, SANDS = null, cur = null, map, popup, sandPopup;
 const FLAGDESC = {
   IN_CONFLICT: "an IN row in the interval carries a different code", POS: "a possible (POS) row sits in an interval",
   POSSIBLE_DISPLACED_FAUNA: "interval 2+ codes shallower than both neighbours and < 300 ft",
@@ -103,14 +113,19 @@ let WELLS = [], FLAGSEL = new Set(), CODESEL = new Set();
 const el = id => document.getElementById(id);
 
 async function boot() {
-  META = await (await fetch("data/meta.json")).json();
-  ALL = await (await fetch("data/all_wells.json")).json();
+  el("sl-" + SLICING).classList.add("on");
+  META = await (await fetch(BASE + "meta.json")).json();
+  ALL = await (await fetch(BASE + "all_wells.json")).json();
+  try { const r = await fetch(BASE + "sands_meta.json"); if (r.ok) SANDS = await r.json(); } catch (e) { SANDS = null; }
+  if (SANDS) el("sandrow").style.display = "block";
   el("cap").textContent = META.caption + "  " + META.eq_n_note + "  Surface locations; deviated wells may be offset. Blank = unknown (beyond " + META.mask_km +
-    " km of a well with a call), not 'no deposition'. No seismic, analog or outcrop control. Colours: one-hue ramp (validated); code 0 tan chosen here.";
+    " km of a well with a call), not 'no deposition'. No seismic, analog or outcrop control. Colours: one-hue ramp (validated); code 0 tan chosen here." +
+    (SLICING === "chronozone" ? "  Slices are BOEM chronozones; only picks whose age_map row carries a chronozone take part; spans are approximate, derived from tagged markers (ICS)." : "") +
+    (SANDS ? "  " + SANDS.note : "");
   const tabs = el("tabs");
   META.slices.forEach(s => {
     const b = document.createElement("button");
-    b.textContent = s.slice; b.dataset.stem = s.stem; b.setAttribute("aria-pressed", "false");
+    b.textContent = s.slice; b.title = SLICING === "chronozone" ? "approx. " + s.top_ma + "-" + s.base_ma + " Ma, derived from tagged markers (ICS)" : ""; b.dataset.stem = s.stem; b.setAttribute("aria-pressed", "false");
     b.innerHTML += ' <span class="n">' + s.wells.toLocaleString() + "</span>";
     b.onclick = () => select(s.stem);
     tabs.appendChild(b);
@@ -125,6 +140,7 @@ async function boot() {
   map.addControl(new maplibregl.ScaleControl({ unit: "metric" }), "bottom-right");
   popup = new maplibregl.Popup({ closeButton: true, closeOnClick: true, offset: 8, maxWidth: "300px" });
   map.on("click", "wells", e => {
+    if (map.getLayer("sands") && map.getLayoutProperty("sands", "visibility") !== "none" && map.queryRenderedFeatures(e.point, { layers: ["sands"] }).length) return;
     const p = e.features[0].properties, z = META.legend.find(r => +r.code === +p.c);
     popup.setLngLat(e.features[0].geometry.coordinates).setHTML(
       "<b>API10 <code>" + p.a + "</code></b><br>dominant: " + p.c + " " + z.label + "<br>median " + p.m + ", shallowest " + p.s + ", deepest " + p.d +
@@ -132,15 +148,27 @@ async function boot() {
       (p.f ? "<br><span style='color:#666'>" + p.f.replace(/;/g, "; ") + "</span>" : "") +
       "<br><a href='../../atlas/index.html#w=" + p.a + "' target='_blank'>open in atlas</a>").addTo(map);
   });
+  map.on("click", "sands", e => {
+    const p = e.features[0].properties, f = x => (x == null || x === "null") ? "-" : Number(x).toLocaleString();
+    const cn = SANDS.class_names[p.pc];
+    sandPopup = new maplibregl.Popup({ closeButton: true, offset: 8, maxWidth: "320px" }).setLngLat(e.features[0].geometry.coordinates).setHTML(
+      "<b>" + p.n + "</b><br>field " + p.f + ", sand " + p.s + "<br>chronozone " + p.cz + "<br>play " + p.pl + " (type " + p.pt + ", class " + p.pc + ": " + cn + ")" +
+      "<br>SD_TYPE " + p.t + "; thickness " + f(p.thk) + " (as reported)" +
+      "<br>volumes as reported (no units): original " + f(p.ob) + ", cumulative " + f(p.cb) + ", reserves " + f(p.rb) +
+      "<br>discovery well API12 <code>" + p.w + "</code> " + (p.a ? "<a href='../../atlas/index.html#w=" + p.a + "' target='_blank'>open in atlas</a>" : "<span style='color:#666'>(not in the paleo dump)</span>")).addTo(map);
+  });
+  map.on("mouseenter", "sands", () => { map.getCanvas().style.cursor = "pointer"; });
+  map.on("mouseleave", "sands", () => { map.getCanvas().style.cursor = ""; });
   map.on("mouseenter", "wells", () => { map.getCanvas().style.cursor = "pointer"; });
   map.on("mouseleave", "wells", () => { map.getCanvas().style.cursor = ""; });
   map.on("load", () => {
     map.addSource("allwells", { type: "geojson", data: { type: "FeatureCollection", features: ALL.a.map((a, i) => ({ type: "Feature", geometry: { type: "Point", coordinates: [ALL.x[i], ALL.y[i]] }, properties: { a } })) } });
+    if (SANDS) { Object.entries(SANDS.styles).forEach(([k, v]) => map.addImage("sd-" + k, sandIcon(v.marker, v.color))); sandLegend(); }
     map.addLayer({ id: "cov", type: "circle", source: "allwells", paint: { "circle-radius": 1.6, "circle-color": "#9a9a9a", "circle-opacity": .6 } });
     const hash = location.hash.replace("#", "");
     select(META.slices.some(s => s.stem === hash) ? hash : META.slices[0].stem);
   });
-  ["c-surface", "c-edge", "c-cov", "c-zero"].forEach(id => el(id).onchange = applyVis);
+  ["c-surface", "c-edge", "c-cov", "c-zero", "c-sands"].forEach(id => el(id).onchange = applyVis);
   buildLegend();
 }
 
@@ -155,8 +183,30 @@ function buildLegend() {
   '<div class="sw line"><i></i><span>approx. shelf edge (200 m, zones 3|4)</span></div>';
 }
 
+function sandIcon(shape, color) {
+  const c = document.createElement("canvas"); c.width = c.height = 28; const x = c.getContext("2d");
+  x.lineWidth = 3.2; x.strokeStyle = color; x.beginPath();
+  if (shape === "o") x.arc(14, 14, 8, 0, 6.2832); else if (shape === "^") { x.moveTo(14, 4); x.lineTo(24, 23); x.lineTo(4, 23); x.closePath(); }
+  else if (shape === "s") x.rect(6, 6, 16, 16); else { x.moveTo(6, 6); x.lineTo(22, 22); x.moveTo(22, 6); x.lineTo(6, 22); }
+  x.stroke(); return x.getImageData(0, 0, 28, 28);
+}
+function sandLegend() {
+  const names = SANDS.class_names, st = SANDS.styles, L = el("sandleg"); L.innerHTML = "";
+  ["A", "B", "C", "Other"].forEach(k => {
+    const lb = document.createElement("label"), cv = document.createElement("canvas"); cv.width = cv.height = 28;
+    cv.getContext("2d").putImageData(sandIcon(st[k].marker, st[k].color), 0, 0);
+    lb.innerHTML = '<input type="checkbox" value="' + k + '" checked>'; lb.appendChild(cv);
+    lb.append(" " + k + " " + names[k] + " ");
+    lb.firstChild.onchange = applyVis; L.appendChild(lb);
+  });
+}
 function applyVis() {
   if (!map.getLayer("surf")) return;
+  if (map.getLayer("sands")) {
+    const on = [...document.querySelectorAll("#sandleg input:checked")].map(i => i.value);
+    map.setLayoutProperty("sands", "visibility", el("c-sands").checked ? "visible" : "none");
+    map.setFilter("sands", ["in", ["get", "pc"], ["literal", on]]);
+  }
   map.setLayoutProperty("surf", "visibility", el("c-surface").checked ? "visible" : "none");
   map.setLayoutProperty("edge", "visibility", el("c-edge").checked ? "visible" : "none");
   map.setLayoutProperty("cov", "visibility", el("c-cov").checked ? "visible" : "none");
@@ -167,20 +217,20 @@ function select(stem) {
   const s = META.slices.find(x => x.stem === stem);
   cur = s; location.hash = stem;
   document.querySelectorAll("#tabs button").forEach(b => b.setAttribute("aria-pressed", b.dataset.stem === stem ? "true" : "false"));
-  el("ptitle").textContent = s.slice + " (" + s.top_ma + "-" + s.base_ma + " Ma)";
+  el("ptitle").textContent = s.slice + (SLICING === "chronozone" ? " (approx. " + s.top_ma + "-" + s.base_ma + " Ma, from tagged markers, ICS)" : " (" + s.top_ma + "-" + s.base_ma + " Ma)");
   const st = s.stats;
   el("stat").innerHTML = s.wells.toLocaleString() + " wells with an ecozone call (" + s.wells_wo_zero.toLocaleString() + " excluding zero-sample-only wells).<br>" +
     "Spearman(median code, latitude) " + (st.spearman == null ? "n/a" : st.spearman.toFixed(2)) + "; " + (st.pct_agree == null ? "n/a" : Math.round(st.pct_agree * 100)) + "% of wells at or deeper than wells to the north (50 km).<br>" +
     st.n_code0 + " code-0 wells; " + st.n_disp + " displaced-fauna and " + st.n_tt + " transported-terrestrial pieces flagged.";
-  ["wells", "edge", "surf"].forEach(id => { if (map.getLayer(id)) map.removeLayer(id); });
-  ["wells_src", "edge_src", "surf_src"].forEach(id => { if (map.getSource(id)) map.removeSource(id); });
+  ["sands", "wells", "edge", "surf"].forEach(id => { if (map.getLayer(id)) map.removeLayer(id); });
+  ["sands_src", "wells_src", "edge_src", "surf_src"].forEach(id => { if (map.getSource(id)) map.removeSource(id); });
   const b = s.bounds; // [west, south, east, north]
-  map.addSource("surf_src", { type: "image", url: "data/" + stem + "_surface.png", coordinates: [[b[0], b[3]], [b[2], b[3]], [b[2], b[1]], [b[0], b[1]]] });
+  map.addSource("surf_src", { type: "image", url: BASE + stem + "_surface.png", coordinates: [[b[0], b[3]], [b[2], b[3]], [b[2], b[1]], [b[0], b[1]]] });
   map.addLayer({ id: "surf", type: "raster", source: "surf_src", paint: { "raster-opacity": .85, "raster-resampling": "nearest" } }, "cov");
-  map.addSource("edge_src", { type: "geojson", data: "data/" + stem + "_shelf.json" });
+  map.addSource("edge_src", { type: "geojson", data: BASE + stem + "_shelf.json" });
   map.addLayer({ id: "edge", type: "line", source: "edge_src", paint: { "line-color": "#222", "line-width": 1.6, "line-dasharray": [3, 2] } });
   map.addSource("wells_src", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
-  fetch("data/" + stem + "_wells.json").then(r => r.json()).then(g => {
+  fetch(BASE + stem + "_wells.json").then(r => r.json()).then(g => {
     if (!cur || cur.stem !== stem) return;
     WELLS = g.features; map.getSource("wells_src").setData(g); buildFilters(); applyFilters();
   });
@@ -189,6 +239,12 @@ function select(stem) {
     "circle-color": window.COLEXPR,
     "circle-stroke-color": "#1a1a1a",
     "circle-stroke-width": ["case", ["==", ["get", "z"], "all"], 2.2, .6] } });
+  if (SANDS) {
+    map.addSource("sands_src", { type: "geojson", data: BASE + stem + "_sands.json" });
+    map.addLayer({ id: "sands", type: "symbol", source: "sands_src", layout: { "icon-image": ["concat", "sd-", ["get", "pc"]], "icon-size": 0.5, "icon-allow-overlap": true } });
+    const ss = SANDS.slices.find(x => x.slice === s.slice);
+    el("stat").innerHTML += "<br>" + (ss ? ss.sands.toLocaleString() : 0) + " BOEM sands placed in this slice (toggle above).";
+  }
   applyVis();
 }
 

@@ -12,13 +12,19 @@ Inputs (nothing re-parsed from the raw text):
     out/ref/explorer_stats.json              answer key
 See out/gde/PLAN.md for the method and out/gde/README.md for results.
 """
-import hashlib, json, math, re, sys
+import hashlib, json, math, os, re, sys
 from pathlib import Path
 import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / "out/gde"
+# --slicing epoch (default, outputs in out/gde/) | chronozone (outputs in out/gde/chronozone/)
+SLICING = "epoch"
+if "--slicing" in sys.argv:
+    SLICING = sys.argv[sys.argv.index("--slicing") + 1]
+    if SLICING not in ("epoch", "chronozone"):
+        sys.exit("STOP: --slicing must be epoch or chronozone")
+OUT = ROOT / "out/gde" if SLICING == "epoch" else ROOT / "out/gde/chronozone"
 MAPS = OUT / "gde_maps"
 DATA = MAPS / "data"
 for d in (OUT, MAPS, DATA):
@@ -39,6 +45,9 @@ CAPTION = ("Ecozone labels: BOEM Biostratigraphic Chart (Witrock et al. 2003); l
            "field inferred, not stated in the dump documentation. Code 0 = Terrestrial (not on the chart; per data owner).")
 TAN0 = "#C8B48A"         # code 0 colour, chosen here, not from the chart (plan rule 13)
 BLANK_GREY = "#B5B5B5"
+# Sands overlay marks: shape per play class, outline = first three validated categorical slots (dataviz palette.md,
+# `validate_palette.py --pairs all --surface #F4F2EC`: all checks pass; contrast WARN relieved by legend and popup labels). "Other" = neutral grey.
+PLAY_STYLE = {"A": ("o", "#257de0"), "B": ("^", "#f47230"), "C": ("s", "#00b894"), "Other": ("x", "#555555")}
 # Map colours (user decision 2026-12-11: sequential ramp instead of the chart colours, which fail the dataviz validator).
 # One-hue blue ramp, steps 300/400/500/600/700 of out dataviz palette; the only 5-step selection that passed
 # `validate_palette.py --ordinal --pairs all --surface #F4F2EC`. 7 codes cannot get 7 validated steps, so codes are grouped.
@@ -48,7 +57,7 @@ MAP_CLASS = {1: "A inner+middle shelf (0-100 m)", 2: "A inner+middle shelf (0-10
 EQ_N_NOTE = ("168 reports with ECOZONE EQ MMS = N have a markedly shallower code mix; kept, not separated. "
              "Colours are a one-hue ramp grouping codes 1-2 and 6-7 (exact code in popup/CSV).")
 # default slices (plan section 2.5), in young-to-old order. group = how age_map rows are grouped.
-DEFAULT_SLICES = ["Pleistocene", "Pliocene", "Upper Miocene", "Middle Miocene", "Lower Miocene", "Oligocene"]
+DEFAULT_SLICES = ["Pleistocene", "Pliocene", "Upper Miocene", "Middle Miocene", "Lower Miocene", "Oligocene"] if SLICING == "epoch" else []
 LOG = []
 def log(*a):
     s = " ".join(str(x) for x in a)
@@ -129,7 +138,7 @@ def gate0_legend():
         r["source"] = r["source"] + ("; color_hex = map colour (sequential ramp, user decision 2026-12-11), chart_color_hex = chart fill" if r["code"] != "0" else "")
     legdf = pd.DataFrame(leg)
     legdf.to_csv(OUT / "ecozone_legend.csv", index=False)
-    with open(ROOT / "out/ref/boem_ecozone_colors.csv", "w") as f:
+    with open(ROOT / "out/ref/boem_ecozone_colors.csv" if SLICING == "epoch" else os.devnull, "w") as f:
         f.write("# Source: data/petgeo2018-008_si_003.pdf (BOEM Biostratigraphic Chart of the Gulf of Mexico Offshore Region, "
                 "Jurassic to Quaternary, Witrock et al. 2003; Petroleum Geoscience 2018 supplement)\n")
         f.write(f"# PDF sha256 {sha}\n")
@@ -161,7 +170,33 @@ def load_inputs():
     log("Reconciled: reports", len(h), "paleo rows", len(p), "ecozone intervals", len(iv))
     return h, p, iv, key
 
+def build_slices_chronozone():
+    """Chronozone slices: one slice per BOEM chronozone (code-list order). Only stage_pick rows that have
+    ICS ages AND a chronozone in age_map.csv take part; picks without one are ignored. A slice's age span is
+    DERIVED (min top / max base of its tagged age_map rows, ICS) and only labelled 'approx.'; the chart's own ages are never used."""
+    a = pd.read_csv(AGE_MAP, dtype=str, keep_default_na=False)
+    if "chronozone" not in a.columns:
+        sys.exit("STOP: out/age/age_map.csv has no chronozone column (age-parser chronozone step not done).")
+    cz = pd.read_csv(ROOT / "out/ref/boem_chronozones.csv", comment="#", dtype=str, keep_default_na=False)
+    zones = cz[cz.kind == "zone"].copy(); zones["order"] = zones.order.astype(int)
+    zones["slice"] = zones.code + " " + zones.description
+    s = a[(a.kind == "stage_pick") & (a.ics_base_ma != "") & (a.ics_top_ma != "") & (a.chronozone != "")].copy()
+    bad = set(s.chronozone) - set(zones.code)
+    if bad:
+        sys.exit(f"STOP: age_map chronozone codes not in out/ref/boem_chronozones.csv zones: {sorted(bad)}")
+    s["base"] = s.ics_base_ma.astype(float); s["top"] = s.ics_top_ma.astype(float); s["mid"] = (s.base + s.top) / 2
+    s["group"] = s.chronozone.map(dict(zip(zones.code, zones.slice)))
+    s["zrank"] = s.chronozone.map(dict(zip(zones.code, zones.order)))
+    g = s.groupby("group").agg(top=("top", "min"), base=("base", "max"), n_strings=("age_string", "size"), code=("chronozone", "first"))
+    spans = g.reset_index().rename(columns={"group": "slice"})
+    spans = spans.merge(zones[["slice", "description", "order"]], on="slice").sort_values("order").reset_index(drop=True)
+    spans["span_label"] = "approx., from tagged markers (ICS)"
+    spans["next_top_minus_base"] = np.nan
+    return s, spans
+
 def build_slices():
+    if SLICING == "chronozone":
+        return build_slices_chronozone()
     a = pd.read_csv(AGE_MAP, dtype=str, keep_default_na=False)
     s = a[(a.kind == "stage_pick") & (a.ics_base_ma != "") & (a.ics_top_ma != "")].copy()
     s["base"] = s.ics_base_ma.astype(float); s["top"] = s.ics_top_ma.astype(float)
@@ -186,6 +221,9 @@ def build_slices():
 
 def assign_pick_slice(s, spans):
     """each dated string -> slice by span midpoint; SPAN_CROSSES_SLICE if the string's span sticks out of the slice."""
+    if SLICING == "chronozone":
+        s = s.copy(); s["slice"] = s.group; s["crosses"] = False
+        return s
     names = []; cross = []
     for _, r in s.iterrows():
         hit = spans[(spans.top <= r.mid) & (r.mid < spans.base)]
@@ -218,7 +256,7 @@ def load_picks(p, s, spans):
     d["crosses"] = d.paleo_age.map(info.crosses).astype(bool)
     d["mid"] = d.paleo_age.map(info.mid)
     d["span"] = d.paleo_age.map(info.base - info.top)
-    d["rank"] = d.mid.map(rank)
+    d["rank"] = d.paleo_age.map(info.zrank) if SLICING == "chronozone" else d.mid.map(rank)
     d["is_def"] = d.age_def_pos.eq("DEF")
     d["is_at"] = d.age_at_in.eq("AT")
     n_dated = len(d)
@@ -433,7 +471,7 @@ def hex2rgba(h, a=1.0):
 
 def slug(name): return re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_")
 
-def draw_map(sl, span, w, allw, colors, legdf, path, variant, stats):
+def draw_map(sl, span, w, allw, colors, legdf, path, variant, stats, sands=None):
     import matplotlib; matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     from matplotlib.colors import ListedColormap
@@ -467,25 +505,44 @@ def draw_map(sl, span, w, allw, colors, legdf, path, variant, stats):
     nz = w[w.zero_sample != "all"]; zz = w[w.zero_sample == "all"]
     ax.scatter(nz.lon, nz.lat, s=16, c=[cols[c] for c in nz.dominant_code], edgecolors="#1a1a1a", linewidths=0.45, zorder=5)
     ax.scatter(zz.lon, zz.lat, s=26, marker="D", c=[cols[c] for c in zz.dominant_code], edgecolors="#1a1a1a", linewidths=0.9, zorder=6)
+    if sands is not None and len(sands):
+        for k, (mk, col) in PLAY_STYLE.items():
+            q = sands[sands.cls == k]
+            if len(q):
+                if mk == "x":
+                    ax.scatter(q.lon, q.lat, s=12, marker=mk, c=col, linewidths=0.9, alpha=0.9, zorder=7)
+                else:
+                    ax.scatter(q.lon, q.lat, s=15, marker=mk, facecolors="none", edgecolors=col, linewidths=0.9, alpha=0.9, zorder=7)
     xl = (allw.lon.quantile(0.002) - 0.3, allw.lon.quantile(0.998) + 0.3)
     ax.set_xlim(*xl); ax.set_ylim(lat_min, lat_max)
     ax.set_aspect(1 / math.cos(math.radians(LAT0)))
     ax.set_xlabel("longitude (surface location)"); ax.set_ylabel("latitude (surface location)")
     ax.grid(color="#ffffff", linewidth=0.6, alpha=0.7)
     vt = "excluding zero-sample reports" if variant == "no_zero" else "all reports; zero-sample wells as diamonds"
-    ax.set_title(f"{sl}  ({span.top:g}-{span.base:g} Ma, ages from out/age/age_map.csv)  |  {len(w):,} wells with an ecozone call  |  {vt}", fontsize=9.5, loc="left")
+    agetxt = (f"{span.top:g}-{span.base:g} Ma, ages from out/age/age_map.csv" if SLICING == "epoch"
+              else f"approx. {span.top:g}-{span.base:g} Ma from tagged markers (ICS), BOEM chronozone")
+    ax.set_title(f"{sl}  ({agetxt})  |  {len(w):,} wells with an ecozone call  |  {vt}", fontsize=9.5, loc="left")
     handles = [Line2D([0], [0], marker="s", ls="", markersize=10, markerfacecolor=cols[int(r.code)], markeredgecolor="#1a1a1a",
                       label=f"{r.code} {r.label}" + (f" ({r.water_depth_m_low}-{r.water_depth_m_high} m)" if r.code != "0" and r.water_depth_m_high != "" and not pd.isna(r.water_depth_m_high) else (" (>2000 m)" if r.code == "7" else "")))
                for r in legdf.itertuples()]
     handles += [Line2D([0], [0], marker="D", ls="", markersize=6, markerfacecolor="white", markeredgecolor="#1a1a1a", label="diamond: well only in zero-sample reports"),
                 Line2D([0], [0], marker="o", ls="", markersize=3, markerfacecolor="#9a9a9a", markeredgecolor="none", label="grey dot: well in dump, no call in this slice"),
                 Line2D([0], [0], color="#222222", ls="--", label="approx. shelf edge (200 m, zones 3|4)")]
+    if sands is not None:
+        names = dict(zip(sands.cls, sands.cls_name))
+        for k, (mk, col) in PLAY_STYLE.items():
+            if k in names:
+                handles.append(Line2D([0], [0], marker=mk, ls="", markersize=6, markerfacecolor="none" if mk != "x" else col, markeredgecolor=col,
+                                      label=f"sand, play class {k}: {names[k]} ({int((sands.cls == k).sum()):,})"))
     ax.legend(handles=handles, loc="upper left", bbox_to_anchor=(1.01, 1.0), borderaxespad=0, fontsize=7.4, framealpha=0.95, title="Ecozone = dominant code per well", title_fontsize=7.8)
     cap = (f"{CAPTION}\nColour fill = nearest-well class (not a smooth average), masked beyond {MASK_KM:g} km of a well with a call; blank = unknown, NOT 'no deposition'. "
            f"Surface locations; deviated wells may be offset. No seismic, analog or outcrop control; no coastline layer. Wells counted by API10.\n"
            f"Spearman(median code, latitude) = {stats['spearman']:.2f}; {stats['pct_agree']*100:.0f}% of wells at or deeper than wells to their north within 50 km; "
            f"{stats['n_code0']} code-0 wells; {stats['n_disp']} displaced-fauna and {stats['n_tt']} transported-terrestrial pieces flagged.")
     cap += "\n" + EQ_N_NOTE
+    if sands is not None:
+        cap += ("\nSands: BOEM Sands Atlas 2023, discovery-well locations (NAD27 lat/long reprojected to WGS 84 with PROJ, approx.; "
+                "the paleo header datum is not stated). Marks are sand locations, not ecozone calls.")
     fig.text(0.01, 0.005, cap, fontsize=6.6, va="bottom", ha="left", wrap=True, color="#333333")
     fig.subplots_adjust(left=0.05, right=0.77, top=0.93, bottom=0.19)
     fig.savefig(path); plt.close(fig)
@@ -715,6 +772,30 @@ def build(h, p, iv, key, s, spans, legdf, colors, sha):
     log("Reconciliation:", json.dumps(recon, default=str))
     (OUT / "build_log.txt").write_text("\n".join(LOG))
 
+def chronozone_coverage(h, p, s, spans):
+    """coverage_chronozone.csv: what drops out when only chronozone-tagged picks take part."""
+    a = pd.read_csv(AGE_MAP, dtype=str, keep_default_na=False)
+    dated = a[(a.kind == "stage_pick") & (a.ics_base_ma != "") & (a.ics_top_ma != "")]
+    tagged = set(dated[dated.chronozone != ""].age_string); alld = set(dated.age_string)
+    pp = p[p.paleo_age.isin(alld)].copy(); pp["rkey"] = pp.api12 + "|" + pp.report_id
+    pp["tagged"] = pp.paleo_age.isin(tagged)
+    picks_all, picks_tag = len(pp), int(pp.tagged.sum())
+    rep_all = pp.rkey.nunique(); rep_tag = pp[pp.tagged].rkey.nunique()
+    rows = [dict(scope="ALL", slice="(all dated stage-pick rows)", dated_pick_rows=picks_all, tagged_pick_rows=picks_tag, ignored_pick_rows=picks_all - picks_tag,
+                 reports_with_dated_picks=rep_all, reports_with_tagged_picks=rep_tag, reports_dropped_no_tagged_pick=rep_all - rep_tag,
+                 strings_dated=len(alld), strings_tagged=len(tagged)),]
+    wp = pd.read_parquet(OUT / "gde_well_picks.parquet")
+    per = pp.groupby("rkey").agg(n=("md", "size"), nt=("tagged", "sum"))
+    for sl in spans.slice:
+        w = wp[wp.slice == sl]
+        keys = set(k for ks in w.report_keys for k in ks.split(","))
+        sub = per.reindex(list(keys)).dropna() if keys else per.iloc[0:0]
+        rows.append(dict(scope="SLICE", slice=sl, dated_pick_rows=int(sub.n.sum()) if len(sub) else 0, tagged_pick_rows=int(sub.nt.sum()) if len(sub) else 0,
+                         ignored_pick_rows=int((sub.n - sub.nt).sum()) if len(sub) else 0, reports_with_dated_picks=len(sub),
+                         reports_with_tagged_picks=len(sub), reports_dropped_no_tagged_pick=0, strings_dated="", strings_tagged=""))
+    pd.DataFrame(rows).to_csv(OUT / "coverage_chronozone.csv", index=False)
+    print(f"chronozone coverage: {picks_tag:,} of {picks_all:,} dated stage-pick rows tagged; reports {rep_tag:,} of {rep_all:,} keep at least one tagged pick")
+
 def main():
     legdf, colors, sha = gate0_legend()
     h, p, iv, key = load_inputs()
@@ -722,8 +803,18 @@ def main():
     s = assign_pick_slice(s, spans)
     s[["age_string", "epoch", "series", "stage", "ics_top_ma", "ics_base_ma", "slice", "crosses"]].to_csv(OUT / "age_string_slice.csv", index=False)
     spans.to_csv(OUT / "slice_spans.csv", index=False)
+    if SLICING == "chronozone":
+        spans.to_csv(OUT / "slice_spans_chronozone.csv", index=False)
     log("slice spans (from age_map.csv):\n" + spans.to_string())
     build(h, p, iv, key, s, spans, legdf, colors, sha)
+    if SLICING == "chronozone":
+        chronozone_coverage(h, p, s, spans)
+    if (ROOT / "data/atlas_2023/sands.csv").exists():
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import sands_overlay
+        sands_overlay.run()
+    else:
+        print("Sands atlas not loaded (data/atlas_2023/ missing): no sands overlay.")
 
 if __name__ == "__main__":
     main()

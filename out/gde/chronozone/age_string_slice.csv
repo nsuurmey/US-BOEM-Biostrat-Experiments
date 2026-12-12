@@ -1,0 +1,388 @@
+age_string,epoch,series,stage,ics_top_ma,ics_base_ma,slice,crosses
+Middle Pleistocene (Ionian) Trimosina A,Pleistocene,Middle,Ionian,0.129,0.774,PLM Middle Pleistocene,False
+Lower Pleistocene (Calabrian) Angulogerina B,Pleistocene,Lower,Calabrian,0.774,1.8,PLL Lower Pleistocene,False
+Lower Pleistocene (Gelasian) Lenticulina 1,Pleistocene,Lower,Gelasian,1.8,2.58,PU Upper Pliocene,False
+Upper Miocene (Messinian) Bigenerina floridana / A,Miocene,Upper,Messinian,5.333,7.246,MUU Upper Upper Miocene,False
+Lower Pliocene (Zanclean) Buliminella 1,Pliocene,Lower,Zanclean,3.6,5.333,PL Lower Pliocene,False
+Lower Pleistocene (Calabrian) Sphaeroidinella dehiscens acme B,Pleistocene,Lower,Calabrian,0.774,1.8,PLL Lower Pleistocene,False
+Lower Pleistocene (Calabrian) Hyalinea baltica / Trimosina B,Pleistocene,Lower,Calabrian,0.774,1.8,PLL Lower Pleistocene,False
+Lower Pliocene (Zanclean) Globigerina nepenthes,Pliocene,Lower,Zanclean,3.6,5.333,PL Lower Pliocene,False
+Upper Miocene (Messinian) Robulus E,Miocene,Upper,Messinian,5.333,7.246,MUU Upper Upper Miocene,False
+Middle Miocene (Serravallian) Fohsella fohsi,Miocene,Middle,Serravallian,11.63,13.82,MUM Upper Middle Miocene,False
+Upper Miocene (Tortonian) Discorbis 12,Miocene,Upper,Tortonian,7.246,11.63,MLU Lower Upper Miocene,False
+Lower Miocene (Burdigalian) Robulus L / 43,Miocene,Lower,Burdigalian,15.98,20.45,MLM Lower Middle Miocene,False
+Middle Miocene (Serravallian) Bigenerina humblei,Miocene,Middle,Serravallian,11.63,13.82,MMM Middle Middle Miocene,False
+Middle Miocene (Serravallian) Fohsella peripheroronda,Miocene,Middle,Serravallian,11.63,13.82,MMM Middle Middle Miocene,False
+Lower Miocene (Burdigalian) Robulus 54B,Miocene,Lower,Burdigalian,15.98,20.45,MUL Upper Lower Miocene,False
+Upper Miocene (Tortonian) Cibicides carstensi,Miocene,Upper,Tortonian,7.246,11.63,MLU Lower Upper Miocene,False
+Lower Pleistocene (Calabrian) Sphaeroidinella dehiscens acme A,Pleistocene,Lower,Calabrian,0.774,1.8,PLL Lower Pleistocene,False
+Upper Miocene (Messinian) Textularia X,Miocene,Upper,Messinian,5.333,7.246,MUU Upper Upper Miocene,False
+Lower Pleistocene (Calabrian) Calcidiscus macintyrei,Pleistocene,Lower,Calabrian,0.774,1.8,PLL Lower Pleistocene,False
+Lower Pliocene (Zanclean) Uvigerina rustica,Pliocene,Lower,Zanclean,3.6,5.333,PL Lower Pliocene,False
+Upper Pliocene (Piacenzian) Menardella multicamerata,Pliocene,Upper,Piacenzian,2.58,3.6,PU Upper Pliocene,False
+Lower Pliocene (Zanclean) Reticulofenestra pseudoumbilica,Pliocene,Lower,Zanclean,3.6,5.333,PL Lower Pliocene,False
+Upper Pliocene (Piacenzian) Sphaeroidinellopsis seminulina,Pliocene,Upper,Piacenzian,2.58,3.6,PU Upper Pliocene,False
+Middle Miocene (Serravallian) Fohsella robusta,Miocene,Middle,Serravallian,11.63,13.82,MUM Upper Middle Miocene,False
+Upper Miocene (Tortonian) Textularia L,Miocene,Upper,Tortonian,7.246,11.63,MLU Lower Upper Miocene,False
+Lower Pleistocene (Gelasian) Discoaster brouweri,Pleistocene,Lower,Gelasian,1.8,2.58,PU Upper Pliocene,False
+Lower Pleistocene (Calabrian) Helicosphaera sellii,Pleistocene,Lower,Calabrian,0.774,1.8,PLL Lower Pleistocene,False
+Upper Pliocene (Piacenzian) Sphenolithus abies,Pliocene,Upper,Piacenzian,2.58,3.6,PL Lower Pliocene,False
+Upper Miocene (Messinian) Discoaster berggrenii,Miocene,Upper,Messinian,5.333,7.246,MUU Upper Upper Miocene,False
+Lower Pliocene (Zanclean) Siphotextularia jugosa / J,Pliocene,Lower,Zanclean,3.6,5.333,PL Lower Pliocene,False
+Upper Miocene (Messinian) Discoaster quinqueramus,Miocene,Upper,Messinian,5.333,7.246,MUU Upper Upper Miocene,False
+Lower Pliocene (Zanclean) Globorotalia margaritae,Pliocene,Lower,Zanclean,3.6,5.333,PL Lower Pliocene,False
+Lower Pleistocene (Gelasian) Menardella exilis,Pleistocene,Lower,Gelasian,1.8,2.58,PU Upper Pliocene,False
+Lower Miocene (Burdigalian) Robulus chambersi,Miocene,Lower,Burdigalian,15.98,20.45,MML Middle Lower Miocene,False
+Lower Pleistocene (Gelasian) Cristellaria S,Pleistocene,Lower,Gelasian,1.8,2.58,PU Upper Pliocene,False
+Upper Miocene (Tortonian) Uvigerina 3,Miocene,Upper,Tortonian,7.246,11.63,MLU Lower Upper Miocene,False
+Lower Pleistocene (Gelasian) Discoaster pentaradiatus,Pleistocene,Lower,Gelasian,1.8,2.58,PU Upper Pliocene,False
+Middle Miocene (Serravallian) Sphenolithus heteromorphus,Miocene,Middle,Serravallian,11.63,13.82,MMM Middle Middle Miocene,False
+Upper Miocene (Tortonian) Coccolithus miopelagicus,Miocene,Upper,Tortonian,7.246,11.63,MLU Lower Upper Miocene,False
+Lower Pleistocene (Calabrian) Uvigerina hispida,Pleistocene,Lower,Calabrian,0.774,1.8,PLL Lower Pleistocene,False
+Upper Miocene (Tortonian) Discoaster bollii,Miocene,Upper,Tortonian,7.246,11.63,MLU Lower Upper Miocene,False
+Lower Pleistocene (Gelasian) Discoaster surculus,Pleistocene,Lower,Gelasian,1.8,2.58,PU Upper Pliocene,False
+Lower Pleistocene (Calabrian) Trimosina A acme,Pleistocene,Lower,Calabrian,0.774,1.8,PLL Lower Pleistocene,False
+Upper Pliocene (Piacenzian) Discoaster tamalis,Pliocene,Upper,Piacenzian,2.58,3.6,PU Upper Pliocene,False
+Middle Miocene (Langhian) Cibicides opima,Miocene,Middle,Langhian,13.82,15.98,MMM Middle Middle Miocene,False
+Lower Pliocene (Zanclean) Buccella (Eponides) hannai acme,Pliocene,Lower,Zanclean,3.6,5.333,PL Lower Pliocene,False
+Upper Miocene (Tortonian) Cyclammina 3,Miocene,Upper,Tortonian,7.246,11.63,MUU Upper Upper Miocene,False
+Middle Miocene (Serravallian) Fohsella peripheroacuta,Miocene,Middle,Serravallian,11.63,13.82,MUM Upper Middle Miocene,False
+Upper Miocene (Tortonian) Catinaster coalitus,Miocene,Upper,Tortonian,7.246,11.63,MLU Lower Upper Miocene,False
+Lower Pleistocene (Gelasian) Globorotalia crassula acme,Pleistocene,Lower,Gelasian,1.8,2.58,PU Upper Pliocene,False
+Upper Miocene (Tortonian) Cristellaria K,Miocene,Upper,Tortonian,7.246,11.63,MUU Upper Upper Miocene,False
+Middle Miocene (Serravallian) Textularia W,Miocene,Middle,Serravallian,11.63,13.82,MUM Upper Middle Miocene,False
+Middle Miocene (Serravallian) Discoaster sanmiguelensis,Miocene,Middle,Serravallian,11.63,13.82,MUM Upper Middle Miocene,False
+Upper Miocene (Messinian) Discoaster berggrenii A,Miocene,Upper,Messinian,5.333,7.246,MUU Upper Upper Miocene,False
+Middle Miocene (Langhian) Helicosphaera ampliaperta,Miocene,Middle,Langhian,13.82,15.98,MLM Lower Middle Miocene,False
+Lower Pleistocene (Gelasian) Bolivina imporcata / P,Pleistocene,Lower,Gelasian,1.8,2.58,PU Upper Pliocene,False
+Lower Pleistocene (Calabrian) Stilostomella antillea,Pleistocene,Lower,Calabrian,0.774,1.8,PLL Lower Pleistocene,False
+Upper Miocene (Tortonian) Bolivina thalmanni,Miocene,Upper,Tortonian,7.246,11.63,MUU Upper Upper Miocene,False
+Upper Miocene (Tortonian) Catinaster mexicanus,Miocene,Upper,Tortonian,7.246,11.63,MUU Upper Upper Miocene,False
+Upper Miocene (Tortonian) Discoaster prepentaradiatus,Miocene,Upper,Tortonian,7.246,11.63,MUU Upper Upper Miocene,False
+Middle Miocene (Langhian) Discoaster petaliformis,Miocene,Middle,Langhian,13.82,15.98,MMM Middle Middle Miocene,False
+Upper Miocene (Tortonian) Discoaster hamatus,Miocene,Upper,Tortonian,7.246,11.63,MLU Lower Upper Miocene,False
+Middle Miocene (Langhian) Amphistegina B,Miocene,Middle,Langhian,13.82,15.98,MLM Lower Middle Miocene,False
+Lower Pliocene (Zanclean) Globigerinoides mitra,Pliocene,Lower,Zanclean,3.6,5.333,PL Lower Pliocene,False
+Middle Miocene (Serravallian) Fohsella lobata,Miocene,Middle,Serravallian,11.63,13.82,MUM Upper Middle Miocene,False
+Middle Miocene (Langhian) Praeorbulina glomerosa,Miocene,Middle,Langhian,13.82,15.98,MMM Middle Middle Miocene,False
+Upper Miocene (Messinian) Textularia tatumi,Miocene,Upper,Messinian,5.333,7.246,MUU Upper Upper Miocene,False
+Middle Miocene (Langhian) Globigerinatella insueta,Miocene,Middle,Langhian,13.82,15.98,MLM Lower Middle Miocene,False
+Lower Pleistocene (Calabrian) Gephyrocapsa caribbeanica large,Pleistocene,Lower,Calabrian,0.774,1.8,PLL Lower Pleistocene,False
+Lower Miocene (Burdigalian) Marginulina ascensionensis / A,Miocene,Lower,Burdigalian,15.98,20.45,MML Middle Lower Miocene,False
+Upper Miocene (Tortonian) Paragloborotalia mayeri,Miocene,Upper,Tortonian,7.246,11.63,MLU Lower Upper Miocene,False
+Upper Miocene (Tortonian) Discoaster loeblichii,Miocene,Upper,Tortonian,7.246,11.63,MUU Upper Upper Miocene,False
+Lower Pleistocene (Calabrian) Angulogerina magna,Pleistocene,Lower,Calabrian,0.774,1.8,PLL Lower Pleistocene,False
+Lower Miocene (Aquitanian) Siphonina davisi,Miocene,Lower,Aquitanian,20.45,23.04,MLL Lower Lower Miocene,False
+Lower Pliocene (Zanclean) Ceratolithus acutus,Pliocene,Lower,Zanclean,3.6,5.333,PL Lower Pliocene,False
+Upper Pliocene (Piacenzian) Haplophragmoides emaciatum,Pliocene,Upper,Piacenzian,2.58,3.6,PU Upper Pliocene,False
+Lower Pliocene (Zanclean) Sphenolithus abies B,Pliocene,Lower,Zanclean,3.6,5.333,PL Lower Pliocene,False
+Lower Pleistocene (Calabrian) Globorotalia incisa,Pleistocene,Lower,Calabrian,0.774,1.8,PLL Lower Pleistocene,False
+Middle Miocene (Langhian) Sphenolithus heteromorphus acme,Miocene,Middle,Langhian,13.82,15.98,MMM Middle Middle Miocene,False
+Upper Miocene (Messinian) Globorotalia primitiva,Miocene,Upper,Messinian,5.333,7.246,MUU Upper Upper Miocene,False
+Upper Miocene (Tortonian) Globorotalia lenguaensis,Miocene,Upper,Tortonian,7.246,11.63,MUU Upper Upper Miocene,False
+Upper Miocene (Tortonian) Minylitha convallis,Miocene,Upper,Tortonian,7.246,11.63,MUU Upper Upper Miocene,False
+Lower Pleistocene (Calabrian) Pseudoemiliania ovata,Pleistocene,Lower,Calabrian,0.774,1.8,PLM Middle Pleistocene,False
+Middle Miocene (Serravallian) Cristellaria I,Miocene,Middle,Serravallian,11.63,13.82,MMM Middle Middle Miocene,False
+Lower Pleistocene (Gelasian) Globorotalia praehirsuta,Pleistocene,Lower,Gelasian,1.8,2.58,PU Upper Pliocene,False
+Lower Pleistocene (Calabrian) Pseudoemiliania lacunosa C acme,Pleistocene,Lower,Calabrian,0.774,1.8,PLL Lower Pleistocene,False
+Lower Pliocene (Zanclean) Amaurolithus tricorniculatus,Pliocene,Lower,Zanclean,3.6,5.333,PL Lower Pliocene,False
+Lower Pliocene (Zanclean) Pseudosphenolithus abies B acme,Pliocene,Lower,Zanclean,3.6,5.333,PL Lower Pliocene,False
+Lower Miocene (Burdigalian) Sphenolithus belemnos,Miocene,Lower,Burdigalian,15.98,20.45,MUL Upper Lower Miocene,False
+Lower Pliocene (Zanclean) Cibicides marsi,Pliocene,Lower,Zanclean,3.6,5.333,PL Lower Pliocene,False
+Lower Miocene (Burdigalian) Catapsydrax dissimilis,Miocene,Lower,Burdigalian,15.98,20.45,MML Middle Lower Miocene,False
+Lower Pleistocene (Gelasian) Ceratobulimina pacifica,Pleistocene,Lower,Gelasian,1.8,2.58,PU Upper Pliocene,False
+Lower Pliocene (Zanclean) Sigmoilina P / cf schlumbergeri,Pliocene,Lower,Zanclean,3.6,5.333,PL Lower Pliocene,False
+Middle Pleistocene (Ionian) Pseudoemiliania lacunosa B,Pleistocene,Middle,Ionian,0.129,0.774,PLM Middle Pleistocene,False
+Middle Pleistocene (Ionian) Pseudoemiliania lacunosa A,Pleistocene,Middle,Ionian,0.129,0.774,PLM Middle Pleistocene,False
+Middle Miocene (Langhian) Discoaster deflandrei acme,Miocene,Middle,Langhian,13.82,15.98,MLM Lower Middle Miocene,False
+Lower Miocene (Burdigalian) Triquetrorhabdulus carinatus,Miocene,Lower,Burdigalian,15.98,20.45,MML Middle Lower Miocene,False
+Upper Miocene (Messinian) Globorotalia juanai,Miocene,Upper,Messinian,5.333,7.246,MUU Upper Upper Miocene,False
+Upper Pliocene (Piacenzian) Saracenaria H,Pliocene,Upper,Piacenzian,2.58,3.6,PU Upper Pliocene,False
+Upper Miocene (Tortonian) Globoquadrina dehiscens,Miocene,Upper,Tortonian,7.246,11.63,MLU Lower Upper Miocene,False
+Upper Miocene (Messinian) Reticulofenestra rotaria,Miocene,Upper,Messinian,5.333,7.246,MUU Upper Upper Miocene,False
+Upper Pliocene (Piacenzian) Arenaceous fauna,Pliocene,Upper,Piacenzian,2.58,3.6,PU Upper Pliocene,False
+Lower Pleistocene (Gelasian) Textularia crassisepta / P,Pleistocene,Lower,Gelasian,1.8,2.58,PU Upper Pliocene,False
+Upper Oligocene (Chattian) Paragloborotalia opima opima,Oligocene,Upper,Chattian,23.04,27.3,OU Upper Oligocene,False
+Upper Pliocene (Piacenzian) Cyclammina sp.,Pliocene,Upper,Piacenzian,2.58,3.6,PU Upper Pliocene,False
+Upper Miocene (Tortonian) Melonis pompilioides increase,Miocene,Upper,Tortonian,7.246,11.63,MUU Upper Upper Miocene,False
+Lower Pleistocene (Gelasian) Discoaster brouweri A,Pleistocene,Lower,Gelasian,1.8,2.58,PU Upper Pliocene,False
+Upper Miocene (Tortonian) Discoaster kugleri,Miocene,Upper,Tortonian,7.246,11.63,MUM Upper Middle Miocene,False
+Upper Miocene (Messinian) Textularia 6,Miocene,Upper,Messinian,5.333,7.246,MUU Upper Upper Miocene,False
+Upper Miocene (Tortonian) Amphistegina E,Miocene,Upper,Tortonian,7.246,11.63,MUU Upper Upper Miocene,False
+Lower Miocene (Burdigalian) Gyroidina K / 9 / 4,Miocene,Lower,Burdigalian,15.98,20.45,MUL Upper Lower Miocene,False
+Upper Oligocene (Chattian) Globigerina ciperoensis ciperoensis,Oligocene,Upper,Chattian,23.04,27.3,OU Upper Oligocene,False
+Lower Pleistocene (Calabrian) Globorotalia tosaensis tosaensis,Pleistocene,Lower,Calabrian,0.774,1.8,PLL Lower Pleistocene,False
+Middle Miocene (Serravallian) Gyroidina miocenica,Miocene,Middle,Serravallian,11.63,13.82,MMM Middle Middle Miocene,False
+Upper Oligocene (Chattian) Sphenolithus ciperoensis,Oligocene,Upper,Chattian,23.04,27.3,OU Upper Oligocene,False
+Lower Miocene (Burdigalian) Discoaster calculosus increase,Miocene,Lower,Burdigalian,15.98,20.45,MML Middle Lower Miocene,False
+Lower Miocene (Burdigalian) Discoaster calculosus,Miocene,Lower,Burdigalian,15.98,20.45,MLM Lower Middle Miocene,False
+Upper Miocene (Tortonian) Discoaster prepentaradiatus increase,Miocene,Upper,Tortonian,7.246,11.63,MUU Upper Upper Miocene,False
+Upper Eocene (Priabonian) Discoaster barbadiensis,Eocene,Upper,Priabonian,33.9,37.71,EU Upper Eocene,False
+Lower Miocene (Aquitanian) Paragloborotalia kugleri,Miocene,Lower,Aquitanian,20.45,23.04,MLL Lower Lower Miocene,False
+Upper Miocene (Tortonian) Bigenerina B,Miocene,Upper,Tortonian,7.246,11.63,MLU Lower Upper Miocene,False
+Upper Oligocene (Chattian) Sphenolithus predistentus,Oligocene,Upper,Chattian,23.04,27.3,OL Lower Oligocene,False
+Middle Eocene (Bartonian) Acarinina bullbrooki,Eocene,Middle,Bartonian,37.71,41.03,EM Middle Eocene,False
+Lower Oligocene (Rupelian) Turborotalia ampliapertura,Oligocene,Lower,Rupelian,27.3,33.9,OL Lower Oligocene,False
+Upper Miocene (Messinian) Globorotalia acostaensis coil-change right-to-left,Miocene,Upper,Messinian,5.333,7.246,MUU Upper Upper Miocene,False
+Lower Miocene (Burdigalian) Sphenolithus disbelemnos,Miocene,Lower,Burdigalian,15.98,20.45,MUL Upper Lower Miocene,False
+Middle Miocene (Serravallian) Robulus 5 / 55,Miocene,Middle,Serravallian,11.63,13.82,MUM Upper Middle Miocene,False
+Upper Miocene (Tortonian) Discoaster neohamatus,Miocene,Upper,Tortonian,7.246,11.63,MUU Upper Upper Miocene,False
+Lower Pliocene (Zanclean) Dictyococcites antarcticus,Pliocene,Lower,Zanclean,3.6,5.333,PL Lower Pliocene,False
+Upper Miocene (Tortonian) Uvigerina carapitana,Miocene,Upper,Tortonian,7.246,11.63,MUU Upper Upper Miocene,False
+Upper Eocene (Priabonian) Cribrocentrum reticulatum,Eocene,Upper,Priabonian,33.9,37.71,EU Upper Eocene,False
+Upper Oligocene (Chattian) Sphenolithus distentus,Oligocene,Upper,Chattian,23.04,27.3,OU Upper Oligocene,False
+Lower Pleistocene (Gelasian) Discoaster asymmetricus,Pleistocene,Lower,Gelasian,1.8,2.58,PU Upper Pliocene,False
+Lower Miocene (Burdigalian) Cyclicargolithus abisectus,Miocene,Lower,Burdigalian,15.98,20.45,MLL Lower Lower Miocene,False
+Lower Oligocene (Rupelian) Ericsonia formosa,Oligocene,Lower,Rupelian,27.3,33.9,OL Lower Oligocene,False
+Lower Eocene (Ypresian) Discoaster multiradiatus,Eocene,Lower,Ypresian,48.07,56.0,EL Lower Eocene,False
+Upper Oligocene (Chattian) Dictyococcites bisectus,Oligocene,Upper,Chattian,23.04,27.3,OU Upper Oligocene,False
+Lower Miocene (Burdigalian) Discorbis bolivarensis / B,Miocene,Lower,Burdigalian,15.98,20.45,MML Middle Lower Miocene,False
+Lower Miocene (Aquitanian) Lenticulina jeffersonensis,Miocene,Lower,Aquitanian,20.45,23.04,MLL Lower Lower Miocene,False
+Upper Eocene (Priabonian) Globigerinatheka semiinvoluta,Eocene,Upper,Priabonian,33.9,37.71,EU Upper Eocene,False
+Upper Miocene (Tortonian) Helicosphaera walbersdorfensis,Miocene,Upper,Tortonian,7.246,11.63,MLU Lower Upper Miocene,False
+Upper Miocene (Tortonian) Robulus 15,Miocene,Upper,Tortonian,7.246,11.63,MLU Lower Upper Miocene,False
+Lower Miocene (Burdigalian) Reticulofenestra gartneri,Miocene,Lower,Burdigalian,15.98,20.45,MUL Upper Lower Miocene,False
+Lower Oligocene (Rupelian) Helicosphaera compacta,Oligocene,Lower,Rupelian,27.3,33.9,OL Lower Oligocene,False
+Lower Pleistocene (Calabrian) Gephyrocapsa aperta acme,Pleistocene,Lower,Calabrian,0.774,1.8,PLL Lower Pleistocene,False
+Lower Oligocene (Rupelian) Reticulofenestra umbilica,Oligocene,Lower,Rupelian,27.3,33.9,OL Lower Oligocene,False
+Upper Miocene (Tortonian) Planulina renzi,Miocene,Upper,Tortonian,7.246,11.63,MUU Upper Upper Miocene,False
+Lower Miocene (Burdigalian) Globigerina binaensis,Miocene,Lower,Burdigalian,15.98,20.45,MML Middle Lower Miocene,False
+Upper Oligocene (Chattian) Globigerina angulisuturalis,Oligocene,Upper,Chattian,23.04,27.3,MLL Lower Lower Miocene,False
+Upper Miocene (Tortonian) Discoaster exilis,Miocene,Upper,Tortonian,7.246,11.63,MLU Lower Upper Miocene,False
+Lower Miocene (Burdigalian) Orthorhabdus serratus,Miocene,Lower,Burdigalian,15.98,20.45,MML Middle Lower Miocene,False
+Lower Miocene (Aquitanian) Lenticulina hanseni,Miocene,Lower,Aquitanian,20.45,23.04,MLL Lower Lower Miocene,False
+Upper Miocene (Messinian) Bolivina denticulata,Miocene,Upper,Messinian,5.333,7.246,MUU Upper Upper Miocene,False
+Upper Miocene (Tortonian) Catinaster calyculus,Miocene,Upper,Tortonian,7.246,11.63,MLU Lower Upper Miocene,False
+Upper Miocene (Messinian) Reophax davepopei,Miocene,Upper,Messinian,5.333,7.246,MUU Upper Upper Miocene,False
+Lower Eocene (Ypresian) Fasciculithus tympaniformis,Eocene,Lower,Ypresian,48.07,56.0,LU Upper Paleocene,False
+Lower Miocene (Aquitanian) Planulina palmerae,Miocene,Lower,Aquitanian,20.45,23.04,MLL Lower Lower Miocene,False
+Upper Pliocene (Piacenzian) Cassidulina laevigata carinata acme / L,Pliocene,Upper,Piacenzian,2.58,3.6,PU Upper Pliocene,False
+Upper Miocene (Tortonian) Discoaster calcaris,Miocene,Upper,Tortonian,7.246,11.63,MUU Upper Upper Miocene,False
+Middle Eocene (Bartonian) Chiasmolithus grandis,Eocene,Middle,Bartonian,37.71,41.03,EM Middle Eocene,False
+Upper Miocene (Tortonian) Eponides mansfieldi,Miocene,Upper,Tortonian,7.246,11.63,MLU Lower Upper Miocene,False
+Upper Miocene (Tortonian) Cibicides inflata,Miocene,Upper,Tortonian,7.246,11.63,MLU Lower Upper Miocene,False
+Middle Miocene (Serravallian) Cyclicargolithus floridanus,Miocene,Middle,Serravallian,11.63,13.82,MUM Upper Middle Miocene,False
+Lower Miocene (Burdigalian) Catapsydrax stainforthi,Miocene,Lower,Burdigalian,15.98,20.45,MUL Upper Lower Miocene,False
+Lower Eocene (Ypresian) Tribrachiatus orthostylus,Eocene,Lower,Ypresian,48.07,56.0,EL Lower Eocene,False
+Upper Pliocene (Piacenzian) Cycloperfolithus carlae,Pliocene,Upper,Piacenzian,2.58,3.6,PU Upper Pliocene,False
+Middle Miocene (Serravallian) Calcidiscus premacintyrei,Miocene,Middle,Serravallian,11.63,13.82,MUM Upper Middle Miocene,False
+Lower Pleistocene (Calabrian) Lithostromation perdurum,Pleistocene,Lower,Calabrian,0.774,1.8,PLL Lower Pleistocene,False
+Lower Eocene (Ypresian) Morozovella rex / subbotinae,Eocene,Lower,Ypresian,48.07,56.0,EL Lower Eocene,False
+Upper Miocene (Tortonian) Cibicides carstensi increase,Miocene,Upper,Tortonian,7.246,11.63,MLU Lower Upper Miocene,False
+Lower Miocene (Burdigalian) Siphogenerina fredsmithi,Miocene,Lower,Burdigalian,15.98,20.45,MML Middle Lower Miocene,False
+Middle Eocene (Bartonian) Sphenolithus spiniger,Eocene,Middle,Bartonian,37.71,41.03,EM Middle Eocene,False
+Upper Oligocene (Chattian) Sphenolithus delphix,Oligocene,Upper,Chattian,23.04,27.3,OU Upper Oligocene,False
+Lower Miocene (Burdigalian) Globigerinoides primordius,Miocene,Lower,Burdigalian,15.98,20.45,MLL Lower Lower Miocene,False
+Lower Pleistocene (Gelasian) Calcidiscus macintyrei increase,Pleistocene,Lower,Gelasian,1.8,2.58,PU Upper Pliocene,False
+Lower Miocene (Aquitanian) Helicosphaera recta,Miocene,Lower,Aquitanian,20.45,23.04,MLL Lower Lower Miocene,False
+Lower Oligocene (Rupelian) Sphenolithus pseudoradians,Oligocene,Lower,Rupelian,27.3,33.9,OL Lower Oligocene,False
+Middle Eocene (Lutetian) Morozovella aragonensis,Eocene,Middle,Lutetian,41.03,48.07,EM Middle Eocene,False
+Upper Eocene (Priabonian) Discoaster saipanensis,Eocene,Upper,Priabonian,33.9,37.71,EU Upper Eocene,False
+Lower Oligocene (Rupelian) Discoaster nodifer,Oligocene,Lower,Rupelian,27.3,33.9,OL Lower Oligocene,False
+Middle Eocene (Bartonian) Truncorotaloides rohri,Eocene,Middle,Bartonian,37.71,41.03,EM Middle Eocene,False
+Middle Eocene (Lutetian) Discoaster lodoensis,Eocene,Middle,Lutetian,41.03,48.07,EM Middle Eocene,False
+Lower Pliocene (Zanclean) Globorotalia plesiotumida acme,Pliocene,Lower,Zanclean,3.6,5.333,PL Lower Pliocene,False
+Upper Cretaceous (Cenomanian) Favusella washitensis,Cretaceous,Upper,Cenomanian,93.9,100.5,KLU Lower Upper Cretaceous,False
+Lower Oligocene (Rupelian) Reticulofenestra hillae,Oligocene,Lower,Rupelian,27.3,33.9,OL Lower Oligocene,False
+Upper Cretaceous (Turonian) Helvetoglobotruncana helvetica,Cretaceous,Upper,Turonian,89.8,93.9,KLU Lower Upper Cretaceous,False
+Upper Miocene (Tortonian) Cibicides trincherasensis,Miocene,Upper,Tortonian,7.246,11.63,MUU Upper Upper Miocene,False
+Upper Miocene (Messinian) Bigenerina irregularis / 6,Miocene,Upper,Messinian,5.333,7.246,MUU Upper Upper Miocene,False
+Lower Miocene (Burdigalian) Saracenaria sp. / D,Miocene,Lower,Burdigalian,15.98,20.45,MUL Upper Lower Miocene,False
+Upper Paleocene (Thanetian) Planulorotalites pseudomenardii,Paleocene,Upper,Thanetian,56.0,59.24,LU Upper Paleocene,False
+Lower Eocene (Ypresian) Tribrachiatus contortus,Eocene,Lower,Ypresian,48.07,56.0,EL Lower Eocene,False
+Lower Eocene (Ypresian) Acarinina soldadoensis,Eocene,Lower,Ypresian,48.07,56.0,EL Lower Eocene,False
+Middle Miocene (Langhian) Cibicides 38,Miocene,Middle,Langhian,13.82,15.98,MLM Lower Middle Miocene,False
+Middle Eocene (Bartonian) Truncorotaloides topilensis,Eocene,Middle,Bartonian,37.71,41.03,EM Middle Eocene,False
+Upper Paleocene (Thanetian) Heliolithus kleinpellii,Paleocene,Upper,Thanetian,56.0,59.24,LU Upper Paleocene,False
+Lower Miocene (Burdigalian) Gyroidina 8,Miocene,Lower,Burdigalian,15.98,20.45,MML Middle Lower Miocene,False
+Upper Cretaceous (Cenomanian) Rotalipora appenninica,Cretaceous,Upper,Cenomanian,93.9,100.5,KLU Lower Upper Cretaceous,False
+Lower Eocene (Ypresian) Morozovella formosa formosa,Eocene,Lower,Ypresian,48.07,56.0,EL Lower Eocene,False
+Lower Miocene (Aquitanian) Triquetrorhabdulus challengeri,Miocene,Lower,Aquitanian,20.45,23.04,MML Middle Lower Miocene,False
+Middle Eocene (Bartonian) Chiasmolithus solitus,Eocene,Middle,Bartonian,37.71,41.03,EM Middle Eocene,False
+Lower Oligocene (Rupelian) Pseudohastigerina micra,Oligocene,Lower,Rupelian,27.3,33.9,OL Lower Oligocene,False
+Upper Cretaceous (Maastrichtian) Globotruncana ventricosa,Cretaceous,Upper,Maastrichtian,66.0,72.2,KUU Upper Upper Cretaceous,False
+Middle Pleistocene (Ionian) Gephyrocapsa caribbeanica increase,Pleistocene,Middle,Ionian,0.129,0.774,PLM Middle Pleistocene,False
+Lower Pleistocene (Calabrian) Scyphosphaera pulcherima,Pleistocene,Lower,Calabrian,0.774,1.8,PLL Lower Pleistocene,False
+Lower Eocene (Ypresian) Toweius eminens,Eocene,Lower,Ypresian,48.07,56.0,LU Upper Paleocene,False
+Upper Miocene (Tortonian) Bigenerina 2,Miocene,Upper,Tortonian,7.246,11.63,MLU Lower Upper Miocene,False
+Upper Cretaceous (Cenomanian) Rotalipora greenhornensis,Cretaceous,Upper,Cenomanian,93.9,100.5,KLU Lower Upper Cretaceous,False
+Lower Cretaceous (Albian) Planomalina buxtorfi,Cretaceous,Lower,Albian,100.5,113.2,KUL Upper Lower Cretaceous,False
+Upper Cretaceous (Cenomanian) Coriollithon kennedyi,Cretaceous,Upper,Cenomanian,93.9,100.5,KLU Lower Upper Cretaceous,False
+Lower Eocene (Ypresian) Morozovella quetra,Eocene,Lower,Ypresian,48.07,56.0,EL Lower Eocene,False
+Upper Miocene (Tortonian) Discoaster bellus,Miocene,Upper,Tortonian,7.246,11.63,MUU Upper Upper Miocene,False
+Middle Eocene (Lutetian) Chiasmolithus gigas,Eocene,Middle,Lutetian,41.03,48.07,EM Middle Eocene,False
+Upper Cretaceous (Maastrichtian) Rosita fornicata,Cretaceous,Upper,Maastrichtian,66.0,72.2,KUU Upper Upper Cretaceous,False
+Upper Eocene (Priabonian) Sphenolithus obtusus,Eocene,Upper,Priabonian,33.9,37.71,EU Upper Eocene,False
+Lower Cretaceous (Albian) Orbitolina texana,Cretaceous,Lower,Albian,100.5,113.2,KML Middle Lower Cretaceous,False
+Upper Pliocene (Piacenzian) Textularia 1,Pliocene,Upper,Piacenzian,2.58,3.6,PU Upper Pliocene,False
+Upper Eocene (Priabonian) Hantkenina alabamensis,Eocene,Upper,Priabonian,33.9,37.71,EU Upper Eocene,False
+Lower Cretaceous (Albian) Biticinella breggiensis,Cretaceous,Lower,Albian,100.5,113.2,KUL Upper Lower Cretaceous,False
+Upper Oligocene (Chattian) Discorbis gravelli,Oligocene,Upper,Chattian,23.04,27.3,OU Upper Oligocene,False
+Lower Pliocene (Zanclean) Discoaster quintatus,Pliocene,Lower,Zanclean,3.6,5.333,PL Lower Pliocene,False
+Lower Oligocene (Rupelian) Chiloguembelina cubensis,Oligocene,Lower,Rupelian,27.3,33.9,OL Lower Oligocene,False
+Lower Miocene (Aquitanian) Sphenolithus dissimilis,Miocene,Lower,Aquitanian,20.45,23.04,MLL Lower Lower Miocene,False
+Upper Cretaceous (Campanian) Eiffellithus eximius,Cretaceous,Upper,Campanian,72.2,83.6,KUU Upper Upper Cretaceous,False
+Lower Cretaceous (Aptian) Choffatella decipiens,Cretaceous,Lower,Aptian,113.2,121.4,KLL Lower Lower Cretaceous,False
+Lower Eocene (Ypresian) Morozovella acuta,Eocene,Lower,Ypresian,48.07,56.0,EL Lower Eocene,False
+Lower Cretaceous (Aptian) Nannoconus steinmanni,Cretaceous,Lower,Aptian,113.2,121.4,KLL Lower Lower Cretaceous,False
+Middle Eocene (Bartonian) Orbulinoides beckmanni,Eocene,Middle,Bartonian,37.71,41.03,EM Middle Eocene,False
+Lower Oligocene (Rupelian) Cibicides pippeni,Oligocene,Lower,Rupelian,27.3,33.9,OL Lower Oligocene,False
+Upper Cretaceous (Cenomanian) Rotalipora cushmani,Cretaceous,Upper,Cenomanian,93.9,100.5,KLU Lower Upper Cretaceous,False
+Upper Paleocene (Thanetian) Morozovella angulata,Paleocene,Upper,Thanetian,56.0,59.24,LU Upper Paleocene,False
+Upper Cretaceous (Maastrichtian) Abathomphalus mayaroensis,Cretaceous,Upper,Maastrichtian,66.0,72.2,KUU Upper Upper Cretaceous,False
+Middle Eocene (Bartonian) Morozovella lehneri,Eocene,Middle,Bartonian,37.71,41.03,EM Middle Eocene,False
+Upper Oligocene (Chattian) Heterostegina texana,Oligocene,Upper,Chattian,23.04,27.3,OU Upper Oligocene,False
+Upper Cretaceous (Maastrichtian) Globotruncana lapparenti,Cretaceous,Upper,Maastrichtian,66.0,72.2,KUU Upper Upper Cretaceous,False
+Lower Cretaceous (Albian) Eocytheropteron trinitiensis (ostracod),Cretaceous,Lower,Albian,100.5,113.2,KML Middle Lower Cretaceous,False
+Upper Oligocene (Chattian) Marginulina vaginata,Oligocene,Upper,Chattian,23.04,27.3,OU Upper Oligocene,False
+Lower Cretaceous (Albian) Rotalipora ticinensis,Cretaceous,Lower,Albian,100.5,113.2,KUL Upper Lower Cretaceous,False
+Upper Miocene (Tortonian) Textularia G,Miocene,Upper,Tortonian,7.246,11.63,MLU Lower Upper Miocene,False
+Lower Oligocene (Rupelian) Ismolithus recurvus,Oligocene,Lower,Rupelian,27.3,33.9,OL Lower Oligocene,False
+Middle Eocene (Lutetian) Discoaster sublodoensis,Eocene,Middle,Lutetian,41.03,48.07,EM Middle Eocene,False
+Lower Eocene (Ypresian) Acarinina angulosa,Eocene,Lower,Ypresian,48.07,56.0,EL Lower Eocene,False
+Upper Cretaceous (Maastrichtian) Aspidolithus parcus constrictus,Cretaceous,Upper,Maastrichtian,66.0,72.2,KUU Upper Upper Cretaceous,False
+Upper Cretaceous (Santonian) Marginotruncana renzi,Cretaceous,Upper,Santonian,83.6,85.7,KUU Upper Upper Cretaceous,False
+Upper Cretaceous (Turonian) Praeglobotruncana stephani,Cretaceous,Upper,Turonian,89.8,93.9,KLU Lower Upper Cretaceous,False
+Upper Oligocene (Chattian) Bolivina perca,Oligocene,Upper,Chattian,23.04,27.3,OU Upper Oligocene,False
+Lower Cretaceous (Berriasian) Polycostella senaria,Cretaceous,Lower,Berriasian,137.05,143.1,KLL Lower Lower Cretaceous,False
+Upper Cretaceous (Santonian) Dicarinella concavata,Cretaceous,Upper,Santonian,83.6,85.7,KUU Upper Upper Cretaceous,False
+Upper Oligocene (Chattian) Robulus A,Oligocene,Upper,Chattian,23.04,27.3,OU Upper Oligocene,False
+Lower Cretaceous (Albian) Dictyoconus walnutensis,Cretaceous,Lower,Albian,100.5,113.2,KML Middle Lower Cretaceous,False
+Upper Cretaceous (Campanian) Aspidolithus parcus parcus,Cretaceous,Upper,Campanian,72.2,83.6,KUU Upper Upper Cretaceous,False
+Upper Jurassic (Tithonian) Polycostella beckmanni,Jurassic,Upper,Tithonian,143.1,149.2,KLL Lower Lower Cretaceous,False
+Lower Cretaceous (Hauterivian) Cruciellipsis cuvillieri,Cretaceous,Lower,Hauterivian,125.77,132.6,KLL Lower Lower Cretaceous,False
+Upper Miocene (Tortonian) Globorotalia siakensis,Miocene,Upper,Tortonian,7.246,11.63,MLU Lower Upper Miocene,False
+Upper Jurassic (Tithonian) Hexalithus noelae,Jurassic,Upper,Tithonian,143.1,149.2,JU Upper Jurassic,False
+Lower Eocene (Ypresian) Toweius crassus,Eocene,Lower,Ypresian,48.07,56.0,EL Lower Eocene,False
+Lower Cretaceous (Barremian) Calcicalathina oblongata,Cretaceous,Lower,Barremian,121.4,125.77,KLL Lower Lower Cretaceous,False
+Lower Miocene (Burdigalian) Cristellaria A,Miocene,Lower,Burdigalian,15.98,20.45,MML Middle Lower Miocene,False
+Upper Cretaceous (Cenomanian) Rotalipora gandolfii,Cretaceous,Upper,Cenomanian,93.9,100.5,KLU Lower Upper Cretaceous,False
+Lower Oligocene (Rupelian) Bolivina mexicana,Oligocene,Lower,Rupelian,27.3,33.9,OU Upper Oligocene,False
+Upper Paleocene (Selandian) Cruciplacolithus edwardsii,Paleocene,Upper,Selandian,59.24,61.66,LL Lower Paleocene,False
+Lower Eocene (Ypresian) Chiasmolithus bidens,Eocene,Lower,Ypresian,48.07,56.0,LU Upper Paleocene,False
+Lower Oligocene (Rupelian) Anomalina bilateralis,Oligocene,Lower,Rupelian,27.3,33.9,OL Lower Oligocene,False
+Upper Jurassic (Tithonian) Stephanolithion bigotii bigotii,Jurassic,Upper,Tithonian,143.1,149.2,JU Upper Jurassic,False
+Lower Miocene (Aquitanian) Discoaster saundersi,Miocene,Lower,Aquitanian,20.45,23.04,MLL Lower Lower Miocene,False
+Middle Eocene (Bartonian) Sphenolithus radians,Eocene,Middle,Bartonian,37.71,41.03,EM Middle Eocene,False
+Middle Pleistocene (Ionian) Gephyrocapsa parallela,Pleistocene,Middle,Ionian,0.129,0.774,PLM Middle Pleistocene,False
+Lower Cretaceous (Albian) Hayesites albiensis,Cretaceous,Lower,Albian,100.5,113.2,KUL Upper Lower Cretaceous,False
+Middle Pleistocene (Ionian) Gephyrocapsa caribbeanica flood,Pleistocene,Middle,Ionian,0.129,0.774,PLU Upper Pleistocene,False
+Middle Miocene (Langhian) Globorotalia siakensis coil-change left-to-right,Miocene,Middle,Langhian,13.82,15.98,MLM Lower Middle Miocene,False
+Lower Eocene (Ypresian) Rhabdosphaera inflata,Eocene,Lower,Ypresian,48.07,56.0,EM Middle Eocene,False
+Upper Cretaceous (Santonian) Marginotruncana sinuosa,Cretaceous,Upper,Santonian,83.6,85.7,KUU Upper Upper Cretaceous,False
+Upper Eocene (Priabonian) Pemma papillatum,Eocene,Upper,Priabonian,33.9,37.71,EM Middle Eocene,False
+Lower Oligocene (Rupelian) Marginulina texana,Oligocene,Lower,Rupelian,27.3,33.9,OU Upper Oligocene,False
+Upper Cretaceous (Campanian) Lithastrinus grillii,Cretaceous,Upper,Campanian,72.2,83.6,KUU Upper Upper Cretaceous,False
+Upper Cretaceous (Cenomanian) Braarudosphaera africana,Cretaceous,Upper,Cenomanian,93.9,100.5,KUL Upper Lower Cretaceous,False
+Lower Cretaceous (Albian) Cythereis fredericksburgensis (ostracod),Cretaceous,Lower,Albian,100.5,113.2,KUL Upper Lower Cretaceous,False
+Upper Oligocene (Chattian) Marginulina idiomorpha,Oligocene,Upper,Chattian,23.04,27.3,OU Upper Oligocene,False
+Upper Oligocene (Chattian) Marginulina howei,Oligocene,Upper,Chattian,23.04,27.3,OU Upper Oligocene,False
+Lower Cretaceous (Aptian) Micrantholithus hoschulzii,Cretaceous,Lower,Aptian,113.2,121.4,KLL Lower Lower Cretaceous,False
+Middle Pleistocene (Ionian) Gephyrocapsa oceanica flood,Pleistocene,Middle,Ionian,0.129,0.774,PLU Upper Pleistocene,False
+Upper Cretaceous (Maastrichtian) Gansserina gansseri,Cretaceous,Upper,Maastrichtian,66.0,72.2,KUU Upper Upper Cretaceous,False
+Upper Cretaceous (Campanian) Eprolithus floralis,Cretaceous,Upper,Campanian,72.2,83.6,KUU Upper Upper Cretaceous,False
+Upper Cretaceous (Maastrichtian) Micula decussata,Cretaceous,Upper,Maastrichtian,66.0,72.2,KUU Upper Upper Cretaceous,False
+Upper Cretaceous (Cenomanian) Axopodorhabdus albianus,Cretaceous,Upper,Cenomanian,93.9,100.5,KLU Lower Upper Cretaceous,False
+Lower Cretaceous (Valanginian) Rucinolithus wisei,Cretaceous,Lower,Valanginian,132.6,137.05,KLL Lower Lower Cretaceous,False
+Upper Oligocene (Chattian) Cibicides jeffersonensis,Oligocene,Upper,Chattian,23.04,27.3,OU Upper Oligocene,False
+Upper Cretaceous (Turonian) Helvetoglobotruncana praehelvetica,Cretaceous,Upper,Turonian,89.8,93.9,KLU Lower Upper Cretaceous,False
+Lower Cretaceous (Valanginian) Micrantholithus speetonensis,Cretaceous,Lower,Valanginian,132.6,137.05,KLL Lower Lower Cretaceous,False
+Upper Cretaceous (Campanian) Marthasterites furcatus,Cretaceous,Upper,Campanian,72.2,83.6,KUU Upper Upper Cretaceous,False
+Lower Cretaceous (Aptian) Conusphaera rothii,Cretaceous,Lower,Aptian,113.2,121.4,KLL Lower Lower Cretaceous,False
+Middle Pleistocene (Ionian) Sangamon fauna,Pleistocene,Middle,Ionian,0.129,0.774,PLU Upper Pleistocene,False
+Upper Oligocene (Chattian) Cibicides hazzardi,Oligocene,Upper,Chattian,23.04,27.3,OU Upper Oligocene,False
+Upper Eocene (Priabonian) Pemma basquensis,Eocene,Upper,Priabonian,33.9,37.71,EM Middle Eocene,False
+Upper Cretaceous (Santonian) Dicarinella asymetrica,Cretaceous,Upper,Santonian,83.6,85.7,KUU Upper Upper Cretaceous,False
+Lower Cretaceous (Aptian) Micrantholithus obtusus,Cretaceous,Lower,Aptian,113.2,121.4,KLL Lower Lower Cretaceous,False
+Upper Cretaceous (Cenomanian) Rotalipora reicheli,Cretaceous,Upper,Cenomanian,93.9,100.5,KLU Lower Upper Cretaceous,False
+Middle Miocene (Serravallian) Discoaster kugleri acme,Miocene,Middle,Serravallian,11.63,13.82,MUM Upper Middle Miocene,False
+Upper Cretaceous (Campanian) Marginotruncana coronata,Cretaceous,Upper,Campanian,72.2,83.6,KUU Upper Upper Cretaceous,False
+Lower Cretaceous (Hauterivian) Tubodiscus verenae,Cretaceous,Lower,Hauterivian,125.77,132.6,KLL Lower Lower Cretaceous,False
+Lower Cretaceous (Hauterivian) Speetonia colligata,Cretaceous,Lower,Hauterivian,125.77,132.6,KLL Lower Lower Cretaceous,False
+Lower Cretaceous (Hauterivian) Lithraphidites bollii,Cretaceous,Lower,Hauterivian,125.77,132.6,KLL Lower Lower Cretaceous,False
+Lower Oligocene (Rupelian) Nodosaria blanpiedi,Oligocene,Lower,Rupelian,27.3,33.9,OL Lower Oligocene,False
+Lower Cretaceous (Aptian) Nannoconus kamptneri,Cretaceous,Lower,Aptian,113.2,121.4,KLL Lower Lower Cretaceous,False
+Lower Cretaceous (Aptian) Globigerinelloides algerianus,Cretaceous,Lower,Aptian,113.2,121.4,KLL Lower Lower Cretaceous,False
+Lower Cretaceous (Berriasian) Schuleridea acuminata,Cretaceous,Lower,Berriasian,137.05,143.1,KLL Lower Lower Cretaceous,False
+Upper Oligocene (Chattian) Camerina A,Oligocene,Upper,Chattian,23.04,27.3,OU Upper Oligocene,False
+Lower Cretaceous (Albian) Crucicribrum anglicum,Cretaceous,Lower,Albian,100.5,113.2,KUL Upper Lower Cretaceous,False
+Upper Jurassic (Tithonian) Epistomina mosquensis,Jurassic,Upper,Tithonian,143.1,149.2,JU Upper Jurassic,False
+Upper Cretaceous (Coniacian) Stoverius achylosus,Cretaceous,Upper,Coniacian,85.7,89.8,KUU Upper Upper Cretaceous,False
+Upper Cretaceous (Cenomanian) Fossocytheridea lenoirensis (ostracod),Cretaceous,Upper,Cenomanian,93.9,100.5,KLU Lower Upper Cretaceous,False
+Lower Miocene (Burdigalian) Camerina 1,Miocene,Lower,Burdigalian,15.98,20.45,MUL Upper Lower Miocene,False
+Middle Pleistocene (Ionian) Emiliania huxleyi base of acme,Pleistocene,Middle,Ionian,0.129,0.774,PLU Upper Pleistocene,False
+Upper Jurassic (Tithonian) Epistomina uhligi,Jurassic,Upper,Tithonian,143.1,149.2,JU Upper Jurassic,False
+Upper Cretaceous (Coniacian) Hedbergella amabilis,Cretaceous,Upper,Coniacian,85.7,89.8,KUU Upper Upper Cretaceous,False
+Upper Cretaceous (Coniacian) Dicarinella hagni,Cretaceous,Upper,Coniacian,85.7,89.8,KLU Lower Upper Cretaceous,False
+Upper Cretaceous (Turonian) Planulina eaglefordensis,Cretaceous,Upper,Turonian,89.8,93.9,KLU Lower Upper Cretaceous,False
+Lower Cretaceous (Aptian) Planomalina cheniourensis,Cretaceous,Lower,Aptian,113.2,121.4,KLL Lower Lower Cretaceous,False
+Lower Cretaceous (Hauterivian) Everticyclammina virginulina,Cretaceous,Lower,Hauterivian,125.77,132.6,KLL Lower Lower Cretaceous,False
+Middle Pleistocene (Ionian) Gephyrocapsa omega,Pleistocene,Middle,Ionian,0.129,0.774,PLM Middle Pleistocene,False
+Upper Cretaceous (Cenomanian) Lithraphidites acutus,Cretaceous,Upper,Cenomanian,93.9,100.5,KLU Lower Upper Cretaceous,False
+Upper Cretaceous (Coniacian) Dicarinella imbricata,Cretaceous,Upper,Coniacian,85.7,89.8,KUU Upper Upper Cretaceous,False
+Lower Eocene (Ypresian) Chiasmolithus californicus,Eocene,Lower,Ypresian,48.07,56.0,EL Lower Eocene,False
+Lower Cretaceous (Barremian) Conusphaera mexicana,Cretaceous,Lower,Barremian,121.4,125.77,KLL Lower Lower Cretaceous,False
+Lower Cretaceous (Albian) Diadorhombus rectus,Cretaceous,Lower,Albian,100.5,113.2,KLL Lower Lower Cretaceous,False
+Lower Oligocene (Rupelian) Textularia mississippiensis seligi,Oligocene,Lower,Rupelian,27.3,33.9,OL Lower Oligocene,False
+Lower Cretaceous (Aptian) Hedbergella sigali,Cretaceous,Lower,Aptian,113.2,121.4,KLL Lower Lower Cretaceous,False
+Upper Cretaceous (Campanian) Archaeoglobigerina bosquensis,Cretaceous,Upper,Campanian,72.2,83.6,KUU Upper Upper Cretaceous,False
+Middle Miocene (Serravallian) Coccolithus miopelagicus,Miocene,Middle,Serravallian,11.63,13.82,MLU Lower Upper Miocene,False
+Upper Cretaceous (Turonian) Lithraphidites pseudoquatratus,Cretaceous,Upper,Turonian,89.8,93.9,KLU Lower Upper Cretaceous,False
+Lower Oligocene (Rupelian) Cibicides mississippiensis,Oligocene,Lower,Rupelian,27.3,33.9,OL Lower Oligocene,False
+Lower Cretaceous (Aptian) Globigerinelloides blowi,Cretaceous,Lower,Aptian,113.2,121.4,KLL Lower Lower Cretaceous,False
+Lower Oligocene (Rupelian) Reticulofenestra hampdenensis,Oligocene,Lower,Rupelian,27.3,33.9,OL Lower Oligocene,False
+Lower Miocene (Aquitanian) Cristellaria R,Miocene,Lower,Aquitanian,20.45,23.04,MLL Lower Lower Miocene,False
+Upper Cretaceous (Cenomanian) Globigerinelloides bentonensis,Cretaceous,Upper,Cenomanian,93.9,100.5,KLU Lower Upper Cretaceous,False
+Lower Cretaceous (Aptian) Nannoconus colomii,Cretaceous,Lower,Aptian,113.2,121.4,KLL Lower Lower Cretaceous,False
+Middle Pleistocene (Ionian) Helicosphaera inversa,Pleistocene,Middle,Ionian,0.129,0.774,PLM Middle Pleistocene,False
+Middle Pleistocene (Ionian) Pontosphaera indooceanica,Pleistocene,Middle,Ionian,0.129,0.774,PLU Upper Pleistocene,False
+Upper Cretaceous (Santonian) Quadrum gartneri,Cretaceous,Upper,Santonian,83.6,85.7,KUU Upper Upper Cretaceous,False
+Upper Cretaceous (Cenomanian) Textularia rioensis,Cretaceous,Upper,Cenomanian,93.9,100.5,KLU Lower Upper Cretaceous,False
+Lower Oligocene (Rupelian) Spiroplectammina mississippiensis,Oligocene,Lower,Rupelian,27.3,33.9,OL Lower Oligocene,False
+Upper Jurassic (Tithonian) Buccicrenata italica increase,Jurassic,Upper,Tithonian,143.1,149.2,JU Upper Jurassic,False
+Lower Cretaceous (Berriasian) Pentaschuleridea pentagonalis (ostracod),Cretaceous,Lower,Berriasian,137.05,143.1,KLL Lower Lower Cretaceous,False
+Upper Cretaceous (Santonian) Hedbergella delrioensis,Cretaceous,Upper,Santonian,83.6,85.7,KUU Upper Upper Cretaceous,False
+Upper Eocene (Priabonian) Chiasmolithus consuetus,Eocene,Upper,Priabonian,33.9,37.71,EU Upper Eocene,False
+Upper Eocene (Priabonian) Micrantholithus procerus,Eocene,Upper,Priabonian,33.9,37.71,EM Middle Eocene,False
+Upper Paleocene (Selandian) Discoaster diastypus,Paleocene,Upper,Selandian,59.24,61.66,LU Upper Paleocene,False
+Upper Jurassic (Oxfordian) Stephanolithion bigotii maximum,Jurassic,Upper,Oxfordian,154.8,161.5,JU Upper Jurassic,False
+Lower Oligocene (Rupelian) Discorbis D,Oligocene,Lower,Rupelian,27.3,33.9,OL Lower Oligocene,False
+Upper Eocene (Priabonian) Micrantholithus altus,Eocene,Upper,Priabonian,33.9,37.71,EU Upper Eocene,False
+Lower Cretaceous (Barremian) Schuleridea lacustris (ostracod),Cretaceous,Lower,Barremian,121.4,125.77,KLL Lower Lower Cretaceous,False
+Lower Cretaceous (Barremian) Clavihedbergella eocretacea,Cretaceous,Lower,Barremian,121.4,125.77,KLL Lower Lower Cretaceous,False
+Lower Cretaceous (Albian) Cytheridea goodlandensis (ostracod),Cretaceous,Lower,Albian,100.5,113.2,KUL Upper Lower Cretaceous,False
+Lower Paleocene (Danian) Vaginulina longiforma,Paleocene,Lower,Danian,61.66,66.0,LU Upper Paleocene,False
+Upper Cretaceous (Santonian) Marginotruncana marginata,Cretaceous,Upper,Santonian,83.6,85.7,KUU Upper Upper Cretaceous,False
+Lower Cretaceous (Berriasian) Epistomina stellacostata,Cretaceous,Lower,Berriasian,137.05,143.1,JU Upper Jurassic,False
+Upper Jurassic (Oxfordian) Epistomina regularis,Jurassic,Upper,Oxfordian,154.8,161.5,JM Middle Jurassic,False
+Upper Cretaceous (Campanian) Bukryaster hayi,Cretaceous,Upper,Campanian,72.2,83.6,KUU Upper Upper Cretaceous,False
+Lower Oligocene (Rupelian) Nonion struma,Oligocene,Lower,Rupelian,27.3,33.9,OL Lower Oligocene,False
+Lower Cretaceous (Aptian) Nannoconus abundans,Cretaceous,Lower,Aptian,113.2,121.4,KLL Lower Lower Cretaceous,False
+Lower Paleocene (Danian) Markalius inversus astroporus,Paleocene,Lower,Danian,61.66,66.0,LL Lower Paleocene,False
+Middle Eocene (Bartonian) Ceratobulimina eximia,Eocene,Middle,Bartonian,37.71,41.03,EM Middle Eocene,False
+Upper Cretaceous (Santonian) Zeugrhabdotus noeliae,Cretaceous,Upper,Santonian,83.6,85.7,KUU Upper Upper Cretaceous,False
+Lower Oligocene (Rupelian) Loxostoma B,Oligocene,Lower,Rupelian,27.3,33.9,OL Lower Oligocene,False
+Upper Jurassic (Tithonian) Alveosepta jaccardi,Jurassic,Upper,Tithonian,143.1,149.2,JU Upper Jurassic,False
+Lower Cretaceous (Valanginian) Globuligerina oxfordiana,Cretaceous,Lower,Valanginian,132.6,137.05,JU Upper Jurassic,False
+Lower Cretaceous (Barremian) Eprolithus antiquus,Cretaceous,Lower,Barremian,121.4,125.77,KLL Lower Lower Cretaceous,False
+Upper Cretaceous (Maastrichtian) Nephrolithus frequens FAD,Cretaceous,Upper,Maastrichtian,66.0,72.2,KUU Upper Upper Cretaceous,False
+Middle Eocene (Bartonian) Eponides yeguaensis,Eocene,Middle,Bartonian,37.71,41.03,EM Middle Eocene,False
+Middle Eocene (Bartonian) Pemma balium,Eocene,Middle,Bartonian,37.71,41.03,EM Middle Eocene,False
+Lower Cretaceous (Aptian) Epistomina sp.,Cretaceous,Lower,Aptian,113.2,121.4,KLL Lower Lower Cretaceous,False
+Lower Cretaceous (Albian) Rehacythereis? aff. R. glabrella (ostracod),Cretaceous,Lower,Albian,100.5,113.2,KML Middle Lower Cretaceous,False
+Upper Oligocene (Chattian) Cristellaria H,Oligocene,Upper,Chattian,23.04,27.3,OU Upper Oligocene,False
+Upper Oligocene (Chattian) Miogypsinoides A,Oligocene,Upper,Chattian,23.04,27.3,OU Upper Oligocene,False
+Upper Jurassic (Oxfordian) Reinholdella crebra,Jurassic,Upper,Oxfordian,154.8,161.5,JM Middle Jurassic,False
+Middle Eocene (Lutetian) Cyclammina caneriverensis,Eocene,Middle,Lutetian,41.03,48.07,EM Middle Eocene,False
+Upper Jurassic (Tithonian) Paalzowella feifeli,Jurassic,Upper,Tithonian,143.1,149.2,JU Upper Jurassic,False
+Upper Jurassic (Oxfordian) Stephanolithion hexum,Jurassic,Upper,Oxfordian,154.8,161.5,JM Middle Jurassic,False
+Upper Cretaceous (Turonian) Calculites axosuturalis,Cretaceous,Upper,Turonian,89.8,93.9,KLU Lower Upper Cretaceous,False
+Upper Eocene (Priabonian) Camerina jacksonensis,Eocene,Upper,Priabonian,33.9,37.71,EU Upper Eocene,False
+Upper Jurassic (Oxfordian) Discorhabdus jungii,Jurassic,Upper,Oxfordian,154.8,161.5,JU Upper Jurassic,False
+Upper Pliocene (Piacenzian) Valvulineria H,Pliocene,Upper,Piacenzian,2.58,3.6,PU Upper Pliocene,False
+Upper Cretaceous (Campanian) Stensioina exsculpta exsculpta,Cretaceous,Upper,Campanian,72.2,83.6,KUU Upper Upper Cretaceous,False
+Lower Oligocene (Rupelian) Textularia warreni,Oligocene,Lower,Rupelian,27.3,33.9,OL Lower Oligocene,False
+Middle Eocene (Bartonian) Clavulinoides guayabalensis,Eocene,Middle,Bartonian,37.71,41.03,EM Middle Eocene,False
+Upper Cretaceous (Campanian) Whiteinella baltica,Cretaceous,Upper,Campanian,72.2,83.6,KUU Upper Upper Cretaceous,False
+Middle Eocene (Lutetian) Discocyclina advena,Eocene,Middle,Lutetian,41.03,48.07,EM Middle Eocene,False
+Middle Eocene (Bartonian) Operculinoides sabinensis,Eocene,Middle,Bartonian,37.71,41.03,EM Middle Eocene,False
