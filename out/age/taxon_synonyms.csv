@@ -1,0 +1,53 @@
+chart_name,dump_name,reason,status
+Gyroidina miocenica,Menardella miocenica,"User ruling 2026-12-12 (ACCEPTED as given) but NOT APPLIED by build_chronozone.py: no nomenclature change links these. Menardella miocenica is the planktic Globorotalia miocenica (genus Menardella for the menardiform globorotaliids; chart marker Globorotalia miocenica [PU]); Gyroidina miocenica is a benthic species with its own dump string (Serravallian). Applying it would put a Gelasian pick in MMM. Needs user confirmation; see the PROPOSED row below.",ACCEPTED
+"Hyalinea balthica / Trimosina ""B""",Hyalinea baltica / Trimosina B,"Spelling of the species epithet: dump 'baltica', chart 'balthica' (original spelling); same composite marker with Trimosina ""B"". User ruling 2026-12-12.",ACCEPTED
+Globorotalia fohsi fohsi,Fohsella fohsi,"Genus Fohsella for the Globorotalia fohsi lineage; chart uses the older trinomial Globorotalia fohsi fohsi. User ruling 2026-12-12.",ACCEPTED
+Globorotalia peripheroronda,Fohsella peripheroronda,"Genus Fohsella for the fohsi lineage (formerly Globorotalia peripheroronda). User ruling 2026-12-12.",ACCEPTED
+Globorotalia multicamerata,Menardella multicamerata,"Genus Menardella for the Globorotalia menardii group (formerly Globorotalia multicamerata). User ruling 2026-12-12.",ACCEPTED
+Globorotalia fohsi robusta,Fohsella robusta,"Genus Fohsella for the fohsi lineage; subspecies robusta of Globorotalia fohsi treated at species rank. User ruling 2026-12-12.",ACCEPTED
+Globorotalia exilis,Menardella exilis,"Genus Menardella for the Globorotalia menardii group (formerly Globorotalia exilis). User ruling 2026-12-12.",ACCEPTED
+Globorotalia peripheroacuta,Fohsella peripheroacuta,"Genus Fohsella for the fohsi lineage (formerly Globorotalia peripheroacuta). User ruling 2026-12-12.",ACCEPTED
+Globorotalia fohsi lobata,Fohsella lobata,"Genus Fohsella for the fohsi lineage; subspecies lobata of Globorotalia fohsi treated at species rank. User ruling 2026-12-12.",ACCEPTED
+Globorotalia mayeri,Paragloborotalia mayeri,"Genus Paragloborotalia (formerly Globorotalia mayeri). User ruling 2026-12-12.",ACCEPTED
+Globorotalia margaritae primitiva,Globorotalia primitiva,"Subspecies primitiva of Globorotalia margaritae treated at species rank. User ruling 2026-12-12.",ACCEPTED
+Minylithus convallis,Minylitha convallis,"Genus name spelling: dump Minylitha, chart Minylithus (same nannofossil genus). User ruling 2026-12-12.",ACCEPTED
+"Globorotalia truncatulinoides coiling change, right-to-left Pseudoemiliania lacunosa ""B""",Pseudoemiliania lacunosa B,"Same datum label Pseudoemiliania lacunosa ""B""; on the chart it shares one text line with the G. truncatulinoides coiling-change marker, so the extract holds both in one item. User ruling 2026-12-12.",ACCEPTED
+Globorotalia opima opima,Paragloborotalia opima opima,"Genus Paragloborotalia (formerly Globorotalia opima opima). User ruling 2026-12-12.",ACCEPTED
+"Globorotalia kugleri,",Paragloborotalia kugleri,"Genus Paragloborotalia (formerly Globorotalia kugleri). User ruling 2026-12-12.",ACCEPTED
+Globorotalia bullbrooki,Acarinina bullbrooki,"Genus Acarinina (formerly Globorotalia bullbrooki). User ruling 2026-12-12.",ACCEPTED
+Globigerina ampliapertura,Turborotalia ampliapertura,"Genus Turborotalia (formerly Globigerina ampliapertura). User ruling 2026-12-12.",ACCEPTED
+Globorotalia miocenica,Menardella miocenica,"Genus Menardella for the Globorotalia menardii group; chart marker Globorotalia miocenica [PU]. Suggested replacement for the held ACCEPTED row above. NOT USED.",PROPOSED
+Globoquadrina altispira,Dentoglobigerina altispira,"Genus Dentoglobigerina (formerly Globoquadrina altispira); chart line 'Globoquadrina altispira = Valvulineria ""H""' [PU]. NOT USED.",PROPOSED
+Globorotalia pertenuis,Menardella pertenuis,"Genus Menardella for the Globorotalia menardii group; chart Globorotalia pertenuis [PU]. NOT USED.",PROPOSED
+"Globorotalia menardii coiling change, left-to-right",Menardella menardii coil-change left-to-right,"Genus Menardella (formerly Globorotalia menardii); chart coiling-change marker [PU]. NOT USED.",PROPOSED
+"Globorotalia menardii coiling change, right-to-left",Menardella menardii coil-change right-to-left,"Genus Menardella (formerly Globorotalia menardii); chart coiling-change marker [MUU]. NOT USED.",PROPOSED
+"Globorotalia truncatulinoides coiling change, right-to-left Pseudoemiliania lacunosa ""B""",Truncorotalia truncatulinoides coil-change right-to-left,"Genus Truncorotalia (formerly Globorotalia truncatulinoides); chart coiling-change marker [PLM]. NOT USED.",PROPOSED
+"Globorotalia cerroazulensis cocoaensis,",Turborotalia cerroazulensis cocoaensis,"Genus Turborotalia (formerly Globorotalia cerroazulensis group) [EU]. NOT USED.",PROPOSED
+Globorotalia increbescens,Turborotalia increbescens,"Genus Turborotalia (formerly Globorotalia increbescens) [OL]. NOT USED.",PROPOSED
+Globorotalia opima nana,Paragloborotalia opima nana,"Genus Paragloborotalia (formerly Globorotalia opima nana) [OU]. NOT USED.",PROPOSED
+Globorotalia wilcoxensis,Acarinina wilcoxensis,"Genus Acarinina (formerly Globorotalia wilcoxensis) [EL]. NOT USED.",PROPOSED
+Acarinina broedermanni,Igorina broedermanni,"Genus Igorina vs Acarinina for broedermanni [EM]. NOT USED.",PROPOSED
+Subbotina pseudobulloides,Parasubbotina pseudobulloides,"Genus Parasubbotina vs Subbotina for pseudobulloides [LU]. NOT USED.",PROPOSED
+Subbotina frontosa,Turborotalia frontosa,"Genus Turborotalia vs Subbotina for frontosa [EM]. NOT USED.",PROPOSED
+Morozovella uncinata,Praemurica uncinata,"Genus Praemurica vs Morozovella for uncinata [LU]. NOT USED.",PROPOSED
+Globorotalia trinidadensis,Praemurica trinidadensis,"Genus Praemurica (formerly Globorotalia trinidadensis) [LL]. NOT USED.",PROPOSED
+Globorotalia inconstans,Praemurica inconstans,"Genus Praemurica (formerly Globorotalia inconstans) [LU]. NOT USED.",PROPOSED
+Planulorotalites pusilla pusilla,Igorina pusilla pusilla,"Genus Igorina vs Planulorotalites for pusilla pusilla [LU]. NOT USED.",PROPOSED
+Planulorotalites compressa,Planorotalites compressa,"Genus spelling Planorotalites vs Planulorotalites [LU]. NOT USED.",PROPOSED
+Globoconusa daubjergensis,Globocontusa daubjergensis,"Genus spelling Globocontusa vs Globoconusa [LL]. NOT USED.",PROPOSED
+Globigerina eugubina,Parvularugoglobigerina eugubina,"Genus Parvularugoglobigerina (formerly Globigerina eugubina) [LL]. NOT USED.",PROPOSED
+Cruciplacolithus edwardsii,Hornibrookina edwardsii,"Genus Hornibrookina vs Cruciplacolithus for edwardsii [LL]. NOT USED.",PROPOSED
+Globotruncana elevata,Globotruncanita elevata,"Genus Globotruncanita (formerly Globotruncana elevata) [KUU]. NOT USED.",PROPOSED
+Globotruncana calcarata,Globotruncanita calcarata,"Genus Globotruncanita (formerly Globotruncana calcarata) [KUU]. NOT USED.",PROPOSED
+Globotruncana contusa,Contusotruncana contusa,"Genus Contusotruncana (formerly Globotruncana contusa) [KUU]. NOT USED.",PROPOSED
+Tetralithus trifidus,Uniplanarius trifidus,"Genus Uniplanarius vs Tetralithus for trifidus [KUU]. NOT USED.",PROPOSED
+Reinhardites levis,Reinhardtites levis,"Genus spelling Reinhardtites vs Reinhardites [KUU]. NOT USED.",PROPOSED
+Parhabdolithus asper,Rhagodiscus asper,"Genus Rhagodiscus vs Parhabdolithus for asper [KLU]. NOT USED.",PROPOSED
+Globuligerina hoteriva,Favusella hoteriva,"Genus Favusella vs Globuligerina for hoteriva [KLL]. NOT USED.",PROPOSED
+Schackoina cabri,Leupoldina cabri,"Genus Leupoldina vs Schackoina for cabri [KLL]. NOT USED.",PROPOSED
+Watznaueria crucicentralis,Lotharingius crucicentralis,"Genus Lotharingius vs Watznaueria for crucicentralis [JM]. NOT USED.",PROPOSED
+Zyghrablithus bijugatus,Zygrhablithus bijugatus,"Genus spelling Zygrhablithus vs chart Zyghrablithus [OU]. NOT USED.",PROPOSED
+Gallaecytheridea postrotunda (O),Galliaecytheridea postrotunda,"Genus spelling Galliaecytheridea vs Gallaecytheridea (ostracod) [JU]. NOT USED.",PROPOSED
+Hutsonia vulgaris / callahani (O),Hutsonia vulgaris,"Dump names one of the two '/'-joined ostracod species of the chart line [KLL]; '/' parts are not split. NOT USED.",PROPOSED
+Globigerinatheka tropicalis / mexicana,Globigerinatheka tropicalis,"Dump names one of the two '/'-joined species of the chart line [EU]; '/' parts are not split. NOT USED.",PROPOSED
+Globigerinatheka tropicalis / mexicana,Globigerinatheka mexicana,"Dump names one of the two '/'-joined species of the chart line [EU]; '/' parts are not split. NOT USED.",PROPOSED

@@ -1,0 +1,83 @@
+Gate 0: legend text matches PDF (codes 1-7); chart colours {1: '#7FC31C', 2: '#33CCCC', 3: '#CCFFFF', 4: '#CCECFF', 5: '#99CCFF', 6: '#00CCFF', 7: '#CCCCFF'}
+Reconciled: reports 14732 paleo rows 197059 ecozone intervals 28321
+slice spans (from age_map.csv):
+                          slice      top     base  n_strings code              description  order                          span_label  next_top_minus_base
+0         PLU Upper Pleistocene    0.129    0.774          5  PLU        Upper Pleistocene      1  approx., from tagged markers (ICS)                  NaN
+1        PLM Middle Pleistocene    0.129    1.800          8  PLM       Middle Pleistocene      2  approx., from tagged markers (ICS)                  NaN
+2         PLL Lower Pleistocene    0.774    1.800         17  PLL        Lower Pleistocene      3  approx., from tagged markers (ICS)                  NaN
+3             PU Upper Pliocene    1.800    3.600         25   PU           Upper Pliocene      4  approx., from tagged markers (ICS)                  NaN
+4             PL Lower Pliocene    2.580    5.333         18   PL           Lower Pliocene      5  approx., from tagged markers (ICS)                  NaN
+5       MUU Upper Upper Miocene    5.333   11.630         32  MUU      Upper Upper Miocene      6  approx., from tagged markers (ICS)                  NaN
+6       MLU Lower Upper Miocene    7.246   13.820         22  MLU      Lower Upper Miocene      7  approx., from tagged markers (ICS)                  NaN
+7      MUM Upper Middle Miocene    7.246   13.820         11  MUM     Upper Middle Miocene      8  approx., from tagged markers (ICS)                  NaN
+8     MMM Middle Middle Miocene   11.630   15.980          9  MMM    Middle Middle Miocene      9  approx., from tagged markers (ICS)                  NaN
+9      MLM Lower Middle Miocene   13.820   20.450          8  MLM     Lower Middle Miocene     10  approx., from tagged markers (ICS)                  NaN
+10      MUL Upper Lower Miocene   15.980   20.450          8  MUL      Upper Lower Miocene     11  approx., from tagged markers (ICS)                  NaN
+11     MML Middle Lower Miocene   15.980   23.040         12  MML     Middle Lower Miocene     12  approx., from tagged markers (ICS)                  NaN
+12      MLL Lower Lower Miocene   15.980   27.300         12  MLL      Lower Lower Miocene     13  approx., from tagged markers (ICS)                  NaN
+13           OU Upper Oligocene   23.040   33.900         20   OU          Upper Oligocene     14  approx., from tagged markers (ICS)                  NaN
+14           OL Lower Oligocene   23.040   33.900         22   OL          Lower Oligocene     15  approx., from tagged markers (ICS)                  NaN
+15              EU Upper Eocene   33.900   37.710          9   EU             Upper Eocene     16  approx., from tagged markers (ICS)                  NaN
+16             EM Middle Eocene   33.900   56.000         24   EM            Middle Eocene     17  approx., from tagged markers (ICS)                  NaN
+17              EL Lower Eocene   48.070   56.000         11   EL             Lower Eocene     18  approx., from tagged markers (ICS)                  NaN
+18           LU Upper Paleocene   48.070   66.000          8   LU          Upper Paleocene     19  approx., from tagged markers (ICS)                  NaN
+19           LL Lower Paleocene   59.240   66.000          2   LL          Lower Paleocene     20  approx., from tagged markers (ICS)                  NaN
+20   KUU Upper Upper Cretaceous   66.000   89.800         29  KUU   Upper Upper Cretaceous     21  approx., from tagged markers (ICS)                  NaN
+21   KLU Lower Upper Cretaceous   85.700  100.500         19  KLU   Lower Upper Cretaceous     22  approx., from tagged markers (ICS)                  NaN
+22   KUL Upper Lower Cretaceous   93.900  113.200          8  KUL   Upper Lower Cretaceous     23  approx., from tagged markers (ICS)                  NaN
+23  KML Middle Lower Cretaceous  100.500  113.200          4  KML  Middle Lower Cretaceous     24  approx., from tagged markers (ICS)                  NaN
+24   KLL Lower Lower Cretaceous  100.500  149.200         30  KLL   Lower Lower Cretaceous     25  approx., from tagged markers (ICS)                  NaN
+25            JU Upper Jurassic  132.600  161.500         11   JU           Upper Jurassic     26  approx., from tagged markers (ICS)                  NaN
+26           JM Middle Jurassic  154.800  161.500          3   JM          Middle Jurassic     27  approx., from tagged markers (ICS)                  NaN
+Zero-sample reports: 3872
+Picks: {'n_dated_rows': 90612, 'dropped': {'DATA_PICK_OUTSIDE_SAMPLED': 136, 'DATA_PICK_BELOW_TD': 85}, 'n_pos_dropped': 741, 'reports_pos_only': 476, 'picks_used': 90391, 'reports_with_picks': 14039}
+Interval reconciliation closes: 28,321 intervals, 46574 pieces, MD thickness exact
+Wells (API10): 10620 with coordinates: 10620 without: 0 coord varies: 0
+Wells per slice:
+slice
+PLU Upper Pleistocene            18
+PLM Middle Pleistocene         1495
+PLL Lower Pleistocene          2608
+PU Upper Pliocene              2554
+PL Lower Pliocene              2049
+MUU Upper Upper Miocene        1994
+MLU Lower Upper Miocene        1259
+MUM Upper Middle Miocene        999
+MMM Middle Middle Miocene      1013
+MLM Lower Middle Miocene        743
+MUL Upper Lower Miocene         544
+MML Middle Lower Miocene        603
+MLL Lower Lower Miocene         390
+OU Upper Oligocene              239
+OL Lower Oligocene              154
+EU Upper Eocene                 133
+EM Middle Eocene                158
+EL Lower Eocene                 134
+LU Upper Paleocene               82
+LL Lower Paleocene                3
+KUU Upper Upper Cretaceous       86
+KLU Lower Upper Cretaceous       63
+KUL Upper Lower Cretaceous       43
+KML Middle Lower Cretaceous      36
+KLL Lower Lower Cretaceous       36
+JU Upper Jurassic                19
+JM Middle Jurassic                4
+Mapped slices: ['PLM Middle Pleistocene', 'PLL Lower Pleistocene', 'PU Upper Pliocene', 'PL Lower Pliocene', 'MUU Upper Upper Miocene', 'MLU Lower Upper Miocene', 'MUM Upper Middle Miocene', 'MMM Middle Middle Miocene', 'MLM Lower Middle Miocene', 'MUL Upper Lower Miocene', 'MML Middle Lower Miocene', 'MLL Lower Lower Miocene', 'OU Upper Oligocene', 'OL Lower Oligocene', 'EU Upper Eocene', 'EM Middle Eocene', 'EL Lower Eocene']
+  PLM Middle Pleistocene: wells 1495, rho -0.39, agree 0.83
+  PLL Lower Pleistocene: wells 2608, rho -0.45, agree 0.84
+  PU Upper Pliocene: wells 2554, rho -0.54, agree 0.84
+  PL Lower Pliocene: wells 2049, rho -0.54, agree 0.82
+  MUU Upper Upper Miocene: wells 1994, rho -0.51, agree 0.79
+  MLU Lower Upper Miocene: wells 1259, rho -0.34, agree 0.76
+  MUM Upper Middle Miocene: wells 999, rho -0.28, agree 0.75
+  MMM Middle Middle Miocene: wells 1013, rho -0.26, agree 0.77
+  MLM Lower Middle Miocene: wells 743, rho -0.34, agree 0.76
+  MUL Upper Lower Miocene: wells 544, rho -0.30, agree 0.71
+  MML Middle Lower Miocene: wells 603, rho -0.38, agree 0.70
+  MLL Lower Lower Miocene: wells 390, rho -0.34, agree 0.69
+  OU Upper Oligocene: wells 239, rho -0.29, agree 0.77
+  OL Lower Oligocene: wells 154, rho -0.28, agree 0.79
+  EU Upper Eocene: wells 133, rho -0.26, agree 0.76
+  EM Middle Eocene: wells 158, rho -0.27, agree 0.72
+  EL Lower Eocene: wells 134, rho -0.40, agree 0.70
+Reconciliation: {"reports_total": 14732, "reports_total_key": 14732, "paleo_rows": 197059, "paleo_rows_key": 197059, "intervals_total": 28321, "pieces_total": 46574, "reports_with_intervals": 7512, "reports_without_intervals": 7220, "reports_with_intervals_and_dated_picks": 7194, "reports_with_intervals_no_dated_picks": 318, "reports_with_intervals_and_picks_zero_sample": 124, "pieces_undated_above_first_pick": 7585, "pieces_undated_no_picks": 539, "pieces_age_order_reversed": 751, "pieces_other_unsliced": 0, "wells_undated": 4519, "wells_age_order_reversed": 397, "wells_other_unsliced": 0, "wells_total": 10620, "wells_total_key": 10620, "wells_without_coord": 0, "pick_rows_dated": 90612, "pick_rows_dropped_below_td": 85, "pick_rows_dropped_outside_sampled": 136, "pos_picks_dropped_disagree": 741, "reports_pos_only_picks": 476, "picks_used": 90391}

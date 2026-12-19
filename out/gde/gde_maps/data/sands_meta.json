@@ -1,0 +1,132 @@
+{
+ "note": "Sands: BOEM Sands Atlas 2023, discovery-well locations. LAT/LONG are NAD27 and are reprojected to WGS 84 with PROJ (approximate Helmert transformation, about 20 m; no grid-shift files). The GDE wells use the header surface lat/lon, whose datum is not stated.",
+ "class_names": {
+  "A": "Progradational",
+  "B": "Fan",
+  "C": "Carbonate",
+  "Other": "Other"
+ },
+ "styles": {
+  "A": {
+   "marker": "o",
+   "color": "#257de0"
+  },
+  "B": {
+   "marker": "^",
+   "color": "#f47230"
+  },
+  "C": {
+   "marker": "s",
+   "color": "#00b894"
+  },
+  "Other": {
+   "marker": "x",
+   "color": "#555555"
+  }
+ },
+ "slices": [
+  {
+   "slice": "Pleistocene",
+   "stem": "pleistocene",
+   "sands": 2738,
+   "by_class": {
+    "A": 1852,
+    "B": 506,
+    "Other": 380
+   }
+  },
+  {
+   "slice": "Pliocene",
+   "stem": "pliocene",
+   "sands": 4002,
+   "by_class": {
+    "A": 2328,
+    "B": 1244,
+    "C": 3,
+    "Other": 427
+   }
+  },
+  {
+   "slice": "Upper Miocene",
+   "stem": "upper_miocene",
+   "sands": 4119,
+   "by_class": {
+    "A": 3127,
+    "B": 716,
+    "Other": 276
+   }
+  },
+  {
+   "slice": "Middle Miocene",
+   "stem": "middle_miocene",
+   "sands": 1172,
+   "by_class": {
+    "A": 498,
+    "B": 303,
+    "Other": 371
+   }
+  },
+  {
+   "slice": "Lower Miocene",
+   "stem": "lower_miocene",
+   "sands": 1332,
+   "by_class": {
+    "A": 930,
+    "B": 236,
+    "Other": 166
+   }
+  },
+  {
+   "slice": "Oligocene",
+   "stem": "oligocene",
+   "sands": 15,
+   "by_class": {
+    "B": 5,
+    "Other": 10
+   }
+  },
+  {
+   "slice": "Upper Eocene",
+   "stem": "upper_eocene",
+   "sands": 0,
+   "by_class": {}
+  },
+  {
+   "slice": "Middle Eocene",
+   "stem": "middle_eocene",
+   "sands": 0,
+   "by_class": {}
+  },
+  {
+   "slice": "Lower Eocene",
+   "stem": "lower_eocene",
+   "sands": 14,
+   "by_class": {
+    "B": 6,
+    "Other": 8
+   }
+  },
+  {
+   "slice": "Upper Paleocene",
+   "stem": "upper_paleocene",
+   "sands": 13,
+   "by_class": {
+    "B": 3,
+    "Other": 10
+   }
+  },
+  {
+   "slice": "Upper Cretaceous",
+   "stem": "upper_cretaceous",
+   "sands": 0,
+   "by_class": {}
+  }
+ ],
+ "total": 13434,
+ "slicing": "epoch",
+ "status_counts": {
+  "ASSIGNED_MAPPED_SLICE": 13405,
+  "ASSIGNED_UNMAPPED_SLICE": 28,
+  "BLANK_CHRONOZONE": 1
+ }
+}

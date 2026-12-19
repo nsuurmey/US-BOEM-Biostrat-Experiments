@@ -1,0 +1,38 @@
+play_type,play_class,class_name,sands,plays_in_plays_csv,example_descriptions,basis
+P1,A,Progradational,8735,14,Lower Tertiary Progradational Play | Upper Pleistocene Progradational Play,user ruling 2026-12-12
+F1,B,Fan,1967,16,Lower Oligocene Fan 1 Play | Eocene to Paleocene Fan 1 Play,user ruling 2026-12-12
+F2,B,Fan,992,16,Lower Oligocene Fan 2 Play | Eocene to Paleocene Fan 2 Play,user ruling 2026-12-12
+X2,B,Fan,60,2,Upper Jurassic Mississippi Fan Fold Belt Play | Cenozoic Mississippi Fan Fold Belt Play,user ruling 2026-12-12
+F3,B,Fan,0,1,Cenozoic Fan 3 Play,user ruling 2026-12-12
+X5,B,Fan,0,1,Cretaceous Mississippi Fan Fold Belt Play,user ruling 2026-12-12
+B1,C,Carbonate,15,8,Upper Eocene Carbonate Jackson Group Play | Middle Eocene Carbonate Clairborne Group Play,user ruling 2026-12-12
+B2,C,Carbonate,0,2,Lower Lower Cretaceous Carbonate Sligo Formation (Aptian Age) Play | Lower Miocene to Upper Oligocene Tampa Limestone Play,user ruling 2026-12-12
+BC1,C,Carbonate,0,2,Upper Jurassic Buried Hill Drape Play | Lower Tertiary Carbonate/Clastic Play,user ruling 2026-12-12
+B3,C,Carbonate,0,1,Lower Tertiary Carbonate Play,user ruling 2026-12-12
+B4,C,Carbonate,0,1,Cretaceous to Upper Jurassic Deep Shelf Carbonate Play,user ruling 2026-12-12
+B5,C,Carbonate,0,1,Mesozoic Carbonate Play,user ruling 2026-12-12
+B6,C,Carbonate,0,1,Lower Cretaceous Carbonate Sunniland Formation Play,user ruling 2026-12-12
+B7,C,Carbonate,0,1,Lower Cretaceous Carbonate South Florida Basin Play,user ruling 2026-12-12
+BC6,C,Carbonate,0,1,Mesozoic Carbonate/Clastic Play,user ruling 2026-12-12
+A1,Other,Other,1149,14,Jurassic Aggradational Norphlet Formation (Oxfordian to Callovian Age) Play | Upper Pleistocene Aggradational Play,user ruling 2026-12-12
+R1,Other,Other,204,13,Upper Pleistocene Retrogradation Play | Middle Pleistocene Retrogradational Play,user ruling 2026-12-12
+S1,Other,Other,191,2,Middle Miocene Structural Corsair Play | Middle Middle Miocene Structural Seagull Play,user ruling 2026-12-12
+AP1,Other,Other,92,1,Upper to Middle Miocene Shallow Bright Spot Trend Play,user ruling 2026-12-12
+X1,Other,Other,18,2,Upper Jurassic Perdido Fold Belt Play | Cenozoic Perdido Fold Belt Play,user ruling 2026-12-12
+C4,Other,Other,10,1,Lower Eocene to Upper Paleocene Clastic Wilcox Group Play,user ruling 2026-12-12
+C1,Other,Other,0,3,Lower Oligocene Clastic Vicksburg Group Play | Lower Upper Cretaceous Clastic Tuscaloosa Formation (Cenomanian Age) Play,user ruling 2026-12-12
+C2,Other,Other,0,1,Lower Tertiary Clastic Gas Play,user ruling 2026-12-12
+C3,Other,Other,0,1,Lower Tertiary Clastic Gas/Oil Play,user ruling 2026-12-12
+C5,Other,Other,0,1,Paleocene Clastic Midway Group Play,user ruling 2026-12-12
+C6,Other,Other,0,1,Mesozoic Clastic Play,user ruling 2026-12-12
+C7,Other,Other,0,1,Cretaceous Clastic Dantzler/Paluxy/Hosston Play,user ruling 2026-12-12
+C8,Other,Other,0,1,Jurassic Florida Basal Clastic Play,user ruling 2026-12-12
+BC2,Other,Other,0,1,Lower Eocene to Paleocene Buried Hill Drape Play,user ruling 2026-12-12
+BC3,Other,Other,0,1,Cretaceous Buried Hill Drape Play,user ruling 2026-12-12
+BC4,Other,Other,0,1,Cretaceous to Upper Jurassic Buried Hill Stratigraphic-Detrital Play,user ruling 2026-12-12
+BC5,Other,Other,0,1,Mesozoic Buried Hill Structural Play,user ruling 2026-12-12
+BC7,Other,Other,0,1,Lower Cretaceous to Upper Jurassic Transition Zone Play,user ruling 2026-12-12
+BC8,Other,Other,0,1,Lower Cretaceous to Upper Jurassic Cotton Valley/Haynesville Group (Valanginian to Kimmeridgian Age) Play,user ruling 2026-12-12
+S2,Other,Other,0,1,Cretaceous to Upper Jurassic Salt Roller/High-Relief Salt Structure Play,user ruling 2026-12-12
+X3,Other,Other,0,1,Cenozoic Port Isabel Fold Belt Play,user ruling 2026-12-12
+X4,Other,Other,0,1,Cretaceous Perdido Fold Belt Play,user ruling 2026-12-12

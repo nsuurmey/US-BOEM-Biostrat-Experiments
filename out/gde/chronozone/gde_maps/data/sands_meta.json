@@ -1,0 +1,194 @@
+{
+ "note": "Sands: BOEM Sands Atlas 2023, discovery-well locations. LAT/LONG are NAD27 and are reprojected to WGS 84 with PROJ (approximate Helmert transformation, about 20 m; no grid-shift files). The GDE wells use the header surface lat/lon, whose datum is not stated.",
+ "class_names": {
+  "A": "Progradational",
+  "B": "Fan",
+  "C": "Carbonate",
+  "Other": "Other"
+ },
+ "styles": {
+  "A": {
+   "marker": "o",
+   "color": "#257de0"
+  },
+  "B": {
+   "marker": "^",
+   "color": "#f47230"
+  },
+  "C": {
+   "marker": "s",
+   "color": "#00b894"
+  },
+  "Other": {
+   "marker": "x",
+   "color": "#555555"
+  }
+ },
+ "slices": [
+  {
+   "slice": "PLM Middle Pleistocene",
+   "stem": "plm_middle_pleistocene",
+   "sands": 406,
+   "by_class": {
+    "A": 180,
+    "B": 89,
+    "Other": 137
+   }
+  },
+  {
+   "slice": "PLL Lower Pleistocene",
+   "stem": "pll_lower_pleistocene",
+   "sands": 2332,
+   "by_class": {
+    "A": 1672,
+    "B": 417,
+    "Other": 243
+   }
+  },
+  {
+   "slice": "PU Upper Pliocene",
+   "stem": "pu_upper_pliocene",
+   "sands": 2375,
+   "by_class": {
+    "A": 1356,
+    "B": 761,
+    "C": 2,
+    "Other": 256
+   }
+  },
+  {
+   "slice": "PL Lower Pliocene",
+   "stem": "pl_lower_pliocene",
+   "sands": 1627,
+   "by_class": {
+    "A": 972,
+    "B": 483,
+    "C": 1,
+    "Other": 171
+   }
+  },
+  {
+   "slice": "MUU Upper Upper Miocene",
+   "stem": "muu_upper_upper_miocene",
+   "sands": 3151,
+   "by_class": {
+    "A": 2467,
+    "B": 466,
+    "Other": 218
+   }
+  },
+  {
+   "slice": "MLU Lower Upper Miocene",
+   "stem": "mlu_lower_upper_miocene",
+   "sands": 968,
+   "by_class": {
+    "A": 660,
+    "B": 250,
+    "Other": 58
+   }
+  },
+  {
+   "slice": "MUM Upper Middle Miocene",
+   "stem": "mum_upper_middle_miocene",
+   "sands": 385,
+   "by_class": {
+    "A": 138,
+    "B": 147,
+    "Other": 100
+   }
+  },
+  {
+   "slice": "MMM Middle Middle Miocene",
+   "stem": "mmm_middle_middle_miocene",
+   "sands": 572,
+   "by_class": {
+    "A": 252,
+    "B": 118,
+    "Other": 202
+   }
+  },
+  {
+   "slice": "MLM Lower Middle Miocene",
+   "stem": "mlm_lower_middle_miocene",
+   "sands": 215,
+   "by_class": {
+    "A": 108,
+    "B": 38,
+    "Other": 69
+   }
+  },
+  {
+   "slice": "MUL Upper Lower Miocene",
+   "stem": "mul_upper_lower_miocene",
+   "sands": 689,
+   "by_class": {
+    "A": 544,
+    "B": 64,
+    "Other": 81
+   }
+  },
+  {
+   "slice": "MML Middle Lower Miocene",
+   "stem": "mml_middle_lower_miocene",
+   "sands": 378,
+   "by_class": {
+    "A": 259,
+    "B": 34,
+    "Other": 85
+   }
+  },
+  {
+   "slice": "MLL Lower Lower Miocene",
+   "stem": "mll_lower_lower_miocene",
+   "sands": 265,
+   "by_class": {
+    "A": 127,
+    "B": 138
+   }
+  },
+  {
+   "slice": "OU Upper Oligocene",
+   "stem": "ou_upper_oligocene",
+   "sands": 5,
+   "by_class": {
+    "B": 5
+   }
+  },
+  {
+   "slice": "OL Lower Oligocene",
+   "stem": "ol_lower_oligocene",
+   "sands": 10,
+   "by_class": {
+    "Other": 10
+   }
+  },
+  {
+   "slice": "EU Upper Eocene",
+   "stem": "eu_upper_eocene",
+   "sands": 0,
+   "by_class": {}
+  },
+  {
+   "slice": "EM Middle Eocene",
+   "stem": "em_middle_eocene",
+   "sands": 0,
+   "by_class": {}
+  },
+  {
+   "slice": "EL Lower Eocene",
+   "stem": "el_lower_eocene",
+   "sands": 14,
+   "by_class": {
+    "B": 6,
+    "Other": 8
+   }
+  }
+ ],
+ "total": 13434,
+ "slicing": "chronozone",
+ "status_counts": {
+  "ASSIGNED_MAPPED_SLICE": 13392,
+  "ASSIGNED_UNMAPPED_SLICE": 41,
+  "BLANK_CHRONOZONE": 1
+ }
+}

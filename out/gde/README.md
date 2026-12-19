@@ -93,4 +93,49 @@ Not checked by the reviewer: PNG/HTML rendering, interpolation and masked areas,
 Decision 2026-12-11: note it on the maps, otherwise ignore. Every PNG caption and the HTML footer say that the 168 reports with ECOZONE EQ MMS = N have a markedly shallower code mix and are kept, not separated.
 
 ## Open questions
-1. v2 as planned: BOEM chronozone slices (via `age-parser`, adding a `chronozone` column to `age_map.csv`) and a shoreline once enough code-0 wells exist.
+1. A shoreline once enough code-0 wells exist. (BOEM chronozone slices and the sands overlay are done: see v2 below.)
+
+
+## v2 (2026-12-12): BOEM chronozone slices and the sands overlay
+Plan: `out/chronozone/PLAN.md` with the user rulings of 2026-12-12 (one PR; 100-well minimum; keep boundary markers in the extract's zone; play classes A Progradational, B Fan, C Carbonate, Other; reproject NAD27; sands with no converted MD are left out of the environment table).
+
+### Rerun
+```
+out/parsed/venv/bin/python -I out/gde/build_gde.py                          # epoch slicing, outputs in out/gde/ (unchanged)
+out/parsed/venv/bin/python -I out/gde/build_gde.py --slicing chronozone     # outputs in out/gde/chronozone/
+```
+Each run ends with `sands_overlay.py` (skipped, with a message, if `data/atlas_2023/` is missing). Needs `pyproj` (installed into `out/parsed/venv`). Run the two slicings one after the other, not together (a parallel run stalled here). **Rerun rule:** `age_map.csv` gained three columns (`chronozone`, `chronozone_source`, `chronozone_note`), so `depth_qa.py`, the epoch `build_gde.py`, `out/atlas/build.py` and `sand_vs_paleo.py` were rerun on 2026-12-12: every tracked output is byte-identical (the atlas differs only in its build timestamp).
+
+### Chronozone slicing (`--slicing chronozone`)
+- A slice is one BOEM chronozone (code-list order from `out/ref/boem_chronozones.csv`, name = code + description). Only `stage_pick` rows with ICS ages **and** a chronozone in `age_map.csv` take part (CHART_EXACT and CHART_SYNONYM rows; 387 strings, 90,612 rows). Other picks are ignored. Everything else follows the epoch method unchanged (carry downward, UNDATED, AGE_ORDER_REVERSED, pieces, calls, flags, zero-sample handling, 10 km mask, shelf edge, ramp).
+- A slice's age label is **derived** (min top, max base of its tagged age_map rows, ICS) and always shown as "approx., from tagged markers". Spans overlap between neighbouring zones because rows carry whole-stage spans. The chart's printed ages are never used. (`slice_spans_chronozone.csv`)
+- Reconciliation closes as in the epoch run: 14,732 reports, 197,059 rows, 28,321 intervals (46,574 pieces). Drop-out is in `coverage_chronozone.csv`: 24,226 of 114,838 dated stage-pick rows are ignored (no chronozone), and 361 of 14,419 reports with dated picks have no tagged pick at all.
+- 17 zones have ≥ 100 wells and are mapped (wells): PLM 1,495 · PLL 2,608 · PU 2,554 · PL 2,049 · MUU 1,994 · MLU 1,259 · MUM 999 · MMM 1,013 · MLM 743 · MUL 544 · MML 603 · MLL 390 · OU 239 · OL 154 · EU 133 · EM 158 · EL 134. Not mapped: PLU 18, LU 82, LL 3, KUU 86, KLU 63, KUL 43, KML 36, KLL 36, JU 19, JM 4 (`wells_per_slice.csv`).
+- The viewer `gde_maps/index.html` has an Epoch | BOEM chronozone switch (`?slicing=chronozone`).
+
+### Sands overlay (both slicings)
+- **Source:** BOEM Sands Atlas 2023 (`data/atlas_2023/`), all 13,434 sands. A sand's slice is its CHRONOZONE (chronozone mode) or the epoch + series read from its chronozone description text (epoch mode). Counts close: `sands_slice_counts.csv` (chronozone mode: 13,392 in mapped slices, 41 in unmapped slices, 1 blank chronozone; epoch mode: 13,405 / 28 / 1). No sand has a group chronozone.
+- **Datum:** sand LAT/LONG are NAD27 and are **reprojected to WGS 84** with PROJ (`pyproj`, approximate Helmert transform, no grid files: median shift 32 m, max 47 m). The paleo header lat/lon (the GDE wells) has no stated datum and is used as is, so the two layers can differ by that order.
+- **Play classes** (`play_classes.csv`, from `make_play_classes.py`): the user's grouping of the 37 play types, with the `plays.csv` descriptions beside each type. A = P1 (8,735 sands), B = F1, F2, X2, F3, X5 (3,019), C = B1, B2–B7, BC1, BC6 (15), Other = the rest (1,664) plus the one sand with a blank play type. Marks: shape per class (circle, triangle, square, cross), outline colour from the first three validated categorical slots, Other neutral grey. Palette validation (`--pairs all`, surface #F4F2EC):
+```
+Palette (light, surface #F4F2EC, categorical): 3 slots
+  [PASS] Lightness band         all 3 inside L 0.43–0.78
+  [PASS] Chroma floor           all 3 >= 0.1
+  [PASS] CVD separation         worst all-pairs #00b894↔#f47230 ΔE 12.6 (deutan) · tritan 10.8
+  [PASS] Normal-vision floor    worst all-pairs #00b894↔#257de0 ΔE 23.0 (normal)
+  [WARN] Contrast vs surface    below 3:1 — relief required (visible labels or table view): [["#f47230",2.57],["#00b894",2.26]]
+
+  → ALL CHECKS PASS  (CVD in the 6–8 floor band is legal ONLY with secondary encoding: direct labels, gaps, or texture)
+  scope: categorical palettes only. For a lone status/text color check text contrast with this script's apca() or contrast(); for a sequential ramp, lightness monotonicity.
+```
+  The contrast WARN is covered by the legend and popup labels; blue circles (class A) are low-contrast on the blue ramp.
+- **Files:** `gde_maps/<slice>_sands.png` (same caption plus the sands note), `gde_maps/data/<slice>_sands.json` (popup fields: sand, field, play, type, class, SD_TYPE, thickness, volumes as reported with no units, discovery well; discovery wells link to `../../atlas/index.html#w=<api10>`), `sands_meta.json`.
+- **Viewer:** "BOEM sands" toggle per slice with class checkboxes.
+
+### Reservoir environment table (`sands_environment.csv`, `sands_environment_crosstabs.md`)
+- One row per discovery-well sand with a converted MD (3,540 of 4,852; `SS_BELOW_TD` sands, 146, are inspected in `out/chronozone/ss_below_td_inspect.md` and stay without depth). Ecozone at the sand top comes from `out/atlas/depth_rules.py` (first report with an ecozone; `REPORTS_DISAGREE_ECOZONE` when reports differ); 2,037 sands have an ecozone because 49% of reports have no ecozone intervals.
+- Signed distance to the approximate shelf edge of the sand's slice (km, positive basinward; sign from the class of the nearest well with a call; flag BEYOND_MASK_NEAREST_WELL). Share basinward by play class (chronozone slices): A 29.8%, B 80.2%, Other 20.9% (epoch slices: A 30.9%, B 80.8%, Other 22.5%). Crosstabs: play class x ecozone, chronozone x ecozone, original BOE (as reported, no unit) by ecozone.
+
+### Validation
+- `out/chronozone/sand_chronozone_validation.md`: sand's chronozone vs the age_map chronozone of the pick above its top: 68.4% the same zone and 97.7% the same or an adjacent zone (3,292 testable rows; 579 rows drop out because the pick above has no chronozone). `out/chronozone/age_map_coverage.md`: coverage, order sanity and the byte-identity check of the original age_map columns.
+- Held synonym: of the 17 accepted synonyms, "Menardella miocenica = Gyroidina miocenica [MMM]" is not applied (see `out/age/taxon_synonyms.csv`).
